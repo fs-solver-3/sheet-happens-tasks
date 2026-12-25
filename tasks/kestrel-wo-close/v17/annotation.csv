@@ -1,0 +1,21 @@
+step,kind,location,detail
+1,lookup,"WO register!F9:G16, WO register!H9:H16","Eight orders closed in October: WO-26402, 26408, 26411, 26417, 26423, 26429, 26436, 26444, with standard $/frame."
+2,lookup,"GRN log!L285, GRN log!L376, GRN log!L443, FX rates!B6:B7","Rheintal lots L-5383, L-5474, L-5541 are in euros per kg (cell format only); convert at 1.1745 (Sep) and 1.1612 (Oct)."
+3,lookup,"Supplier master!I2, GRN log!G225:G227","OVE letter (picture): 8% on profile despatched on/after 15 Sep 2026 incl. earlier orders. L-5323, L-5324, L-5325 despatched 12-13 Sep, not surcharged."
+4,lookup,"GRN log!E408:G408, GRN log!E412:G412","Lots L-5506, L-5510 show OVE despatch 10-Sep but POs dated later and 30-31 day transits: day and month swapped when the notices were loaded. True despatch 09-Oct, so surcharged."
+5,lookup,Profile weights!C5:E5,P-3020 weight 0.613 is lb/ft: bar weight 5.928 kg / 6.5 m = 0.912 kg/m. Other profiles tie.
+6,lookup,"Issues to WO!A2:F980, Pick lists!A2:F639","Reconcile every issue to its pick line by issue ref: MI-88460 (120 m, L-5435) is posted to WO-26471 but picked for WO-26417 - move it."
+7,lookup,"Issues to WO!F432, Pick lists!E570","MI-88530 posted 630.5 m, picked 603.5 m (transposed; lot L-5489 would be overdrawn). Use 603.5."
+8,lookup,"Issues to WO!A181:F185, GRN log!J185","MI-88283 repeats the previous day's 479.4 m GB-12 issue to WO-26402; no pick line, lot overdrawn. Exclude."
+9,lookup,"Issues to WO!C421, Pick lists!A410","MI-88519 posted to WO-26432, picked for WO-26423 (transposed). Move it to WO-26423."
+10,lookup,"Issues to WO!E316, Pick lists!C281","MI-88414 posted against lot L-5350, picked from L-5381. Cost it at the picked lot (surcharged)."
+11,lookup,"Issues to WO!C489, Pick lists!A307","MI-88587 posted to WO-26441, picked for WO-26411. Move it to WO-26411 (euro lot)."
+12,lookup,"Outside finishing!E22:E23, Outside finishing!E24, AP remittances!E51","BPC-24117 itemised $1,098.00 + $1,455.00 and re-posted as $2,553.00 for 480 frames; paid once. Drop the re-posted line."
+13,calculation,Issues to WO!F2:F980,"Per order: sum issue metres x price/kg x kg/m (x FX, x1.08 where surcharged) x (1 + burden), plus finishing = total actual."
+14,calculation,FG receipts!E2:E129,Good frames = FG receipts per order; cost per good frame = total / good; variance = total - std x good.
+15,lookup,Quality log!D74:G74,12 WO-26436 frames scrapped after FG booking (reversal pending): 288 - 12 = 276 good frames.
+16,calculation,WO register!H9:H16,"Total actual $243,584.55; total variance $12,713.45 adverse."
+17,lookup,Outside finishing!C21:E21,BPC-24112 KF-720 coating line coded to WO-26411 (KF-600); WO-26432 has none. Exclude $494.10 from WO-26411.
+18,lookup,FG receipts!C39:E39,FGR-31437 is 24 KF-300 frames on KF-450 order WO-26408 (receipts would reach 329 of 320). Exclude: 305 good frames.
+19,lookup,"Issues to WO!D293, GRN log!I332, Item master!G18","Die OV-4490 charge $2,400.00 issued to WO-26411 is typed Tooling on the Item master: exclude it from material cost."
+20,lookup,"Quality log!G58, FG receipts!E82","6 WO-26429 frames re-booked after rework with no reversal: count once, 152 good frames."

@@ -1,0 +1,6 @@
+Ashcombe FC has sent us the earn out package for FY26, with a draft calculation enclosed. We need to come up with our own figure prior to sending the Earn Out Statement to the sellers, all strictly done according to the terms and conditions stated in Schedule 6 of the SPA. It is best that we should identify our issues rather than leave it to their adviser to spot them out.
+
+Please provide your response in a table format titled: Item | GBP k. Rows needed in the said table (in order as follows): UK EBITDA, DE EBITDA (translated), Unadjusted EBITDA, Buyer Group Contract exclusions, Restructuring Costs, Buyer Group Charges, Total Permitted Adjustments, Earn-out EBITDA, Earn-out Payment. Please state each amount to one decimal place. For the buyer group contract exclusions, please use negative figures.
+The rows for UK EBITDA, DE EBITDA (translated), Unadjusted EBITDA, Restructuring Costs, Buyer Group Charges, Total Permitted Adjustments, Earn-out EBITDA, Earn-out Payment should all have their respective signs. Below the table, please state each excluded contract with a mention of the customer, the months excluded, and the amount in GBP k to one decimal.
+
+Lastly, after the list of contracts, add one final line showing Management Bonus | GBP k to one decimal.

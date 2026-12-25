@@ -1,0 +1,25 @@
+{
+  "criteria": [
+    "Classifies CONS-05 as REJECT (a cancelled consignment).",
+    "Classifies CONS-10 as REJECT (a re-keyed duplicate).",
+    "Classifies CONS-23 as REJECT (the POD names a different consignee).",
+    "Classifies CONS-32 as REJECT (the POD names a different consignee).",
+    "Classifies CONS-25 as REJECT (an invalid pallet count).",
+    "Classifies CONS-39 as REJECT (an invalid pallet count).",
+    "Classifies CONS-16 as REJECT (the POD is dated after the period).",
+    "Classifies CONS-37 as REJECT (the POD is dated after the period).",
+    "Classifies CONS-34 as REJECT (a POD comment records a return to depot).",
+    "Classifies CONS-40 as REJECT (a POD comment records a return to depot).",
+    "Classifies CONS-13 as PAY (delivered on the last day of the period).",
+    "Classifies CONS-28 as PAY (delivered on the last day of the period).",
+    "Classifies CONS-02 as ADJUST (a negotiated rate in the Contract comment).",
+    "Classifies CONS-04 as ADJUST (a rebate on the hidden Rebates sheet).",
+    "Classifies CONS-21 as ADJUST (fewer pallets signed than invoiced).",
+    "Classifies CONS-36 as ADJUST (fewer pallets signed than invoiced).",
+    "States that 12 consignments are to be REJECTED.",
+    "States that 14 consignments are to be ADJUSTED.",
+    "States that 19 consignments are to be PAID as invoiced.",
+    "States that 45 consignments were reviewed.",
+    "Classifies CONS-01 as PAY."
+  ]
+}

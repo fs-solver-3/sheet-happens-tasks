@@ -1,0 +1,38 @@
+I worked this from the source records rather than the workbook's own formula columns, because those formulas are wrong in several places. Each correction changes the cost:
+
+**Workbook formulas that are wrong**
+- **Burden rate lookup** points one row too low (`Burden rates!A5:B8`). Domestic profile misses its 4% and picks up a label row instead. I used the rates as the table states them: 4% domestic profile, 6.5% imported profile, 2.5% thermal break and seals, 5% hardware.
+- **Profile weight lookup** (`Profile weights!A4:C7`) leaves out P-3010, so frame profile was costed as if 1 m weighed 1 kg. I used 1.412 kg/m.
+- **P-3020 weight** is listed as 0.613 kg/m, but the bar weight gives 5.928 ÷ 6.5 = 0.912 kg/m. The lot balances confirm 0.912, so I used that.
+- **Rheintal lots L-5383, L-5474 and L-5541** are priced in euros. I converted them at the average rate for the month each was received (Sep 1.1745, Oct 1.1612) and charged burden on the US-dollar cost.
+
+**Material issues, checked against the pick lists**
+- **MI-88283** is a duplicate issue of 479.4 m of GB-12 to WO-26402. It has no pick list and would put lot L-5283 over its receipt by exactly that amount, so I excluded it.
+- **Order number typed wrong on the issue:** MI-88586 belongs to WO-26411 (not 26441), MI-88460 to WO-26417 (not 26471), and MI-88519 to WO-26423 (not 26432). I moved all three to the order on the pick list.
+- **MI-88530** is entered as 630.5 m; the pick list shows 603.5 m and the lot balance agrees, so I used 603.5 m.
+- **MI-88414** uses the lot on the pick list (L-5381 at $6.99/kg) rather than the issue record (L-5350 at $7.14/kg). This one is a judgement call: the lot balances fit either lot, and the difference is about $62 on WO-26408.
+- **MI-88391** is the extrusion die TL-4490 ($2,400) issued to WO-26411. A die is tooling, not material, so I excluded it.
+
+**Outside finishing**
+- The BPC-24117 line of $2,553 under WO-26423 is the invoice total, not a separate charge. The $2,553 payment equals the two lines on that invoice, so I excluded it.
+- The $494.10 line under WO-26411 on BPC-24112 is for KF-720 frames, but WO-26411 makes KF-600 and its 150 frames were already invoiced. It belongs to another order, so I excluded it.
+- I kept the $85 delivery charges as part of finishing (WO-26408 and WO-26444).
+
+**Good frames**
+- **WO-26408:** I excluded FGR-31437 (24 × KF-300), a product this order doesn't make, leaving 305.
+- **WO-26429:** the 6 frames pulled back and re-booked (FGR-31480) were never reversed, so they were counted twice. Good frames are 152.
+- **WO-26436:** 12 frames were scrapped on 27 Oct and the stock reversal hasn't been raised in the ERP yet. I took them off, leaving 276.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,369.09 | 231 | $127.14 | $129.60 | $568.51 favourable |
+| WO-26408 | $33,814.74 | 305 | $110.87 | $113.20 | $711.26 favourable |
+| WO-26411 | $32,054.01 | 141 | $227.33 | $203.90 | $3,304.11 adverse |
+| WO-26417 | $34,326.76 | 268 | $128.08 | $129.60 | $406.04 favourable |
+| WO-26423 | $19,354.86 | 173 | $111.88 | $112.40 | $90.34 favourable |
+| WO-26429 | $33,509.24 | 152 | $220.46 | $203.90 | $2,516.44 adverse |
+| WO-26436 | $31,534.46 | 276 | $114.26 | $113.20 | $291.26 adverse |
+| WO-26444 | $22,120.92 | 189 | $117.04 | $112.40 | $877.32 adverse |
+
+Total actual material cost: $236,084.08
+Total variance: $5,212.98 adverse

@@ -1,0 +1,157 @@
+{
+ "taskId": "7dd826ec6f3febe047d3d6c7bdada491",
+ "taskIdLabel": "AQ-SHEET-03022",
+ "title": "Hallowmere Quay DL-02 Valuation 11",
+ "domain": "engineering",
+ "status": "Handed In",
+ "sendBackCount": 0,
+ "criteriaCount": 18,
+ "gatingCount": 0,
+ "hasWorkbook": true,
+ "createdAt": "2026-12-02T00:56:16.485Z",
+ "updatedAt": "2026-12-02T08:43:45.274Z",
+ "handedInAt": "2026-12-02T08:43:45.274Z",
+ "decidedAt": null,
+ "queue": "handedIn",
+ "state": "submitted",
+ "prompt": "Hello, could you work out our own figure for Pellow & Strand's Application 11 on the Hallowmere Quay drylining package? I have to issue the payment notice this week. Kieran has done a first pass on the Valuation_Draft tab, but please work it strictly to the DL-02 sub-contract terms using the actual records in the workbook, not his draft figures.\n\nI need the following eleven figures, each in pounds to two decimals: Variations, Materials on site, Gross valuation, Retention, Contra-charges, Liquidated damages, Previously certified, Net amount due, CIS labour element, CIS deduction, and the Payment to Pellow & Strand. Please show Retention, Contra-charges, Liquidated damages, Previously certified and CIS deduction as negative figures, since they are deducted, and the other figures as positive.\n\nIn addition, could you please also tell me which variations in the register you have valued at nil, each contra-charge notice you have deducted with its amount, and the reverse charge VAT on this valuation in pounds to two decimals?\n\nCould you please provide all of the above in a table in your reply, using the item names above?",
+ "rubric": {
+  "criteria": [
+   {
+    "id": "c001",
+    "text": "The table's Variations row reads 160,404.82 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 2
+   },
+   {
+    "id": "c002",
+    "text": "The table's Materials on site row reads 33,730.80 (GBP).",
+    "gating": false,
+    "source": "golden",
+    "tolerance": "within 1.00"
+   },
+   {
+    "id": "c003",
+    "text": "The table's Gross valuation row reads 1,367,922.96 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 3
+   },
+   {
+    "id": "c004",
+    "text": "The table's Retention row reads -36,101.96 (GBP).",
+    "gating": false,
+    "source": "golden",
+    "tolerance": "within 1.00"
+   },
+   {
+    "id": "c005",
+    "text": "The table's Contra-charges row reads -16,314.70 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 4
+   },
+   {
+    "id": "c006",
+    "text": "The table's Liquidated damages row reads -8,500.00 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 1
+   },
+   {
+    "id": "c007",
+    "text": "The table's Previously certified row reads -1,171,578.91 (GBP).",
+    "gating": false,
+    "source": "golden",
+    "tolerance": "within 1.00"
+   },
+   {
+    "id": "c008",
+    "text": "The table's Net amount due row reads 135,427.39 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 1
+   },
+   {
+    "id": "c009",
+    "text": "The table's CIS labour element row reads 100,524.74 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 2
+   },
+   {
+    "id": "c010",
+    "text": "The table's CIS deduction row reads -20,104.95 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 1
+   },
+   {
+    "id": "c011",
+    "text": "The table's Payment to Pellow & Strand row reads 115,322.44 (GBP).",
+    "gating": false,
+    "source": "golden",
+    "tolerance": "within 1.00"
+   },
+   {
+    "id": "c012",
+    "text": "The reply gives Reverse charge VAT as 27,085.48 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 1.00",
+    "trapRef": 2
+   },
+   {
+    "id": "c013",
+    "text": "The reply lists VO-31 as a variation valued at nil.",
+    "gating": false,
+    "source": "trap",
+    "trapRef": 3
+   },
+   {
+    "id": "c014",
+    "text": "The reply lists VO-42 as a variation valued at nil.",
+    "gating": false,
+    "source": "trap",
+    "trapRef": 3
+   },
+   {
+    "id": "c015",
+    "text": "The reply lists four variations valued at nil.",
+    "gating": false,
+    "source": "trap",
+    "trapRef": 2
+   },
+   {
+    "id": "c016",
+    "text": "The reply lists CN-104 as a contra-charge deducted, at 6,912.40 (GBP).",
+    "gating": false,
+    "source": "trap",
+    "tolerance": "within 0.01",
+    "trapRef": 4
+   },
+   {
+    "id": "c017",
+    "text": "The reply lists CN-078 as a contra-charge deducted, at 864.00 (GBP).",
+    "gating": false,
+    "source": "golden",
+    "tolerance": "within 0.01"
+   },
+   {
+    "id": "c018",
+    "text": "The reply lists six contra-charge notices deducted.",
+    "gating": false,
+    "source": "trap",
+    "trapRef": 4
+   }
+  ]
+ }
+}

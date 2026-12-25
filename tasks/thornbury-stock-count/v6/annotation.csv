@@ -1,0 +1,17 @@
+step,kind,location,detail
+1,lookup,Variance report!A5:A28,"The report lists 24 items; tag totals come from Count tags by SUMIFS, costs from Standard costs by VLOOKUP."
+2,lookup,"Goods-in dock log!B43, GRN postings!F49","HV-3120: 400 received 15:52 after freeze, posted 1 Dec; put through the receipt, difference 915 - 920 = -5."
+3,lookup,"VMI!B4, VMI!C12","BF-M10x40: 2,500 in VMI-02/03 are Kellan's; own 4,120 - 4,200 = -80."
+4,reasoning,"Count tags!A198, Count tags!A274","HC-5530: tags 2215 and 2298 are the same pallet (R14-03, lot L26-1184); 136 - 140 = -4."
+5,reasoning,"Count tags!D104, Bin master!D111","Tag 2112 is PV-4471 (bin and lot): PV-4417 -2, PV-4471 -1."
+6,lookup,"Count tags!I254, Item master!E94",GK-220: 15 boxes x 50 + 24 = 774; 774 - 780 = -6.
+7,reasoning,"Gatehouse log!B37, Plant 1 goods-in!E26","P2-900: the gatehouse comment records 24 leaving on DN-P2-30414 at 17:20, received at Plant 1 on 1 Dec; book 88 - 24 = 64; 61 - 64 = -3."
+8,lookup,Tag control!I4,RC-07 recount of tag 2338: 108 replaces 120; 108 - 102 = +6.
+9,lookup,"Count tags!F170, Goods-in dock log!J4",P2-620: the Calvert returns note (picture) shows tag 2182's 2 pumps are customer property in for repair (RMA-2611-04); own 29 - 30 = -1.
+10,lookup,Standard costs!C136; Standard costs!C129; Standard costs!C337; Standard costs!C84; Standard costs!C41; Standard costs!C188; Standard costs!C90; Standard costs!C37; Standard costs!C267; Standard costs!C199,"Value HB-3384, HB-2210, SP-1045, FL-6630, CV-3315, HS-2208, FL-7740, CV-2268, MB-844, HS-5512 at the live FY26 standards (44.10, 38.40, 2.15, 64.75, 24.60, 18.35, 88.20, 15.70, 41.35, 22.45), not the struck re-cost rows."
+11,reasoning,"Goods-in dock log!A45, GRN postings!F43",CV-5120: GR-26-11949 arrived 1 Dec 08:05 but posted dated 30 Nov; book 300 - 120 = 180; 178 - 180 = -2.
+12,reasoning,"Works orders!E21, BOM!D4","WO-26-0412 kitted 27 Nov, not complete: components still in book, counted as WIP not on tags; add kit back: HB-3384 -2, SP-2290 -3, HV-4402 -1."
+13,lookup,Standard costs!D279,"Price unit 100 for items under GBP 1: BF-M10x40 0.14, GK-220 0.85, OR-3150 0.124 per EA; OR-3150 -450 x 0.124 = -55.80."
+14,reasoning,"Scrap postings!F20, Count tags!C109","HC-6610: SCR-26-0084 scrapped 8 of the tagged tubes at R08-01 after the freeze, dated 30 Nov, so book 52 already excludes them; good stock 52 - 52 = 0."
+15,calculation,Standard costs!C5,"Adjustment GBP = quantity x (standard price / price unit) per item, to the penny; net = -6,239.85."
+16,lookup,Approval policy!B4,"Write-off 6,239.85 is under GBP 15,000 and no item exceeds GBP 5,000: CFO sign-off not needed."

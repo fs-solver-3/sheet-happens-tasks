@@ -1,0 +1,8 @@
+step,kind,location,detail
+1,lookup,Engagement!B4:B6,"Bill at agreed rates; fees capped at 70,000; disbursements at cost, outside the cap."
+2,lookup,Rates!C4:D7,"Agreed rates: Partner 550, Associate 320, Trainee 205, Paralegal 140."
+3,lookup,Time entries!E4 (comment),"Reyes's 2.5h entry of 11 August is written off at review, so it is not billed."
+4,calculation,Time entries (matter HARW01-0003),"Billable hours: Reyes 8.0, Okafor 19.5, Lund 14.0, Davies 9.0; total 50.5."
+5,calculation,Rates agreed x hours,"Fees: 4,400; 6,240; 2,870; 1,260; total 14,770."
+6,lookup,Disbursements + hidden Prior billing,"Bill the August transcript 1,740, expert 3,200, courier 120; exclude the July transcript 1,500 already billed; total 5,060."
+7,calculation,totals + Billing history,"Total bill 14,770 + 5,060 = 19,830; cap remaining 70,000 - 48,000 - 14,770 = 7,230."

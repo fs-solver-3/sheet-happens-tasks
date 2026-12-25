@@ -1,0 +1,30 @@
+| HRG | Validated excess bed days | Validated amount |
+|---|---|---|
+| EA14Z | 5 | £2,025.00 |
+| FF31B | 7 | £2,072.00 |
+| HC04B | 6 | £2,010.00 |
+| HN12A | 10 | £3,180.00 |
+| HN13B | 5 | £1,480.00 |
+| HN14C | 5 | £1,440.00 |
+| HN22B | 10 | £3,020.00 |
+| HN24C | 3 | £822.00 |
+| LB40C | 4 | £1,084.00 |
+| MA08B | 3 | £786.00 |
+
+Total validated EBD amount: £17,919.00
+Challenge amount: £15,083.20
+
+The trust invoiced £33,002.20 for 101 excess bed days. We've validated 58 days.
+
+How I got there:
+- I recalculated every spell on the September schedule against the contract terms (5.1 to 5.4).
+- Eligibility (5.1): two spells are for patients at North Avonmere practices, so they aren't payable. WX2605543 (HN24C, practice K31274, 4 days) and WX2605787 (EA14Z, practice K32092, 4 days) are both out.
+- Trim point (5.3): the trim point has a 5-day minimum, but the trust used the raw tariff trim point. On this schedule that affects HN14C (trim point 4) and LB40C (trim point 3).
+- Critical care (5.2): I took critical care days off length of stay, matching ACP periods to spells by NHS number and checking they fell inside the spell dates.
+  - Two ACP rows carry transposed spell IDs: WX2604446 is really WX2604464 (LB40C) and WX2605719 is really WX2605791 (HN24C). I deducted those days from the right spells.
+  - Two ACP rows (WX2604190 and WX2605714) show those spell IDs but a different patient's NHS number. I didn't deduct them from those spells.
+- Data challenge outcome (5.6): the agreed outcome dated 14 October 2026 is the image on the Challenges tab. For WX2604859 (FF31B), WX2605848 (HN22B) and WX2606064 (MA08B), length of stay ends on the medically fit for discharge (MFFD) date, not the discharge date.
+- Price (5.4/5.5): I paid all HRGs at the plain EBD unit price. Clause 5.5, the HN-chapter 115% uplift (LV-2025-02), is struck through on the Contract notes tab. CV-07 varies local prices for discharges from 1 September 2026. The Tariff tab still shows 1.15 for HN HRGs, and the trust's schedule applied it, so I've treated it as no longer applying to September activity.
+- Challenge amount: the invoice line 5 total of £33,002.20 less the validated £17,919.00.
+
+One assumption to confirm before we pay: I've read the struck-through clause 5.5 together with CV-07 as ending the HN uplift for September discharges. If the uplift still applied, the validated amount would be £19,410.30.

@@ -1,0 +1,26 @@
+{
+  "criteria": [
+    "The table has one row for each of exactly these six customer parts and no others: NS-44120, NS-44121, NS-45310, NS-46602, NS-47015 and NS-48230.",
+    "States NS-44120's Q3 pieces as 31,400.",
+    "States NS-44121's Q3 pieces as 30,950.",
+    "States NS-45310's Q3 pieces as 41,450.",
+    "States NS-46602's Q3 pieces as 15,900.",
+    "States NS-47015's Q3 pieces as 57,150.",
+    "States NS-48230's Q3 pieces as 22,000.",
+    "States NS-44120's adjustment per piece as $0.6376.",
+    "States NS-44121's adjustment per piece as $0.6376.",
+    "States NS-45310's adjustment per piece as $0.4642.",
+    "States NS-46602's adjustment per piece as $1.0611.",
+    "States NS-47015's adjustment per piece as $0.3146.",
+    "States NS-48230's adjustment per piece as $0.2140.",
+    "States NS-44120's adjustment amount as $20,020.64.",
+    "States NS-44121's adjustment amount as $19,733.72.",
+    "States NS-45310's adjustment amount as $19,241.09.",
+    "States NS-46602's adjustment amount as $16,871.49.",
+    "States NS-47015's adjustment amount as $17,979.39.",
+    "States NS-48230's adjustment amount as $4,708.00.",
+    "States the total Q3 2026 steel adjustment as $98,554.33.",
+    "Identifies DM-6619 as the interim memo deducted from the Q3 total.",
+    "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,881.57."
+  ]
+}

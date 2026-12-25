@@ -1,0 +1,27 @@
+Wexcombe month 6 (September 2026 discharges) - elective EBD validation
+
+| HRG   | Validated excess bed days | Validated amount |
+|-------|---------------------------|------------------|
+| EA14Z | 5  | £2,025.00 |
+| FF31B | 7  | £2,072.00 |
+| HC04B | 6  | £2,010.00 |
+| HN12A | 10 | £3,180.00 |
+| HN13B | 5  | £1,480.00 |
+| HN14C | 5  | £1,440.00 |
+| HN22B | 10 | £3,020.00 |
+| HN24C | 5  | £1,370.00 |
+| LB40C | 5  | £1,355.00 |
+| MA08B | 3  | £786.00 |
+
+Total validated EBD amount: £18,738.00
+Challenge amount: £11,715.00
+
+(Invoiced for EBDs, line 5: 100 days, £30,453.00. Validated: 61 days, £18,738.00.)
+
+Method
+I re-ran all 295 spells on the schedule against contract section 5:
+- 5.1 eligibility: I checked GP practice codes against the ICB practice list rather than the trust's Commissioner column, which says H&T on every row. Two spells with excess days belong to North Avonmere practices, so they are removed: WX2605543 (K31274, HN24C, 4 days) and WX2605787 (K32092, EA14Z, 4 days).
+- 5.2 length of stay less adult critical care days from the ACP extract: WX2605330 HN13B (-2 days), WX2605379 FF31B (-4 days) and WX2606057 HN12A (-2 days).
+- 5.3 minimum trim point of 5: the trust used the tariff trim point even where it is below 5. This affects LB40C (3), HN14C (4) and similar HRGs. It changes WX2604464, WX2605618, WX2605672 (LB40C) and WX2604709, WX2605731, WX2606075 (HN14C).
+- Agreed data challenge outcome, trust letter 14/10/2026 (picture on the Challenges tab, ref WHT/CON/DC/2026-06): length of stay ends at the medically fit for discharge date for WX2604859 FF31B (MFFD 04/09, 9 -> 2 days), WX2605848 HN22B (MFFD 21/09, 7 -> 2 days) and WX2606064 MA08B (MFFD 26/09, 4 -> 1 day). Under clause 5.6 this applies to the month 6 invoice.
+- 5.4 price: full tariff EBD unit price. I did not apply the 75% orthopaedic factor (LV-2025-02) that we used in the month 5 challenge. Clause 5.5 is struck through on the Contract notes tab, and CV-07 varies local prices for discharges from 1 September 2026.

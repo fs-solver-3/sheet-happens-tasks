@@ -1,0 +1,28 @@
+Wexcombe month 6 (September 2026 discharges): elective excess bed day validation
+
+| HRG   | Validated excess bed days | Validated amount |
+|-------|---------------------------|------------------|
+| EA14Z | 5  | £2,025.00 |
+| FF31B | 7  | £2,072.00 |
+| HC04B | 6  | £2,010.00 |
+| HN12A | 10 | £3,180.00 |
+| HN13B | 5  | £1,480.00 |
+| HN14C | 5  | £1,440.00 |
+| HN22B | 10 | £3,020.00 |
+| HN24C | 3  | £822.00 |
+| LB40C | 4  | £1,084.00 |
+| MA08B | 3  | £786.00 |
+
+Total validated EBD amount: £17,919.00
+Challenge amount: £15,083.20
+
+(Invoiced on line 5: 101 excess bed days, £33,002.20. Validated: 58 days, £17,919.00.)
+
+Method
+I rebuilt each of the 295 spells on the EBD schedule using the contract rules (clauses 5.1 to 5.4). This is what changed from the trust's figures:
+1. Price: the HN-chapter 115% uplift (LV-2025-02, clause 5.5) is struck through on the Contract notes tab, and CV-07 changed local prices for discharges from 1 September 2026. So I priced September HN days at the plain EBD unit price. The trust's schedule still applies the 1.15 factor from the Tariff tab. On the days as billed, the uplift alone is worth £2,278.20 across HN12A, HN13B, HN14C, HN22B and HN24C.
+2. Trim point floor of 5 days (clause 5.3): the trust used the raw trim points for HN14C (4) and LB40C (3). I used 5.
+3. Critical care days (clause 5.2): I deducted adult critical care days that fall inside the spell, matching ACP periods to spells by NHS number and dates. Four ACP rows carry a spell ID that is wrong: WX2604446 and WX2605719 are transpositions of WX2604464 and WX2605791, and WX2604190 and WX2605714 belong to other patients' spells. In each case the NHS number identifies the right spell. The trust deducted none of these days. Spells affected: WX2604464, WX2605330, WX2605379, WX2605791 and WX2606057.
+4. Out-of-area patients (clause 5.1): WX2605543 (K31274, Hollins Medical Practice) and WX2605787 (K32092, Marlow Green Health Centre) are registered with North Avonmere ICB practices, even though the schedule codes them as 15X. I validated 0 days for both.
+5. Agreed data challenge outcome (14/10/2026 letter, picture on the Challenges tab): for WX2604859, WX2605848 and WX2606064, length of stay runs to the medically fit for discharge date rather than the discharge date.
+Length of stay = number of calendar days from admission to discharge (or MFFD), less critical care days. Excess days = length of stay less max(trim point, 5), with a floor of 0. Amount = excess days x EBD unit price.

@@ -1,0 +1,8 @@
+step,kind,location,detail
+1,lookup,"Contract!A6:B8, Contract!C12:C20","Zone rates A 62.00, B 78.00, C 95.00; account rates replace zone rates; fuel 9%; pay on pallets signed; written zone changes apply from their date."
+2,lookup,"Contract!C13, Contract!C15",Clause 3.2: Marrick 70.00 is live; the words giving Hartwell 66.00 are struck through. Clause 4.2: the 5% rebate words are struck through. Both were removed by Amendment No. 1 from 1 Oct 2026.
+3,lookup,Invoice!A5:F21,"14 consignments, freight per line, 9% fuel at invoice level, invoice total GBP 11,854.84."
+4,lookup,Consignees!A5:H100,"Zone letter for each consignee: Brindle & Co (CV6) is zone B, not the invoiced C."
+5,lookup,Consignees (picture),Harborne letter 19 Oct 2026: EX and TQ move from zone C to B from 2 Nov 2026; PL stays C. Dartmoor Kilns and Exe Valley Tiles are zone B.
+6,lookup,"Despatch log!A677:I677, POD returns!A5:G24","HL-6108 cancelled, no POD; HL-6109 13 pallets signed of 15."
+7,calculation,Invoice!F21,"Payable per line = pallets signed x rate x 1.09; total GBP 10,338.65; short-pay GBP 11,854.84 - GBP 10,338.65 = GBP 1,516.19."

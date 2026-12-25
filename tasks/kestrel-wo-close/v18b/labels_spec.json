@@ -1,0 +1,18 @@
+{
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet",
+   "A cell comment",
+   "A number format that hides or rescales",
+   "A cell value"
+  ]
+ },
+ "time": 3.4,
+ "aiuse": "This task was created by me with the help of Claude. I selected the manufacturing cost-close scenario and supervised the entire process. I proposed the traps, the rubric and the procedure. The workbook, the supplier's letter image, the perfect solution and the test solves were produced by the AI. I evaluated each iteration, eliminated one trap and provided actual sources for the date-swap trap."
+}

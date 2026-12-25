@@ -1,0 +1,52 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Contract terms!C12:C18",
+"4": "Schedule 7: base $844.15/st; adj = (quarter index - base)/2000 x blank wt, 4 dp; Q3 uses Q2 average; ship-to 4410 by ASN date, net of returns against Q3 shipments; corrected values used."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Contract terms!A15:C15, Contract terms!C21",
+"4": "Clause 7.4 (6% limit) is struck through - deleted by Amendment No. 2 from 1 Jul 2026. No limit."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Index!B73:B74",
+"4": "Correction notice picture: 15 May 1,058 and 22 May 1,053 replace 1,112 and 1,107."
+},
+{
+"1": "4",
+"2": "calculation",
+"3": "Index!A2:B101",
+"4": "Q2 2026 average of 13 weeks with corrections = 1,030.3077."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "Appendix B!A4:E9",
+"4": "Adjustment per piece for each of the six parts from its blank weight."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Shipments!A2:K1351, Customers!A2:E6",
+"4": "Q3 pieces: ship-to 4410 only (Hermosillo excluded), by ship date (30-Sep in, 30-Jun out), excluding $0.00 samples."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Returns!A2:I21",
+"4": "Net RMA-3316 and RMA-3318 (against Q3 ASNs); RMA-3313 is against a June ASN - not netted. Clear the Status filter: RMA-3325 and RMA-3326 (credit pending, hidden) are against Q3 ASNs - netted."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "Steel memos!F8",
+"4": "Amounts = pieces x adj; total $100,296.92; less interim DM-6619 $36,758.44; balance $63,538.48."
+}
+]
+}

@@ -1,0 +1,17 @@
+{
+ "title": "Ravelstone Foods \u2013 August 2026 DUoS shadow bill (5 LV sites)",
+ "domain": "energy",
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet"
+  ]
+ },
+ "time": 4.8,
+ "aiuse": "After researching and getting the charging note by SEPN, I developed this case study, tariff regulations and helped to develop the traps as well as writing the prompt.\nClaude also created the excel worksheet, model answer, rubric, trap answer and step notes using just one script.\nLocal tests on the task\u2019s difficulty level were done using an AI before adjusting the traps a couple of times."
+}

@@ -1,0 +1,114 @@
+{
+  "criteria": [
+    {
+      "id": "c001",
+      "source": "trap",
+      "text": "States UK EBITDA as 2,029.1.",
+      "tolerance": "0.2",
+      "trap_ref": 12
+    },
+    {
+      "id": "c002",
+      "source": "trap",
+      "text": "States DE EBITDA (translated) as 1,132.6.",
+      "tolerance": "0.6",
+      "trap_ref": 2
+    },
+    {
+      "id": "c003",
+      "source": "golden",
+      "text": "States Unadjusted EBITDA as 3,161.7.",
+      "tolerance": "0.6"
+    },
+    {
+      "id": "c004",
+      "source": "trap",
+      "text": "States Buyer Group Contract exclusions as -452.5.",
+      "tolerance": "0.3",
+      "trap_ref": 4
+    },
+    {
+      "id": "c005",
+      "source": "trap",
+      "text": "Lists Corvane Sensors s.r.o. as excluded for Oct-25 to Feb-26 only.",
+      "tolerance": "0",
+      "trap_ref": 6
+    },
+    {
+      "id": "c006",
+      "source": "trap",
+      "text": "States Corvane Sensors s.r.o.'s excluded amount as 82.8.",
+      "tolerance": "0.1",
+      "trap_ref": 10
+    },
+    {
+      "id": "c007",
+      "source": "trap",
+      "tolerance": "0",
+      "text": "Lists Norrland Fluidics AB as excluded for May-26 to Sep-26 only.",
+      "trap_ref": 1
+    },
+    {
+      "id": "c008",
+      "source": "trap",
+      "text": "States Norrland Fluidics AB's excluded amount as 125.2.",
+      "tolerance": "0.1",
+      "trap_ref": 11
+    },
+    {
+      "id": "c009",
+      "source": "trap",
+      "text": "States the Weissach Automotive Test GmbH excluded amount as 244.5.",
+      "tolerance": "0.3",
+      "trap_ref": 9
+    },
+    {
+      "id": "c010",
+      "source": "trap",
+      "text": "States Restructuring Costs as 150.0.",
+      "tolerance": "0.1",
+      "trap_ref": 7
+    },
+    {
+      "id": "c011",
+      "source": "trap",
+      "text": "States Buyer Group Charges as 150.0.",
+      "tolerance": "0.1",
+      "trap_ref": 8
+    },
+    {
+      "id": "c012",
+      "source": "trap",
+      "text": "States Earn-out EBITDA as 3,031.6.",
+      "tolerance": "1.0",
+      "trap_ref": 3
+    },
+    {
+      "id": "c013",
+      "source": "golden",
+      "text": "States the Earn-out Payment as 157.9.",
+      "tolerance": "5.0"
+    },
+    {
+      "id": "c014",
+      "source": "trap",
+      "text": "States Total Permitted Adjustments as 322.4.",
+      "tolerance": "0.1",
+      "trap_ref": 13
+    },
+    {
+      "id": "c015",
+      "source": "trap",
+      "text": "States the Management Bonus as 15.8.",
+      "tolerance": "0.5",
+      "trap_ref": 3
+    },
+    {
+      "id": "c019",
+      "source": "trap",
+      "tolerance": "0",
+      "text": "Lists Weissach Automotive Test GmbH as excluded for all twelve months, Oct-25 to Sep-26.",
+      "trap_ref": 5
+    }
+  ]
+}

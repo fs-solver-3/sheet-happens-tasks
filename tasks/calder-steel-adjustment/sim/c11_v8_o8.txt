@@ -1,0 +1,30 @@
+I worked out the Q3 adjustment from the contract terms in the workbook. There are a few things to look at before the memo goes out, because each one changes a line the buyer will check:
+
+- **Weight issue (biggest risk):** Appendix B lists blank weights of 1.5785 for NS-47015 and 1.0705 for NS-48230. Those look like kilograms: converted to pounds they match the Part master figures of 3.48 lb and 2.36 lb. I used Appendix B, because clause 7.2 says to and the filed Q2 claim (DM-6588, $41,790.01) used it too. If the pound figures are right, Q3 is short by about $6,100 and Q2 by about $5,700. Commercial should settle this with Norvane rather than us changing it on our own.
+- **Interim memo DM-6619 was overstated:** it worked out at $36,758.44 using three things the contract doesn't allow: the uncorrected index, the Part master weights, and no 6% limit. Under the method below, July alone is about $22,774. Clause 7.7 says to deduct the interim memo as issued, so the balance below does that.
+
+How I calculated it:
+
+- **Quarter index:** I averaged the 13 weekly HRC Midwest assessments for Q2 2026 to get $1,030.3077. The weeks ending 15 and 22 May use MetalsWire's corrected values (1,058 and 1,053) instead of the published 1,112 and 1,107, as clause 7.6 requires. The correction notice is an image on the Index tab, and the feed data hasn't been updated yet.
+- **Base index and limit:** the base index is $844.15. The per-piece adjustment is capped at 6% of the piece price, which limits NS-44120, NS-44121, NS-45310 and NS-46602.
+- **Pieces counted:** I included all Lansing (ship-to 4410) shipments dated 1 July to 30 September 2026, with these changes:
+  - **Left out two cancelled ASNs** (58945 and 59184). Cell comments on the Shipments tab say nothing actually shipped on them.
+  - **Left out four zero-price lines:** ASNs 58838, 58969, 59087 and 59129, totalling 1,450 pieces. They weren't invoiced at the Appendix B price, which clause 7.5 requires.
+  - **Kept two lines with mistyped part numbers** (NS-48320 and NS-47051). I assigned them to the right parts using their Calder part numbers.
+- **Returns subtracted:** only returns against Q3 shipments that already have a credit memo: CM-7726 (450 × NS-45310) and CM-7728 (200 × NS-46602).
+- **Returns not subtracted:**
+  - RMA-3313 is against a June shipment and RMA-3321 is against an October shipment.
+  - Four returns are still waiting for credit (RMAs 3325–3328, in hidden rows). Once those credits are issued, those pieces may need adjusting.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 57,150 | $0.1469 | $8,395.34 |
+| NS-48230 | 22,000 | $0.0996 | $2,191.20 |
+
+Total Q3 2026 steel adjustment: $64,979.87
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $28,221.43

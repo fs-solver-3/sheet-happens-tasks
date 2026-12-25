@@ -1,0 +1,17 @@
+{
+ "title": "Halloway Foods - checking Corrin's November 2026 gas bills",
+ "domain": "energy",
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "Workflow spreadsheet",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A number format that hides or rescales"
+  ]
+ },
+ "time": 4.2,
+ "aiuse": "I came up with the scenario, checking a gas supplier's monthly bills for a group of sites, and the billing problems it turns on. I used Claude to research real cases of these problems, to help design the traps, and to build the workbook, golden answer, rubric, trap answer and step notes from one script. I also used it to test the task against an AI model locally, and changed the traps a few times based on those results."
+}

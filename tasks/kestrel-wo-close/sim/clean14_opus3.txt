@@ -1,0 +1,38 @@
+I worked out the actual material cost for the eight orders from the workbook records. All eight orders come in over standard. Total actual cost is **$243,584.55** and total variance is **$12,713.45 adverse**.
+
+I did not use the ready-made cost columns on the issues tab. Their formulas give wrong answers, so I recalculated each line from the goods-received lot it came from, with these corrections:
+
+**Material issued**
+- **Pick lists win where the issue record disagrees.** Five issue lines were keyed differently from their pick lists, mostly with swapped digits. MI-88460 moves to WO-26417 (keyed WO-26471), MI-88519 to WO-26423 (keyed WO-26432) and MI-88586 to WO-26411 (keyed WO-26441). MI-88530 becomes 603.5 m (keyed 630.5), and MI-88414 uses lot L-5381 (keyed L-5350). Stock on lots L-5490 and L-5283 only balances on the pick-list version.
+- **MI-88283 is left out.** It repeats GB-12 lot L-5283 on WO-26402, has no pick list line, and would put the lot 479.4 m over what was received.
+- **The $2,400 extrusion die (TL-4490) charged to WO-26411 is left out.** It is a one-off tooling charge, not frame material. If you want it in, WO-26411 goes up by $2,510.40 including burden.
+- **Sash profile P-3020 weight is 0.912 kg/m, not 0.613.** The bar weight of 5.928 kg over 6.5 m gives 0.912, and the other three profiles' weights match their bar weights.
+- **Ohio Valley Extrusions added an 8% surcharge on profile shipped on or after 15 Sep 2026.** This comes from their letter pasted as an image on the supplier master tab.
+- **Rheintal (Germany) prices are treated as euros.** I converted them at the average rate for the month each lot was received, using the FX tab. This is my assumption: the workbook doesn't state the currency of those prices, so it's worth confirming.
+
+**Burden**
+- The burden formula skips the domestic-profile row. I used 4.6% for domestic profile issued from 1 Sep 2026, per the controller-approved rate in the cell comment on the burden rates tab (not yet keyed into the table). The other classes use the table rates, and anything without a class uses the 3% base. Burden is charged on the cost after surcharge and currency conversion.
+
+**Outside finishing**
+- **The $2,553 line on BPC-24117 for WO-26423 ("480 frames") is left out.** It equals the invoice's two real lines added together, which is the amount AP paid.
+- **The $494.10 line on BPC-24112 is left out of WO-26411.** It is for 81 KF-720 frames, and WO-26411 makes KF-600, so it belongs to a different order.
+- The $85 delivery charges are included.
+
+**Good frames**
+- **WO-26408:** I removed 24 KF-300 frames (receipt FGR-31437) that were booked to this KF-450 order. Without them the receipts would be 329 against an order of 320.
+- **WO-26429:** I removed 6 frames that were pulled back for rework and booked into stock a second time (FGR-31480).
+- **WO-26436:** I removed the 12 frames that QA scrapped. The stock reversal has not been raised in the system yet.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $35,746.30 | 305 | $117.20 | $113.20 | $1,220.30 adverse |
+| WO-26411 | $32,466.65 | 141 | $230.26 | $203.90 | $3,716.75 adverse |
+| WO-26417 | $36,402.08 | 268 | $135.83 | $129.60 | $1,669.28 adverse |
+| WO-26423 | $20,052.53 | 173 | $115.91 | $112.40 | $607.33 adverse |
+| WO-26429 | $34,158.38 | 152 | $224.73 | $203.90 | $3,165.58 adverse |
+| WO-26436 | $33,058.51 | 276 | $119.78 | $113.20 | $1,815.31 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $243,584.55
+Total variance: $12,713.45 adverse

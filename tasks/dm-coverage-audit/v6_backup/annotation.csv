@@ -1,0 +1,9 @@
+step,kind,location,detail
+1,lookup,Definitions!A1:B7,Reporting date 30 Sep 2026; 12-month windows; coverage denominator = active patients.
+2,calculation,Register!G2:I61 + comments,"Active = status Active, registered on/before 30 Sep 2026, and NOT recorded as left. Exclude the deregistered/deceased, DMR-158 (future reg) and DMR-130 (cell comment: left 5 Sep). Active = 53."
+3,lookup,HbA1c results + hidden Lab corrections,"Latest VALID result on/before 30 Sep 2026 within 12 months; a valid result is reportable, in range, belongs to the patient, and not voided on the Lab corrections sheet."
+4,calculation,HbA1c rows,"Not monitored: DMR-104 (future), DMR-112 (haemolysed), DMR-125 (impossible), DMR-126 (mis-filed = DMR-141), DMR-135 (voided on hidden sheet), DMR-119 (stale). Monitored = 47."
+5,lookup,Reviews!A:G,"Completed annual review, not cancelled, in window, belonging to the patient (name+dob match)."
+6,calculation,Reviews rows,"Not reviewed: DMR-137 (medication), DMR-109 (cancelled), DMR-105 (mis-filed = DMR-150), DMR-121 (>12m), DMR-144 (none). Reviewed = 48; overdue = 5."
+7,calculation,coverage + ratio,HbA1c cov 47/53 = 88.6%; review cov 48/53 = 90.5%; overdue/reviews = 5/48 = 10.4% (rounded down).
+8,lookup,Draft summary,Draft figures are the naive id-only reading; do not use them.

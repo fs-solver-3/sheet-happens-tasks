@@ -1,0 +1,64 @@
+{
+"rows": [
+{
+"1": "Marrick Stores is billed at the zone C card rate (95.00), but a cell comment on the Contract tab holds its rate at 70.00 per pallet.",
+"2": "Bills Marrick consignments at 95.00 per pallet.",
+"3": "Contract!B9",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Keep the zone card on the Contract tab; record the negotiated rate only in a cell comment; give the consignee several consignments."
+},
+{
+"1": "Crompton Retail has a 10% freight rebate recorded only on the hidden Rebates sheet; the invoice bills full freight.",
+"2": "Bills Crompton consignments at full freight.",
+"3": "Rebates!A4",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "hidden-sheet"
+},
+"6": "Keep the rebate on a hidden working sheet; give the consignee several consignments."
+},
+{
+"1": "Some consignments are cancelled in the despatch log with no proof of delivery, but are still invoiced.",
+"2": "Pays cancelled consignments that were invoiced.",
+"3": "Despatch log!F6",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Mark consignments cancelled in the despatch log and omit them from the POD, but still invoice them."
+},
+{
+"1": "A few consignments are re-keyed duplicates that share a consignment note with an earlier line; pay once.",
+"2": "Pays both the original and the re-keyed duplicate.",
+"3": "Carrier invoice!I11",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Re-enter consignments under new ids but the same consignment note."
+},
+{
+"1": "For one consignment the POD shows fewer pallets signed than the invoice billed; pay on the pallets signed, not the pallets invoiced.",
+"2": "Pays the invoiced pallets, not the fewer pallets on the POD.",
+"3": "POD!C19",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Sign for fewer pallets on the POD than the despatch/invoice shows; freight is payable on pallets signed."
+}
+]
+}

@@ -1,0 +1,23 @@
+{
+  "criteria": [
+    "States Trauma & Orthopaedics (110) incomplete pathways as 167.",
+    "States Trauma & Orthopaedics (110) waiters at 52 or more weeks as 16.",
+    "States ENT (120) incomplete pathways as 119.",
+    "States ENT (120) waiters at 52 or more weeks as 26.",
+    "States Ophthalmology (130) incomplete pathways as 149.",
+    "States Ophthalmology (130) waiters at 52 or more weeks as 17.",
+    "States Urology (101) incomplete pathways as 93.",
+    "States Urology (101) waiters at 52 or more weeks as 12.",
+    "States Dermatology (330) incomplete pathways as 110.",
+    "States Dermatology (330) waiters at 52 or more weeks as 14.",
+    "States Cardiology (320) incomplete pathways as 83.",
+    "States Cardiology (320) waiters at 52 or more weeks as 12.",
+    "States Gynaecology (502) incomplete pathways as 98.",
+    "States Gynaecology (502) waiters at 52 or more weeks as 15.",
+    "States General Surgery (100) incomplete pathways as 113.",
+    "States General Surgery (100) waiters at 52 or more weeks as 9.",
+    "States the total number of incomplete pathways as 932.",
+    "States the total number of waiters at 52 or more weeks as 121.",
+    "States the percentage of pathways waiting under 18 weeks as 57.1%."
+  ]
+}

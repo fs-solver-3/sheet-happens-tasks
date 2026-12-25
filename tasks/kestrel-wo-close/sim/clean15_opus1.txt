@@ -1,0 +1,37 @@
+I worked out the actual material cost for the eight October-closed orders from the issue records. It comes to $236,065.18, which is $5,194.08 adverse to standard for the good frames. The workbook's own formulas would give the wrong answer, so I made these corrections first:
+
+**Material issued**
+- **Wrong P-3020 weight.** The Profile weights tab lists P-3020 at 0.613 kg/m. Its bar weight of 5.928 kg over 6.5 m works out to 0.912 kg/m, so I used that. The lot balances agree with 0.912; at 0.613 they don't.
+- **Duplicate issue posting.** MI-88283 (WO-26402, GB-12, 479.4 m) has no pick list, and it would push lot L-5283 over the quantity received. I left it out.
+- **Die charge.** The OV-4490 extrusion die ($2,400, MI-88391) was issued to WO-26411. It's a one-off tooling charge, not material, so I left it out.
+- **Rheintal (Germany) prices.** I treated their lots as priced in euros, because they're a German supplier and the FX tab carries EUR rates. I converted them at the average rate for the month received (September 1.1745, October 1.1612). This affects only WO-26411 and WO-26429, and it's the one assumption you should confirm with the buyer.
+
+**Burden**
+- **Domestic profile at 4.6%, not 4.0%.** A note on the Burden rates tab says the controller approved 4.6% for domestic profile on issues from 1 September 2026 (memo FM-26-114), but it hasn't been keyed into the table yet. All issues to these orders are from September or later.
+- The other rates are as listed: imported profile 6.5%, thermal break and seals 2.5%, hardware 5%. Outside finishing carries no burden.
+
+**Outside finishing**
+- **Total keyed as a line.** On invoice BPC-24117, the $2,553 "KF-720 x 480 frames" line is the invoice total, not a charge: $1,098 + $1,455 = $2,553, which is what AP paid. I left it out of WO-26423.
+- **Misallocated line.** On BPC-24112, the $494.10 "KF-720 x 81 frames" line is charged to WO-26411, but that's a KF-600 order whose coating was already invoiced on BPC-24110. I left it out; it belongs to a KF-720 order.
+- Re-coats and delivery/collection charges invoiced against an order are included.
+
+**Good frames (from FG receipts)**
+- **WO-26408:** I excluded FGR-31437, 24 frames booked as product KF-300 against a KF-450 order. Good frames are 305.
+- **WO-26429:** The quality log shows 6 frames pulled back from the FG store, re-beaded and re-booked. FGR-31480 (6 frames) is that re-booking, so they were counted twice. Good frames are 152.
+- **WO-26436:** The quality log shows 12 frames scrapped on 27 October, and the FG reversal hasn't been raised in the ERP yet. Good frames are 276.
+
+The biggest adverse variances are on the two slider orders (WO-26411 and WO-26429). Both drew the higher-priced imported Rheintal profile and the P-3040 mullion profile.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,703.89 | 231 | $128.59 | $129.60 | $233.71 favourable |
+| WO-26408 | $34,012.34 | 305 | $111.52 | $113.20 | $513.66 favourable |
+| WO-26411 | $31,571.40 | 141 | $223.91 | $203.90 | $2,821.50 adverse |
+| WO-26417 | $33,606.02 | 268 | $125.40 | $129.60 | $1,126.78 favourable |
+| WO-26423 | $19,190.51 | 173 | $110.93 | $112.40 | $254.69 favourable |
+| WO-26429 | $33,799.35 | 152 | $222.36 | $203.90 | $2,806.55 adverse |
+| WO-26436 | $31,636.43 | 276 | $114.62 | $113.20 | $393.23 adverse |
+| WO-26444 | $22,545.24 | 189 | $119.29 | $112.40 | $1,301.64 adverse |
+
+Total actual material cost: $236,065.18
+Total variance: $5,194.08 adverse

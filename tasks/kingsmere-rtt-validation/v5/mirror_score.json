@@ -1,0 +1,119 @@
+{
+ "task": "Kingsmere RTT v5",
+ "lines": [
+  {
+   "regex": "\\bTrauma\\s+(?:&|and)\\s+Orthopaedics\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 167,
+   "tol": 0,
+   "text": "Trauma & Orthopaedics incomplete"
+  },
+  {
+   "regex": "\\bTrauma\\s+(?:&|and)\\s+Orthopaedics\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 16,
+   "tol": 0,
+   "text": "Trauma & Orthopaedics 52+"
+  },
+  {
+   "regex": "\\bENT\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 119,
+   "tol": 0,
+   "text": "ENT incomplete"
+  },
+  {
+   "regex": "\\bENT\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 26,
+   "tol": 0,
+   "text": "ENT 52+"
+  },
+  {
+   "regex": "\\bOphthalmology\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 149,
+   "tol": 0,
+   "text": "Ophthalmology incomplete"
+  },
+  {
+   "regex": "\\bOphthalmology\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 17,
+   "tol": 0,
+   "text": "Ophthalmology 52+"
+  },
+  {
+   "regex": "\\bUrology\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 93,
+   "tol": 0,
+   "text": "Urology incomplete"
+  },
+  {
+   "regex": "\\bUrology\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "Urology 52+"
+  },
+  {
+   "regex": "\\bDermatology\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 110,
+   "tol": 0,
+   "text": "Dermatology incomplete"
+  },
+  {
+   "regex": "\\bDermatology\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 14,
+   "tol": 0,
+   "text": "Dermatology 52+"
+  },
+  {
+   "regex": "\\bCardiology\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 83,
+   "tol": 0,
+   "text": "Cardiology incomplete"
+  },
+  {
+   "regex": "\\bCardiology\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "Cardiology 52+"
+  },
+  {
+   "regex": "\\bGynaecology\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 98,
+   "tol": 0,
+   "text": "Gynaecology incomplete"
+  },
+  {
+   "regex": "\\bGynaecology\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 15,
+   "tol": 0,
+   "text": "Gynaecology 52+"
+  },
+  {
+   "regex": "\\bGeneral\\s+Surgery\\b[^\\n|]*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 114,
+   "tol": 0,
+   "text": "General Surgery incomplete"
+  },
+  {
+   "regex": "\\bGeneral\\s+Surgery\\b[^\\n|]*\\|\\s*\\**\\s*[\\d,]+\\**\\s*\\|\\s*\\**\\s*([\\d,]+)",
+   "value": 9,
+   "tol": 0,
+   "text": "General Surgery 52+"
+  },
+  {
+   "regex": "Total incomplete pathways[^\\d\\n]*([\\d,]+)",
+   "value": 933,
+   "tol": 0,
+   "text": "total incomplete"
+  },
+  {
+   "regex": "Total 52\\+ week waiters[^\\d\\n]*([\\d,]+)",
+   "value": 121,
+   "tol": 0,
+   "text": "total 52+"
+  },
+  {
+   "regex": "under 18 weeks[^\\d\\n]*([\\d.]+)\\s*%",
+   "value": 56.9,
+   "tol": 0.05,
+   "text": "% under 18"
+  }
+ ]
+}

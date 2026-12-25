@@ -1,0 +1,29 @@
+{
+  "criteria": [
+    "Reports exactly eight works orders closed in October 2026: WO-26402, WO-26408, WO-26411, WO-26417, WO-26423, WO-26429, WO-26436 and WO-26444.",
+    "States WO-26402's total actual material cost as $29,167.94.",
+    "States WO-26408's total actual material cost as $35,600.99.",
+    "States WO-26411's total actual material cost as $32,178.00.",
+    "States WO-26417's total actual material cost as $36,252.12.",
+    "States WO-26423's total actual material cost as $20,002.12.",
+    "States WO-26429's total actual material cost as $33,605.57.",
+    "States WO-26436's total actual material cost as $32,948.39.",
+    "States WO-26444's total actual material cost as $21,558.06.",
+    "States WO-26402's actual material cost per good frame as $126.27.",
+    "States WO-26408's actual material cost per good frame as $117.88.",
+    "States WO-26411's actual material cost per good frame as $228.21.",
+    "States WO-26417's actual material cost per good frame as $137.32.",
+    "States WO-26423's actual material cost per good frame as $115.62.",
+    "States WO-26429's actual material cost per good frame as $221.09.",
+    "States WO-26436's actual material cost per good frame as $119.38.",
+    "States WO-26444's actual material cost per good frame as $114.06.",
+    "States WO-26408's variance as $1,414.59 adverse.",
+    "States WO-26411's variance as $3,428.10 adverse.",
+    "States WO-26417's variance as $2,037.72 adverse.",
+    "States WO-26444's variance as $314.46 adverse.",
+    "States WO-26408's good frames as 302.",
+    "States WO-26417's good frames as 264.",
+    "States the total variance (actual minus standard for the good frames) as $11,300.09 adverse.",
+    "States that WO-26423's variance is adverse (actual above standard)."
+  ]
+}

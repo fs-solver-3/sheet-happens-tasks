@@ -1,0 +1,29 @@
+Hi, you were right, the invoice is high. I checked it against the contract, the proof-of-delivery returns, the despatch log and Harborne's zone-change letter. Five things drove the difference:
+
+- HL-6108 (Garrick Trade) is cancelled in our despatch log and has no proof of delivery, so I have removed it.
+- HL-6109 (Fenwick Supply): 13 pallets were signed for, not the 15 invoiced. Clause 4.2 says freight is payable on signed pallets.
+- Marrick Stores (HL-6102) and Hartwell Homeware (HL-6103, 6106, 6111) have Schedule 2 account rates of 70 and 66. Clause 3.2 says these replace the zone rate, but Harborne billed zone rates.
+- Brindle & Co (HL-6105) is delivered to Coventry, which is zone B on our consignee master. Harborne billed zone C.
+- Harborne's letter of 19 October moves EX and TQ postcodes from zone C to zone B for collections from 2 November. That covers Dartmoor Kilns (TQ13) on HL-6104 and HL-6112, and Exe Valley Tiles (EX2) on HL-6107. They billed zone C at 95.
+
+Fuel surcharge is 9% of freight (clause 4.1), rounded per consignment.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 863.28
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 78.00 | 935.22
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 1,035.50
+HL-6111 | 66.00 | 719.40
+HL-6112 | 78.00 | 425.10
+
+Total payable: GBP 8,829.00
+Short-pay: GBP 2,025.22
+
+The invoice total is GBP 10,854.22 (freight 9,958.00 plus fuel 896.22). Under clause 5.3 we can withhold the disputed GBP 2,025.22 and pay the balance by the due date. Harborne will need a credit note or a corrected invoice.
+
+One caveat. The Contract tab shows Amendment No. 1 (signed 22 September, effective 1 October) but not what it changed in Schedule 2. I have used the Schedule 2 rates as entered in the file. Please check them against the signed amendment before we pay.

@@ -1,0 +1,29 @@
+Hi,
+
+I've checked HL-24117 against the haulage agreement, the Exeter zone letter (received 21 Oct, applies from 2 Nov), the proof-of-delivery export and the despatch log. We should pay GBP 8,829.00 and short-pay GBP 1,895.51 against the GBP 10,724.51 invoiced.
+
+What drives the difference:
+- Account rates: Marrick Stores is GBP 70 per pallet and Hartwell Homeware is GBP 66 (Schedule 2), not the zone rate.
+- Zone changes: Harborne's letter moves postcode areas EX and TQ from zone C to zone B from 2 November. Dartmoor Kilns (HL-6104, HL-6112) and Exe Valley Tiles (HL-6107) go to B. Brindle & Co (Coventry) is zone B in the consignee master, but was invoiced at C.
+- HL-6108 (Garrick Trade) is marked Cancelled in the despatch log and has no proof of delivery, so nothing is payable.
+- HL-6109 (Fenwick Supply) was invoiced for 15 pallets but only 13 were signed for on the POD.
+- The 9% fuel surcharge is applied to each consignment's freight, as the agreement requires.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 863.28
+HL-6104 | 78.00 | 1190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1105.26
+HL-6110 | 95.00 | 1035.50
+HL-6111 | 66.00 | 719.40
+HL-6112 | 78.00 | 425.10
+
+Total payable: GBP 8829.00
+Short-pay: GBP 1895.51
+
+One caveat: Contract clause 9.1 says Amendment No. 1 (signed 22 September 2026) changes Schedule 2 for collections from 1 October, but the workbook only holds that one line and not the amended terms. I have used the Schedule 2 rates as listed (GBP 70 and GBP 66). If the amendment changed either rate, the Marrick and Hartwell lines need re-checking before approval. The payable figures are rounded to the penny per consignment.

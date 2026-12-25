@@ -1,0 +1,15 @@
+{
+ "combos": {
+  "Category": "Model and project",
+  "Workbook type": "Model",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet"
+  ]
+ },
+ "time": 4,
+ "aiuse": "I worked with an AI assistant to create the workbook and supporting materials. I chose the trap approach, directed and reviewed the three traps, guided the task structure, and reviewed the figures, rubric, and reference answer for accuracy."
+}

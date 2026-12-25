@@ -1,0 +1,40 @@
+I worked out the actual material cost for all eight orders directly from the issue, receipt, finishing and quality records. Across the eight, actual cost is **$236,806.42**, which is **$5,935.32 adverse** against standard for the good frames. The workbook's own lookups would have given wrong figures, so I didn't use them. These are the corrections I made, and you may want to check them before the report goes out:
+
+**Price and burden on issued material**
+- **Sash profile (P-3020) weight:** the profile weights tab gives 0.613 kg/m, but its own bar weight (5.928 kg per 6.5 m bar) works out to 0.912 kg/m. The goods-received quantities come in lots of about 100 bars at 5.928 kg, so I used 0.912.
+- **Rheintal (German supplier) lots L-5383, L-5474 and L-5541:** I converted these from euros at the average rate for the month the goods were received.
+- **Domestic profile burden:** I used 4.6% on issues from 1 September, not the 4.0% in the table. A cell comment on the burden rates tab says the controller approved 4.6% (memo FM-26-114), but nobody has keyed it in yet.
+- **Packaging, consumables and other items with no class rate:** these take the 3.0% base rate. The workbook's lookup would return an error for them.
+- **Extrusion die (MI-88391, $2,400 on WO-26411):** I left this out. It's tooling, not material.
+
+**Issue lines corrected**
+- **MI-88586, MI-88460 and MI-88519:** these are posted to open orders, but the pick lists and normal usage per frame put them on WO-26411, WO-26417 and WO-26423. I moved them.
+- **MI-88530:** I used 603.5 m, not 630.5 m. The pick list says 603.5, and so does the balance left in lot L-5490.
+- **MI-88414:** I priced this from lot L-5381, as the pick list shows.
+- **MI-88283 (479.4 m of glazing bead on WO-26402):** I removed this. It has no pick list, and it overdraws lot L-5283 by exactly that amount.
+
+**Outside finishing**
+- **WO-26423:** I removed a $2,553 line. It's the total of invoice BPC-24117 ($1,098 + $1,455) posted a second time.
+- **WO-26411:** I removed a $494.10 charge for 81 KF-720 frames. WO-26411 makes KF-600, so this probably belongs to an open KF-720 order.
+- **Delivery/collection charges:** I kept these on the orders they were invoiced to.
+
+**Good frames**
+- **WO-26408:** I took out 24 KF-300 frames that were received against this KF-450 order.
+- **WO-26429:** I took out 6 frames that were pulled back from finished goods and then booked in a second time.
+- **WO-26436:** I took out 12 scrapped frames whose finished-goods reversal hasn't been raised yet.
+
+The two largest adverse variances, WO-26411 and WO-26429, are both slider (KF-600) orders.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $33,949.75 | 305 | $111.31 | $113.20 | $576.25 favourable |
+| WO-26411 | $32,090.65 | 141 | $227.59 | $203.90 | $3,340.75 adverse |
+| WO-26417 | $34,465.60 | 268 | $128.60 | $129.60 | $267.20 favourable |
+| WO-26423 | $19,401.54 | 173 | $112.15 | $112.40 | $43.66 favourable |
+| WO-26429 | $33,562.35 | 152 | $220.80 | $203.90 | $2,569.55 adverse |
+| WO-26436 | $31,636.43 | 276 | $114.62 | $113.20 | $393.23 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $236,806.42
+Total variance: $5,935.32 adverse

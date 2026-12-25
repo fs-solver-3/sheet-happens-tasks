@@ -1,0 +1,25 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 16 |
+| 120 ENT | 120 | 26 |
+| 130 Ophthalmology | 148 | 16 |
+| 101 Urology | 94 | 12 |
+| 330 Dermatology | 109 | 13 |
+| 320 Cardiology | 84 | 12 |
+| 502 Gynaecology | 98 | 15 |
+| 100 General Surgery | 114 | 9 |
+
+Total incomplete pathways: 935
+Total 52+ week waiters: 119
+Waiting under 18 weeks: 56.8%
+
+Method (starting from the 948 open pathways on the PTL):
+- Duplicates (policy 6.5): 3 patients have two pathways for the same treatment function and clock start, one of each pair created by the PAS migration (P553612, P726805, P644756). Each is counted once. 948 -> 945.
+- Clock stops in the outcomes extract (policy 5.3): the 1 July PAS migration gave pathways new IDs, but some outcomes were still keyed under the old Lorenzo "L-" IDs. I matched those on NHS number plus treatment function. 7 open pathways have a clock-stopping outcome (30/34/35/36) on or before 30 September: P372356, P198368, P533370, P130057, P102214, P119412, P865105. All are removed. Three L- outcomes match an NHS number but for a different treatment function (a different referral), so those pathways stay open. P468548's treatment on 3 October falls after the census, so it also stays open. 945 -> 938.
+- Insourcing treatments (policy 5.4): the week-39 validation sign-off (the image on the Validation tab, signed by J. Pemberton and A. Osei) records first definitive treatment at Harlow Vale for P735724 (25/08), P892429 (22/08) and P739688 (18/09). The PAS outcomes haven't been keyed yet. These clocks stopped, so the pathways are removed. 938 -> 935.
+- First-appointment DNAs (policy 6.3): 14 open pathways appear in the rebooking log (matched on NHS number plus treatment function). For each, the clock restarts on the date the patient contacted us to rebook, which lowers their waiting time.
+- Waiting time = completed weeks from clock start to 30/09/2026. 52+ means 52 or more completed weeks, and under 18 means 17 or fewer.
+- Patient choice: rule 7.2 (exclude PC-flagged pathways from the 52-week figure) is struck through in the transcribed access policy, which was updated for the 2026/27 reporting changes. So PC pathways are included in the 52+ count. 5 of the 6 PC-flagged pathways are 52+ weeks (one each in T&O, ENT, Ophthalmology, Cardiology and General Surgery). Under the old rule the total would have been 114.
+- For comparison, the raw PTL count on the Board summary tab gives 948 pathways and 128 at 52+ weeks (excluding PC).

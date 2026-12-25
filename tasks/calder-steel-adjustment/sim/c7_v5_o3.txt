@@ -1,0 +1,27 @@
+I worked out the Q3 2026 steel adjustment from the records: **$78,622.14 total, less the $36,758.44 interim memo, leaving $41,863.70 to bill**. Before Commercial sends it, note that the interim memo itself looks overstated.
+
+**The interim memo (DM-6619) left out the 6% cap.** It covered July shipments only. I rebuilt it exactly: it multiplies July pieces by the per-piece amounts *before* the 6% limit in clause 7.4. With the cap, July comes to $27,587.79, so the memo overcharged by **$9,170.65**. Clause 7.7 says to deduct the interim memo as issued, which is what the balance below does. Since the final total is correct, Norvane ends up paying the right overall amount. But their buyer may point out that DM-6619 was wrong.
+
+**Amendment No. 2 (14-Aug-26) is a gap I couldn't close.** It changes Schedule 7 for shipments from 1-Jul-26, but the workbook doesn't say how. I used Schedule 7 as written on the Contract terms tab. Someone should check the signed amendment, especially the 6% limit, because four of the six parts are capped.
+
+**How the numbers were built:**
+- **Prices:** the quarter index is the Q2 2026 average of the 13 weeks ending 3-Apr to 26-Jun, which is $1,038.6154 per ton. The base is $844.15, giving $0.0972 per lb. Each per-piece amount was rounded to $0.0001 and then limited to 6% of the piece price. That limit applies to NS-44120, NS-44121, NS-45310 and NS-46602. Rounding the index to the cent changes no per-piece figure.
+- **Pieces:** shipments to ship-to 4410 with ASN dates from 1-Jul to 30-Sep (536 lines).
+  - Excluded four lines invoiced at $0.00, so not at the Appendix B price: ASN-58838, 58968, 59086 and 59128 (1,450 pieces).
+  - Corrected two mistyped customer part numbers using the Calder part number: ASN-58896 "NS-48320" is NS-48230, and ASN-59030 "NS-47051" is NS-47015.
+- **Returns:** subtracted the four returns against Q3 shipments: RMA-3316 (450), RMA-3318 (200), RMA-3325 (350) and RMA-3326 (180).
+  - RMA-3325 and RMA-3326 still have their credit pending and are in rows hidden by a filter on the Returns tab. Clause 7.5 nets out returned pieces whether or not the credit has been issued, so I counted them.
+  - RMA-3313 is against a June shipment and RMA-3321 is against an October shipment, so neither counts.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo: $36,758.44
+Balance to bill: $41,863.70

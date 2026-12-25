@@ -1,0 +1,103 @@
+[
+{
+"text": "States Harwell Design Co.'s area as 7,200 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States Harwell Design Co.'s passing rent as USD 201,600.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States Harwell Design Co.'s passing rent per sq ft as 28.00.",
+"type": "answer",
+"tol": "0.01"
+},
+{
+"text": "States Castleford Media Ltd.'s area as 5,400 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States Castleford Media Ltd.'s passing rent as USD 170,100.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States Castleford Media Ltd.'s passing rent per sq ft as 31.50.",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "States Pemberton Legal LLP's area as 4,800 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States Pemberton Legal LLP's passing rent as USD 0.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States Pemberton Legal LLP's passing rent per sq ft as 0.00.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States Noxley Health Ltd.'s area as 6,500 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States Noxley Health Ltd.'s passing rent as USD 178,750.",
+"type": "trap",
+"trap": "3",
+"tol": "1"
+},
+{
+"text": "States Noxley Health Ltd.'s passing rent per sq ft as 27.50.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States Trenton Foods Ltd.'s area as 3,800 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States Trenton Foods Ltd.'s passing rent as USD 100,700.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States Trenton Foods Ltd.'s passing rent per sq ft as 26.50.",
+"type": "answer",
+"tol": "0.01"
+},
+{
+"text": "States the total let area as 27,700 sq ft.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States the total passing rent as USD 651,150.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States vacancy by area as 15.5%.",
+"type": "answer",
+"tol": "0.1"
+},
+{
+"text": "States that three of the five let suites are mis-stated on the draft roll.",
+"type": "answer",
+"tol": "0"
+}
+]

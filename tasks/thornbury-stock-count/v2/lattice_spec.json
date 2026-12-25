@@ -1,0 +1,6 @@
+{
+ "_comment": "Thornbury v2. Catch rates: v1 single try caught every value trap, missed strike + picture; T6 faded (trailer/seal link), T9 new.",
+ "traps": ["dock-receipt","vmi-consigned","dup-tag","transposed-part","uom-case","out-transfer","picture-recount","struck-std","customer-repair"],
+ "lines": {"free": 2, "dock-receipt": 1, "vmi-consigned": 1, "dup-tag": 1, "transposed-part": 3, "uom-case": 1, "out-transfer": 3, "picture-recount": 2, "struck-std": 3, "customer-repair": 2, "all": 1},
+ "catch_prob": {"dock-receipt": 0.95, "vmi-consigned": 0.95, "dup-tag": 0.9, "transposed-part": 0.9, "uom-case": 0.9, "out-transfer": 0.5, "picture-recount": 0.4, "struck-std": 0.05, "customer-repair": 0.6}
+}

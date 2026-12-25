@@ -1,0 +1,20 @@
+Notes on the basis, ahead of the table:
+
+- **Index:** The Q3 quarter index is the Q2 2026 average of the 13 weekly HRC assessments, which is $1,038.62 per short ton (unrounded: 1,038.6154). The base is $844.15.
+- **Cap:** Clause 7.4 limits the adjustment to 6% of the piece price. That limit applies on five of the six parts. Only NS-47015 and NS-48230 come in under it.
+- **Pieces:** I counted only ship-to 4410 shipments with a Q3 ASN ship date that were invoiced at the Appendix B price. I netted RMAs against Q3 ASNs: NS-45310 450, NS-46602 200, NS-47015 350 and NS-48230 180. RMA-3325 and RMA-3326 are dated November and still show "credit pending", but they are returns against Q3 shipments, so I netted them. RMA-3313 and RMA-3321 are against June and October ASNs, so I left them out.
+- **Zero-price lines:** Four Q3 lines have a unit price of 0 and aren't invoiced at the Appendix B price, so I excluded them: ASN-58838, ASN-58969, ASN-59087 and ASN-59129. That is 1,400 pieces in total.
+- **Part-number typos:** ASN-58896 is keyed as NS-48320 and ASN-59031 as NS-47051. Their Calder parts (C-71890 and C-71745) and prices match NS-48230 and NS-47015, so I counted them there (950 and 1,600 pieces). The buyer will check each line, so Commercial should confirm these two.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---|---|---|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,950 | $0.4452 | $14,224.14 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 22,770 | $0.2295 | $5,225.72 |
+
+Total Q3 2026 steel adjustment: $79,151.81
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $42,393.37

@@ -1,0 +1,52 @@
+{
+"rows": [
+{
+"1": "The Meter log prices July to December through VLOOKUP on the Tariff tab at 53.04/MWh, a figure set up on 16 March 2026. Terms PPA 4.2 makes the reset price the calculation agent's Schedule 3 indexed price. The agent's signed determination of 9 June 2026, pasted only as a picture on the Tariff tab, gives 54.36/MWh from 1 July 2026. Nothing in the file points to the picture.",
+"2": "Uses the Tariff tab's 53.04 for July to December, giving total revenue of 5,731,657 and DSCR 1.18x (breach) instead of 5,805,259 and 1.21x (pass).",
+"3": "Tariff!B10",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Leave a stale strike price in the lookup table the revenue formulas use; put the calculation agent's signed indexation determination as an uncaptioned picture beside the table, with nothing pointing to it."
+},
+{
+"1": "Seven invoices on the ledger (EUR 67,250.00 in all) are in euros, shown only by a euro number format on the amount cell, inside a 623-line ledger whose other amounts are pounds; the summary SUMIFs them as GBP.",
+"2": "Counts the euro invoices as pounds, giving total operating costs of 2,541,794 (all else right) instead of converting EUR 67,250 to GBP 57,162.",
+"3": "Operating costs ledger!G228",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Give a handful of normal-sized ledger lines a euro number format deep in a long ledger; give the EUR rate in a general currency clause on Terms that also lists other currencies."
+},
+{
+"1": "Terms 9.1 defines CFADS excluding non-cash items. The ledger is a nominal-ledger cost listing with a Type column: alongside invoices and genuinely cash journals (quarterly bank charges, company-card spend) it carries three non-cash journals: an insurance prepayment release (GBP 12,600.00, cash paid in 2025), an obsolete-spares stock write-down (GBP 6,380.00) and a T11 blade repair provision (GBP 18,500.00), GBP 37,480.00 in all.",
+"2": "Sums every ledger line by category, keeping the non-cash journals, giving total operating costs of 2,569,187 instead of 2,531,707.",
+"3": "Operating costs ledger!G624",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Turn the ledger into a nominal-ledger cost listing with a Type column; add a few cash journals and three non-cash journals (provision, prepayment release, stock write-down) at normal sizes; Terms defines CFADS excluding non-cash items."
+},
+{
+"1": "Terms row 6 still lists a 3% reset cap (PPA 4.3) that would hold the July price to 52.00 x 1.03 = 53.56, but the whole row is struck through: the clause was deleted, so the indexed 54.36 stands. Nothing else in the file mentions the cap or says it is still live.",
+"2": "Finds the picture but applies the struck-through cap, giving 53.56/MWh, total revenue 5,760,652 and DSCR 1.19x (breach) instead of 54.36, 5,805,259 and 1.21x (pass).",
+"3": "Terms!A6:C6",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keep a deleted contract clause on the Terms tab as a fully struck-through row, so a values-only read applies a cap that no longer exists."
+}
+]
+}

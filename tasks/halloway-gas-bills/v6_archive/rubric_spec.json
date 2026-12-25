@@ -1,0 +1,78 @@
+[
+ {
+  "type": "trap",
+  "trap": "1"
+ },
+ {
+  "type": "trap",
+  "trap": "2"
+ },
+ {
+  "type": "trap",
+  "trap": "2"
+ },
+ {
+  "type": "trap",
+  "trap": "3"
+ },
+ {
+  "type": "trap",
+  "trap": "10"
+ },
+ {
+  "type": "trap",
+  "trap": "4"
+ },
+ {
+  "type": "trap",
+  "trap": "5"
+ },
+ {
+  "type": "trap",
+  "trap": "5"
+ },
+ {
+  "type": "trap",
+  "trap": "9"
+ },
+ {
+  "type": "trap",
+  "trap": "6"
+ },
+ {
+  "type": "trap",
+  "trap": "9"
+ },
+ {
+  "type": "trap",
+  "trap": "6"
+ },
+ {
+  "type": "answer",
+  "trap": null
+ },
+ {
+  "type": "trap",
+  "trap": "7"
+ },
+ {
+  "type": "trap",
+  "trap": "7"
+ },
+ {
+  "type": "trap",
+  "trap": "8"
+ },
+ {
+  "type": "trap",
+  "trap": "8"
+ },
+ {
+  "type": "answer",
+  "trap": null
+ },
+ {
+  "type": "answer",
+  "trap": null
+ }
+]

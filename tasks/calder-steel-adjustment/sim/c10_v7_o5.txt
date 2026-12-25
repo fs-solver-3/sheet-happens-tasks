@@ -1,0 +1,28 @@
+I worked out the Q3 2026 adjustment for Norvane Lansing. The total is $64,910.52. After deducting the interim memo, $28,152.08 is left to bill.
+
+**How I applied the contract to the workbook data:**
+- **Quarter index (clause 7.3):** Q3 shipments use the Q2 2026 average, which is $1,030.3077 per short ton. MetalsWire sent a correction notice (pasted as an image on the Index tab) for the weeks ending 15 May and 22 May. The feed still has the old values, 1,112 and 1,107. I used the corrected values, 1,058 and 1,053, as clause 7.6 requires. With the old values the index would be about $8.15 per ton higher.
+- **Base index:** $844.15 (clause 7.1).
+- **6% limit (clause 7.4):** The cap applies to NS-44120, NS-44121, NS-45310 and NS-46602.
+- **Pieces:** I counted Q3 shipments to ship-to 4410 by ASN ship date, with these adjustments:
+  - I left out ASN-58945 and ASN-59184. The cell comments say Norvane's EDI rejected them and they were re-sent as ASN-58953 and ASN-59190, so counting them would double-count two trucks.
+  - I left out four lines invoiced at $0, because clause 7.5 covers only pieces invoiced at the Appendix B price. These are ASN-58838, ASN-58969, ASN-59087 and ASN-59129.
+  - Two lines have mistyped customer part numbers: NS-48320 and NS-47051. I assigned them by Calder part number to NS-48230 and NS-47015.
+  - I subtracted returns made against Q3 shipments: RMA-3316, RMA-3318, RMA-3325 and RMA-3326. The last two are in hidden rows and their credits are still pending, but the contract counts them anyway. RMA-3313 (against a June shipment) and RMA-3321 (against an October shipment) are not included.
+
+**Decision for you:** For NS-47015 and NS-48230, the Appendix B blank weights are 1.5785 and 1.0705. Those are exactly the kg equivalents of the Part master weights, 3.48 lb and 2.36 lb. I used Appendix B, because clause 7.2 says to use the weight "as listed in Appendix B" and the filed Q2 claim used the same figures. Please check the signed Appendix B before the memo goes out. If the agreement actually lists 3.48 lb and 2.36 lb, the total goes up by about $13,100.
+
+One other point: Amendment No. 2 changes Schedule 7 from 1 July 2026, but the workbook only has the transcribed clauses. I've assumed those clauses already include the amendment.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.1469 | $8,343.92 |
+| NS-48230 | 21,820 | $0.0996 | $2,173.27 |
+
+Total Q3 2026 steel adjustment: $64,910.52
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $28,152.08

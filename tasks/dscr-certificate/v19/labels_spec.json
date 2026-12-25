@@ -1,0 +1,15 @@
+{
+ "combos": {
+  "Category": "Model and project",
+  "Workbook type": "Model",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet"
+  ]
+ },
+ "time": 5,
+ "aiuse": "I oversaw the creation of the workbook, including the definition of 7 traps, and made the important decisions about their execution as well as the appropriate difficulty level of the traps. I proofread and approved all the figures, rubrics, and the reference answer. Also, I considered the suggestions from the AI and chose which solution to use and which one not to. The AI helped me in completing my tasks but I remained responsible for everything related to the task completion."
+}

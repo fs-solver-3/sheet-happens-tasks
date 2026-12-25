@@ -1,0 +1,142 @@
+[
+ {
+  "text": "Reports active registered patients as 53.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 42.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports the number of patients with a completed annual review in the last 12 months as 43.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports patients overdue for review as 10.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports HbA1c coverage as 79.2 percent.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports review coverage as 81.1 percent.",
+  "type": "answer"
+ },
+ {
+  "text": "Uses 30 September 2026 as the reporting date.",
+  "type": "answer"
+ },
+ {
+  "text": "Uses a 12-month window from 1 October 2025 to 30 September 2026.",
+  "type": "answer"
+ },
+ {
+  "text": "States that HbA1c coverage is 1.9 percentage points below review coverage.",
+  "type": "answer"
+ },
+ {
+  "text": "Reports that 11 active patients have no valid HbA1c in the last 12 months.",
+  "type": "answer"
+ },
+ {
+  "text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review.",
+  "type": "answer"
+ },
+ {
+  "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage.",
+  "type": "answer"
+ },
+ {
+  "text": "States that 32 active patients have both a valid HbA1c and a completed annual review.",
+  "type": "answer"
+ },
+ {
+  "text": "States that 10 active patients have a valid HbA1c but no completed annual review.",
+  "type": "answer"
+ },
+ {
+  "text": "States that 11 active patients have a completed annual review but no valid HbA1c.",
+  "type": "answer"
+ },
+ {
+  "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice.",
+  "type": "trap",
+  "trap": "1"
+ },
+ {
+  "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice.",
+  "type": "trap",
+  "trap": "2"
+ },
+ {
+  "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice.",
+  "type": "trap",
+  "trap": "3"
+ },
+ {
+  "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026.",
+  "type": "trap",
+  "trap": "4"
+ },
+ {
+  "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet.",
+  "type": "trap",
+  "trap": "5"
+ },
+ {
+  "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141.",
+  "type": "trap",
+  "trap": "6"
+ },
+ {
+  "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150.",
+  "type": "trap",
+  "trap": "7"
+ },
+ {
+  "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units.",
+  "type": "trap",
+  "trap": "8"
+ },
+ {
+  "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units.",
+  "type": "trap",
+  "trap": "9"
+ },
+ {
+  "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date.",
+  "type": "trap",
+  "trap": "10"
+ },
+ {
+  "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date.",
+  "type": "trap",
+  "trap": "11"
+ },
+ {
+  "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend.",
+  "type": "trap",
+  "trap": "12"
+ },
+ {
+  "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend.",
+  "type": "trap",
+  "trap": "13"
+ },
+ {
+  "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant.",
+  "type": "trap",
+  "trap": "14"
+ },
+ {
+  "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant.",
+  "type": "trap",
+  "trap": "15"
+ },
+ {
+  "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025.",
+  "type": "trap",
+  "trap": "16"
+ }
+]

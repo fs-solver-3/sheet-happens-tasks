@@ -1,0 +1,44 @@
+{
+ "_comment": "Thornbury v5: struck 9 lines, kitted-WO inference trap 6 lines, caught traps 1-2 lines each.",
+ "traps": [
+  "dock-receipt",
+  "vmi-consigned",
+  "dup-tag",
+  "transposed-part",
+  "uom-case",
+  "out-transfer",
+  "picture-recount",
+  "struck-std",
+  "customer-repair",
+  "backdated-grn",
+  "kitted-wo"
+ ],
+ "lines": {
+  "free": 2,
+  "dock-receipt": 1,
+  "vmi-consigned": 1,
+  "dup-tag": 1,
+  "transposed-part": 1,
+  "uom-case": 1,
+  "out-transfer": 2,
+  "picture-recount": 1,
+  "struck-std": 9,
+  "customer-repair": 1,
+  "backdated-grn": 1,
+  "kitted-wo": 6,
+  "all": 1
+ },
+ "catch_prob": {
+  "dock-receipt": 0.95,
+  "vmi-consigned": 0.95,
+  "dup-tag": 0.95,
+  "transposed-part": 0.95,
+  "uom-case": 0.95,
+  "out-transfer": 0.9,
+  "picture-recount": 0.75,
+  "struck-std": 0.05,
+  "customer-repair": 0.85,
+  "backdated-grn": 0.9,
+  "kitted-wo": 0.5
+ }
+}

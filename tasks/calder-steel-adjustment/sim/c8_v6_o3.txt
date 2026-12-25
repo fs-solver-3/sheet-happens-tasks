@@ -1,0 +1,26 @@
+I've worked out a Q3 2026 total of **$78,622.14**. After deducting interim memo DM-6619, **$41,863.70** is left to bill. These are our own numbers, worked from the records under Schedule 7 (clauses 7.1–7.7) of agreement NSS-SA-2024-07.
+
+**How it's calculated**
+- **Quarter index:** Q3 shipments use the average of the 13 Q2 2026 weekly MetalsWire assessments (3 Apr – 26 Jun), which is $1,038.6154 a ton. The base is $844.15 (I checked it against the Q4 2025 weeks). That gives $0.0972 per lb of blank weight, rounded to four decimals for each part.
+- **6% limit:** The calculated adjustment is above 6% of the piece price for four parts (NS-44120, NS-44121, NS-45310 and NS-46602), so those are capped at 6%. NS-47015 and NS-48230 come in under the limit.
+- **Pieces:** I counted Lansing (ship-to 4410) ASNs dated 1 Jul – 30 Sep, less returns, with these corrections:
+  - **Left out two cancelled ASNs:** ASN-58945 and ASN-59184. Comments in the sheet say EDI rejected them and they were re-sent as ASN-58953 and ASN-59190 on the same trucks, so counting them would double-count 700 and 950 pieces.
+  - **Left out four lines invoiced at $0:** ASN-58838, 58969, 59087 and 59129. Clause 7.5 only covers pieces invoiced at the Appendix B price.
+  - **Fixed two mistyped part numbers using the Calder part number:** NS-48320 is really NS-48230 and NS-47051 is really NS-47015.
+  - **Subtracted four returns against Q3 shipments:** RMA-3316 (450), RMA-3318 (200), RMA-3325 (350) and RMA-3326 (180). The last two are in hidden rows on the Returns tab and haven't been credited yet, but the parts are already back.
+  - **Didn't subtract two returns:** RMA-3313 is against a June shipment and RMA-3321 is against an October one.
+
+**One thing to check before the memo goes out:** Amendment No. 2 (14 Aug 2026) changes Schedule 7 for shipments from 1 July 2026, but the workbook only has the terms as summarised on the Contract terms tab. I've assumed that summary already includes the amendment. It's worth checking against the signed amendment, especially the 6% limit, since that decides four of the six lines.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo: $36,758.44
+Balance to bill: $41,863.70

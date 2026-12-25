@@ -1,0 +1,106 @@
+{
+ "_comment": "rubric order; table column regexes",
+ "lines": [
+  {
+   "regex": "\\|\\s*\\**Hastings\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 310255.74,
+   "tol": 0.1,
+   "text": "The answer table shows Hastings Metered kWh as 310,255.7 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 435035.14,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Metered kWh as 435,035.1 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){2}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 1107.0,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Maximum demand kVA as 1,107.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 10340.0,
+   "tol": 0.02,
+   "text": "The answer table shows Ashford DUoS charge as GBP 10,340.00 and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Sittingbourne\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 287628.1,
+   "tol": 0.1,
+   "text": "The answer table shows Sittingbourne Metered kWh as 287,628.1 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Hastings\\**[^|\\n]*\\|(?:[^|\\n]*\\|){1}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 4441.5522,
+   "tol": 0.1,
+   "text": "The answer table shows Hastings Chargeable kVArh as 4,441.6 kVArh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 414185.92,
+   "tol": 0.1,
+   "text": "The answer table shows Crawley Metered kWh as 414,185.9 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){2}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 1040.0,
+   "tol": 0.1,
+   "text": "The answer table shows Crawley Maximum demand kVA as 1,040.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){4}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 40.0,
+   "tol": 0.1,
+   "text": "The answer table shows Crawley Exceeded capacity kVA as 40.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 9704.49,
+   "tol": 0.02,
+   "text": "The answer table shows Crawley DUoS charge as GBP 9,704.49 and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Sittingbourne\\**[^|\\n]*\\|(?:[^|\\n]*\\|){3}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 950,
+   "tol": 0.1,
+   "text": "The answer table shows Sittingbourne Chargeable capacity kVA as 950.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Sittingbourne\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 7374.65,
+   "tol": 0.02,
+   "text": "The answer table shows Sittingbourne DUoS charge as GBP 7,374.65 and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){3}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 1250,
+   "tol": 0.1,
+   "text": "The answer table shows Maidstone Chargeable capacity kVA as 1,250.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){4}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 0.0,
+   "tol": 0.1,
+   "text": "The answer table shows Maidstone Exceeded capacity kVA as 0.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)\\s*(?:kWh|kVArh|kVA)?\\s*\\**\\s*\\|",
+   "value": 9766.83,
+   "tol": 0.02,
+   "text": "The answer table shows Maidstone DUoS charge as GBP 9,766.83 and no other figure for it."
+  },
+  {
+   "present": "Sites above MIC\\W*(?=[^\\n]*Ashford)(?=[^\\n]*Crawley)",
+   "absent": "Sites above MIC\\W*[^\\n]*(Sittingbourne|Hastings|Maidstone)",
+   "text": "The Sites above MIC line names Ashford and Crawley and no other site."
+  },
+  {
+   "regex": "Total DUoS[^\\n\\d]*?([\\d,]+\\.\\d+)",
+   "value": 45197.9,
+   "tol": 0.02,
+   "text": "The closing line gives Total DUoS as GBP 45,197.90 and no other figure for it."
+  }
+ ]
+}

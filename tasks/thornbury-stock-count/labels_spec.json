@@ -1,0 +1,17 @@
+{
+ "title": "Thornbury Hydraulics \u2013 Plant 2 FY26 year-end stock count adjustment",
+ "domain": "manufacturing",
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet"
+  ]
+ },
+ "time": 4,
+ "aiuse": ""
+}

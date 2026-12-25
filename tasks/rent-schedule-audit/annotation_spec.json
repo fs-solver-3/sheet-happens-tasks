@@ -1,0 +1,40 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Rent roll!A3:F9",
+"4": "Five let suites plus a vacant Suite 5 (5,100 sq ft); rentable area 32,800 sq ft."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Rent roll!E5 (comment)",
+"4": "Suite 2 stepped up to 31.50 per sq ft from 1 August 2026, before the valuation date."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Incentives (hidden sheet)",
+"4": "Suite 3 is rent-free to 31 December 2026, so its passing rent is nil now."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Lease abstracts!B3:B6",
+"4": "Suite 4 rent is not on the roll; the abstract gives 6,500 sq ft at 27.50 per sq ft, no rent-free."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "per suite",
+"4": "Passing rent = area x rate: 201,600; 5,400x31.50=170,100; 0; 6,500x27.50=178,750; 100,700."
+},
+{
+"1": "6",
+"2": "calculation",
+"3": "totals",
+"4": "Let area 27,700; total passing rent 651,150; vacancy 5,100/32,800 = 15.5%; three of five let suites mis-stated."
+}
+]
+}

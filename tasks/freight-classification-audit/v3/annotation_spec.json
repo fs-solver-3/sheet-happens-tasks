@@ -1,0 +1,46 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Contract!A5:C20",
+"4": "Rates, account rate, fuel 9%, pay once per pallet signed, none on returns, region zone where no area entry is in force."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Zone map!A10:C10, Zone map!E5:F12",
+"4": "CV row is struck out, so CV takes the Midlands zone, A."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Consignees (picture)",
+"4": "Letter moves EX and TQ to zone B from 2 Nov 2026."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "POD returns!A18:G46",
+"4": "Pallet labels show HL-6110 + HL-6111 repeat HL-6105, and HL-6118 + HL-6119 repeat HL-6114."
+},
+{
+"1": "5",
+"2": "lookup",
+"3": "Returns log!A5:D10",
+"4": "HL-6121 and HL-6131 returns belong to HL-6112 and HL-6113 (date and labels)."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Despatch log!I774",
+"4": "HL-6115 cancelled."
+},
+{
+"1": "7",
+"2": "calculation",
+"3": "Invoice!G41",
+"4": "Payable = pallets x rate x 1.09. Total GBP 18,212.81; short-pay GBP 24,208.90 - GBP 18,212.81 = GBP 5,996.09."
+}
+]
+}

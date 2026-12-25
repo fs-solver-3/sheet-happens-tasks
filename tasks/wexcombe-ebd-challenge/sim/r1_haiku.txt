@@ -1,0 +1,26 @@
+Wexcombe month 6 (September 2026 discharges) - elective excess bed day validation
+
+HRG    | Validated excess bed days | Validated amount
+EA14Z  | 5  | £2,025.00
+FF31B  | 14 | £4,144.00
+HC04B  | 6  | £2,010.00
+HN12A  | 10 | £2,385.00
+HN13B  | 5  | £1,110.00
+HN14C  | 5  | £1,080.00
+HN22B  | 15 | £3,397.50
+HN24C  | 5  | £1,027.50
+LB40C  | 5  | £1,355.00
+MA08B  | 6  | £1,572.00
+
+Total validated EBD amount: £20,106.00
+Challenge amount: £10,347.00 (invoiced EBDs £30,453.00 less validated £20,106.00)
+
+Method:
+- Started from the 295 spells on the trust's EBD schedule. Recomputed the billed figure from their own formula (30,453.00, 100 days), which matches the invoice line, so the schedule itself is internally consistent.
+- Eligibility (clause 5.1): excluded 7 spells whose GP practice is in North Avonmere ICB (practice list), so nothing is paid for them. All spells are elective admission methods (11, 12, 13) and all discharge in September.
+- Length of stay (5.2): calendar-day changes from admission to discharge, less adult critical care days from the ACP extract. Critical care periods were clipped to each spell's dates and counted once; 12 scheduled spells had critical care days deducted (e.g. WX2605330, WX2606057).
+- Trim point (5.3): the tariff trim point, with the 5-day contract minimum applied (this applies to LB40C, HN14C and the other HRGs whose tariff trim is below 5). Excess days = LoS less trim, floored at zero.
+- Price (5.4, 5.5): tariff EBD unit price; HN-chapter HRGs at 75% (LV-2025-02). Amounts rounded to the penny per spell and summed.
+- Month 5 challenge credit note (WHT-CN-26-05-031) relates to August discharges under 5.6 and is not netted against September.
+
+Caveat to check before sign-off: CV-07 (signed 27/08/2026) varies local prices for discharges from 1 September 2026, but the Tariff tab was last loaded in April (v1) and the workbook does not hold the CV-07 price schedule. Validated figures use the Tariff tab EBD prices as loaded. If CV-07 changed any of the ten HRG unit prices above, the amounts need recalculating against the signed Schedule 3.

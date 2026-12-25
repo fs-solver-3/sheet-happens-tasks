@@ -1,0 +1,20 @@
+{
+ "title": "Harborne Logistics invoice HL-24117 check (w/c 16 Nov 2026)",
+ "domain": "logistics",
+ "combos": {
+  "Category": "Review a Draft",
+  "Workbook type": "Workflow-Spreadsheet",
+  "Kind of task": "Structured-Report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Format",
+   "Embedded-Image",
+   "Formula-Text",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.3,
+ "aiuse": "DRAFT for you to edit: I designed the scenario and traps with an AI assistant. It generated the workbook data, the carrier's zone-change letter image, the golden answer and the rubric from that design, and I checked the figures against the workbook. After test runs I changed the task: I added a deleted rebate clause, a lookup check column on the invoice and a new consignee account, made the amendment wording less specific, moved the deleted terms inside live clauses, and added a rate history with a wrong lookup."
+}

@@ -1,0 +1,24 @@
+I've worked out the Q3 2026 steel adjustment, and the balance to bill Norvane after deducting the interim memo is $40,826.26. Several entries in the workbook would have led to a wrong figure if taken at face value, so I corrected them as follows:
+
+- **Quarter index ($1,030.3077/ton):** Q3 shipments use the Q2 2026 average (clause 7.3). The Index tab still has the original prices for the weeks ending 15 and 22 May ($1,112 and $1,107). A MetalsWire correction notice is pasted as a picture on that tab and gives $1,058 and $1,053, and clause 7.6 says to use corrected values. Taking off the $844.15 base leaves $186.1538 per ton.
+- **Blank weights:** The Appendix B tab lists NS-47015 at 1.5785 and NS-48230 at 1.0705. Those are kilograms: they equal exactly 3.48 lb and 2.36 lb, which is what the Part master shows. Clause 7.2 is in pounds, so I used 3.48 and 2.36.
+- **6% cap (clause 7.4):** The cap applies to NS-44120, NS-44121, NS-45310 and NS-46602.
+- **Pieces:** I counted shipments to ship-to 4410 dated 1 July to 30 September.
+  - I excluded two cancelled ASNs, ASN-58945 and ASN-59184. Cell notes on the Shipments tab say each was rejected by Norvane's EDI and re-sent under a new number, so counting them would double-count.
+  - I excluded four lines invoiced at $0 (ASN-58838, 58969, 59087 and 59129). Clause 7.5 only covers pieces invoiced at the Appendix B price.
+  - Two lines had mistyped part numbers (NS-48320 and NS-47051). I assigned them to the correct parts using the Calder part number.
+- **Returns:** I subtracted four returns made against Q3 shipments: RMA-3316, RMA-3318, RMA-3325 and RMA-3326. The last two are still waiting for their credit and sit in hidden rows on the Returns tab, but clause 7.5 counts returned pieces whether or not they've been credited.
+- **Q2 claim (DM-6588):** This used the same kilogram weights. I recalculated it and got exactly the $41,790.01 that was filed, so NS-47015 and NS-48230 were under-billed in Q2. That's a separate issue for Commercial to decide on; it isn't included here.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $77,584.70
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $40,826.26

@@ -1,0 +1,88 @@
+[
+{
+"text": "States total generation as 109,109 MWh.",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "States revenue for July to December as GBP 3,031,059.",
+"type": "trap",
+"trap": "1",
+"tol": "2"
+},
+{
+"text": "States revenue for October to December as GBP 2,140,588.",
+"type": "trap",
+"trap": "2",
+"tol": "2"
+},
+{
+"text": "States December revenue as GBP 717,715.",
+"type": "trap",
+"trap": "1",
+"tol": "2"
+},
+{
+"text": "States total revenue as GBP 5,805,259.",
+"type": "trap",
+"trap": "7",
+"tol": "2"
+},
+{
+"text": "States O&M costs as GBP 1,022,835.",
+"type": "trap",
+"trap": "6",
+"tol": "2"
+},
+{
+"text": "States insurance costs as GBP 77,575.",
+"type": "answer",
+"tol": "2"
+},
+{
+"text": "States spares costs as GBP 620,177.",
+"type": "trap",
+"trap": "5",
+"tol": "2"
+},
+{
+"text": "States administration costs as GBP 377,262.",
+"type": "trap",
+"trap": "5",
+"tol": "2"
+},
+{
+"text": "States total operating costs as GBP 2,411,880.",
+"type": "trap",
+"trap": "3",
+"tol": "2"
+},
+{
+"text": "States CFADS as GBP 3,393,379.",
+"type": "answer",
+"tol": "2"
+},
+{
+"text": "States total debt service as GBP 2,801,950.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States the DSCR as 1.21x.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States the DSCR covenant result as pass.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States the DSCR headroom as 0.01x.",
+"type": "answer",
+"tol": "0"
+}
+]

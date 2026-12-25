@@ -1,0 +1,23 @@
+Q3 2026 steel adjustment for Norvane Lansing is $79,151.81, and the balance to bill after the interim memo is $42,393.37. I computed it from the workbook only.
+
+**Basis**
+- **Quarter index:** Under clause 7.3 this is the average of the 13 Q2 2026 weekly assessments, $1,038.6154 per short ton. The base is $844.15 (clause 7.1).
+- **Cap:** Clause 7.4 limits the adjustment to 6% of the piece price. It applies to five of the six parts and binds on four of them: NS-44120, NS-44121, NS-45310 and NS-46602. NS-47015 and NS-48230 come in under their caps.
+- **Mistyped part numbers:** ASN-58896 shows NS-48320 and ASN-59031 shows NS-47051. The Calder part numbers and prices match NS-48230 and NS-47015, so I treated both as typos and included them.
+- **Zero-price lines excluded:** Four ASN lines have a $0.00 unit price (ASN-58838, 58969, 59087 and 59129). They total 1,450 pieces. Clause 7.5 covers only pieces invoiced at the Appendix B price, so I left them out.
+- **Returns deducted:** RMA-3316, 3318, 3325 and 3326 were against Q3 shipments, so they are netted out. RMA-3325 and 3326 are still awaiting credit, but the parts were received, so I deducted them.
+- **Returns not deducted:** RMA-3313 was against a June shipment and RMA-3321 against an October shipment.
+- **Amendment No. 2:** The workbook only says it amends Schedule 7 for shipments from 1 July 2026. It doesn't give the terms, so I applied clauses 7.1 to 7.7 as transcribed. Please check the amendment's actual terms before the memo goes out.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---|---|---|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,950 | $0.4452 | $14,224.14 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 22,770 | $0.2295 | $5,225.72 |
+
+Total Q3 2026 steel adjustment: $79,151.81
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $42,393.37

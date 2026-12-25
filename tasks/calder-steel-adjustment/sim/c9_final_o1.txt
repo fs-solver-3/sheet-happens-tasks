@@ -1,0 +1,26 @@
+I used the contract terms as written in the workbook and applied the 6% cap. The interim memo DM-6619 ($36,758.44) matches July shipments with **no** cap applied. With the cap, July comes to $27,587.79, so that memo overbilled by about $9,170.65. The workbook says Amendment No. 2 (signed 14-Aug-26) changes Schedule 7 for shipments from 1 July 2026, but it doesn't say what changed. The Contract terms tab still lists the cap (clause 7.4).
+
+**Decision for you:** please check the signed Amendment No. 2 before the memo goes out. If it removed the cap, the Q3 total would be about $104,769.80, not the figure below.
+
+How I got the numbers:
+- **Index:** Q3 shipments use the Q2 2026 average of the 13 weekly readings, $1,038.6154 per short ton. The base is $844.15 (clause 7.1). The workbook has no index corrections.
+- **6% cap:** it limits five of the six parts. Only NS-47015 comes in under it.
+- **Shipments counted:** Lansing (ship-to 4410), shipped 1 Jul to 30 Sep, with ASN lines invoiced at the Appendix B price.
+- **Left out:**
+  - ASN-58945 and ASN-59184: cancelled and re-sent as ASN-58953 and ASN-59190, per the cell comments.
+  - Four no-charge lines invoiced at $0: ASN-58838, 58969, 59087 and 59129.
+- **Fixed part numbers:** two lines have typos in the customer part. ASN-58896 says NS-48320 and ASN-59031 says NS-47051. I counted them under NS-48230 and NS-47015, matching their Calder part numbers.
+- **Returns taken off:** RMA-3316, RMA-3318, RMA-3325 and RMA-3326, all against Q3 shipments. RMA-3325 and RMA-3326 are on hidden rows and their credits are still pending. RMA-3313 (June shipment) and RMA-3321 (October shipment) are not included.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $41,863.70

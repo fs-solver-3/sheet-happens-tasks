@@ -1,0 +1,28 @@
+{
+"rows": [
+{
+"1": "One operating-cost invoice on the ledger is in euros, shown only by the euro number format on its amount cell; the column header is 'Amount (GBP)' and the summary SUMIFs it as GBP.",
+"2": "Counts the O&M euro invoice as GBP 600,000 instead of converting EUR 600,000 to GBP 510,000.",
+"3": "Operating costs ledger!D77",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Give one ledger line a euro number format while the header and SUMIF treat the column as GBP; put the EUR rate on the Terms tab."
+},
+{
+"1": "The Total revenue cell on the Meter log sums only to mid-November: its formula is =SUM(C2:C320), leaving out the last 46 days.",
+"2": "Takes the Total revenue cell (4,657,380) instead of summing all 365 days (5,673,668).",
+"3": "Meter log!C367",
+"4": {
+"sel": "formula-semantics"
+},
+"5": {
+"sel": "formula-text"
+},
+"6": "Set the Total revenue cell range one block short so it omits the final weeks while every daily row is present."
+}
+]
+}

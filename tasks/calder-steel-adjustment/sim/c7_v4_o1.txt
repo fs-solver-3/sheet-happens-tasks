@@ -1,0 +1,40 @@
+I've worked out the Q3 2026 adjustment for Lansing from the workbook: **$77,737.62** in total, and **$40,979.18** left to bill after the interim memo. I followed Schedule 7 as written on the Contract terms tab.
+
+**Quarter index: $1,030.3077 per ton.** This is the average of the 13 weekly HRC Midwest prices for weeks ending in Q2 2026. It uses the MetalsWire correction notice dated 2 Jun 2026, which is a picture pasted on the Index tab. That notice changes the weeks ending 15 May (1,112 to 1,058) and 22 May (1,107 to 1,053). The Index tab's own figures were never updated, so its Q2 average would read $1,038.6154. That would overstate the memo by about $2,300, and since clause 7.6 says corrected values are used, I used them. The base index is $844.15.
+
+**Pieces:** 217 Lansing (ship-to 4410) shipments dated 1 Jul to 30 Sep, adjusted as follows:
+- **Five shipments booked under the wrong part number, kept and moved to the right part.** The Calder part numbers and prices match NS-48230 and NS-47015:
+  - ASN-58896: 950 pcs entered as "NS-48320"
+  - ASN-59030: 1,600 pcs entered as "NS-47051"
+- **Four shipments invoiced at $0, left out.** Clause 7.5 only covers pieces invoiced at the Appendix B price:
+  - ASN-58838: 300 × NS-46602
+  - ASN-58968: 400 × NS-44120
+  - ASN-59086: 250 × NS-44121
+  - ASN-59128: 500 × NS-47015
+- **Two returns netted out because they were against Q3 shipments:**
+  - RMA-3316: 450 × NS-45310
+  - RMA-3318: 200 × NS-46602
+- **Two returns not netted out because the original shipments fall outside Q3:**
+  - RMA-3313 is against a June shipment.
+  - RMA-3321 is against an October shipment.
+
+**6% cap:** The cap applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602. NS-47015 and NS-48230 get the full calculated amount.
+
+**Interim memo:** DM-6619, $36,758.44, dated 21 Aug 2026, is deducted under clause 7.7.
+
+**Two things to check before sending:**
+- **Amendment No. 2:** The workbook says it amends Schedule 7 for shipments from 1 July 2026, but doesn't say what changed. I've assumed the Contract terms tab already includes it. Please check the signed amendment.
+- **Q2 claim:** Recalculating the filed Q2 claim gives $47,504.40, one cent more than what was filed ($47,504.39).
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 57,150 | $0.3239 | $18,510.89 |
+| NS-48230 | 22,000 | $0.2197 | $4,833.40 |
+
+Total Q3 2026 steel adjustment: $77,737.62
+Less interim memo: $36,758.44
+Balance to bill: $40,979.18

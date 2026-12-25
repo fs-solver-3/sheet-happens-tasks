@@ -1,0 +1,28 @@
+Hi, you were right that it looks high. I've re-checked HL-24117 against the haulage agreement, the proof-of-delivery returns and the consignee master data, and I make the payable amount GBP 8,829.00 against the GBP 10,724.51 invoiced. Payable includes the 9% fuel surcharge.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 863.28
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 78.00 | 935.22
+HL-6108 | 0.00 | 0.00
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 1,035.50
+HL-6111 | 66.00 | 719.40
+HL-6112 | 78.00 | 425.10
+
+Why it differs:
+- Account rates (clause 3.2, Schedule 2) replace the zone rate: Marrick Stores 70 (HL-6102) and Hartwell Homeware 66 (HL-6103, 6106, 6111). Harborne billed zone rates of 95 and 78.
+- Harborne's zone change letter (received 21 Oct) moved Exeter (EX) and Torquay (TQ) postcodes from zone C to B for collections from 2 November. Dartmoor Kilns (TQ13) and Exe Valley Tiles (EX2) are therefore zone B at 78, not 95 (HL-6104, 6107, 6112). Plymouth (PL) stays zone C at 95.
+- Brindle & Co (Coventry) is zone B on our consignee master, not C, so 78 (HL-6105).
+- HL-6108 (Garrick Trade, 6 pallets) is Cancelled on our despatch log and has no proof of delivery, so nothing is payable.
+- HL-6109 (Fenwick Supply): 15 pallets invoiced but only 13 signed for (clause 4.2), so I paid 13.
+- Fuel surcharge is 9% of the corrected freight (GBP 8,100.00), which is GBP 729.00.
+
+One caveat: Contract clause 9.1 says Amendment No. 1 (signed 22 Sep 2026) changes Schedule 2 for collections from 1 Oct 2026. The workbook doesn't show the amendment text, so I've taken the Schedule 2 rates on the Contract tab as the current ones. Please confirm that with whoever holds the signed amendment.
+
+Total payable: GBP 8,829.00
+Short-pay: GBP 1,895.51

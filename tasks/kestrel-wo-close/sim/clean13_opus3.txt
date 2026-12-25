@@ -1,0 +1,43 @@
+I worked out the actual cost for the eight orders closed in October: WO-26402, 26408, 26411, 26417, 26423, 26429, 26436 and 26444. The total comes to **$236,806.42**, which is **$5,935.32 adverse** against standard. Most of that comes from WO-26411 and WO-26429. Both used profile bought from Rheintal, a German supplier, and that profile costs more once converted to US dollars.
+
+I didn't use the workbook's own formulas, because they give wrong answers. Each line below changes the figures, so please check them before the report goes out.
+
+**Errors in the workbook's formulas**
+- **Profile weight lookup:** the lookup that converts profile from metres to kilograms misses P-3010. Those issues were costed per metre at the per-kilogram price. I converted every profile issue to kilograms.
+- **P-3020 weight:** the "Weight" column says 0.613 kg/m. The bar weight divided by bar length gives 0.912, so I used 0.912.
+- **Burden rate lookup:** the lookup skips the "Profile – domestic" row, so those issues get no burden rate.
+- **Domestic profile burden rate:** I used 4.6% for issues from 1 Sep 2026, not the 4% in the table. A cell comment on the Burden rates sheet says the controller approved 4.6% (memo FM-26-114) but it hasn't been entered yet. Imported profile is 6.5%, thermal break and seals 2.5%, hardware 5%.
+- **Euro prices:** the three Rheintal lots are priced in euros. I converted them at the average rate for the month each was received, as the FX sheet says to.
+
+**Issue records corrected against the pick lists**
+- **MI-88283** (WO-26402, glazing bead, 479.4 m) is dropped. It has no pick-list line and would put the lot 479 m over what was received.
+- **MI-88530** (WO-26444) is 603.5 m, not 630.5 m. The pick list agrees, and the larger figure over-draws the lot.
+- **MI-88586, MI-88460 and MI-88519** were booked to other orders. The pick lists put them on WO-26411, 26417 and 26423, and I followed the pick lists.
+- **MI-88414** (WO-26408) is costed from lot L-5381, as on the pick list, not L-5350.
+- **MI-88391** is a $2,400 one-off extrusion die booked to WO-26411. It's tooling, not material, so I left it out.
+
+**Outside finishing**
+- Delivery charges are included for WO-26408 and WO-26444.
+- On invoice BPC-24117, the $2,553 line for "480 frames" just repeats the total of the two real lines ($1,098 + $1,455). The payment matches $2,553, so I left the line out.
+- On invoice BPC-24112, the $494.10 line for 81 KF-720 frames is coded to WO-26411, which makes KF-600. That order's coating is already charged on BPC-24110, so I left it out.
+
+**Good frames (from FG receipts, adjusted for the quality log)**
+- **WO-26408:** I removed a 24-frame KF-300 receipt that was posted to this KF-450 order.
+- **WO-26429:** I removed 6 frames. They were pulled back, re-beaded and booked in again, but the first receipt was never reversed, so they were counted twice.
+- **WO-26436:** I removed 12 frames that were scrapped. The quality log says the ERP reversal hasn't been raised yet.
+
+The ERP still needs fixing for the mis-booked issues and these two missing frame reversals, and the burden table still shows the old domestic rate.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $33,949.75 | 305 | $111.31 | $113.20 | $576.25 favourable |
+| WO-26411 | $32,090.65 | 141 | $227.59 | $203.90 | $3,340.75 adverse |
+| WO-26417 | $34,465.60 | 268 | $128.60 | $129.60 | $267.20 favourable |
+| WO-26423 | $19,401.54 | 173 | $112.15 | $112.40 | $43.66 favourable |
+| WO-26429 | $33,562.35 | 152 | $220.80 | $203.90 | $2,569.55 adverse |
+| WO-26436 | $31,636.43 | 276 | $114.62 | $113.20 | $393.23 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $236,806.42
+Total variance: $5,935.32 adverse

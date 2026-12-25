@@ -1,0 +1,44 @@
+{
+ "_comment": "v14: 30 lines (WTG04 A dropped: Halvard 96.5 meets it); 36 h shown only as a ceiling in Halvard service-excused column. Was v13: 31 lines. T1 12 + LD; T8 8; T12 (amended service allowance, unmarked 4.3(b)) 6 own + shares; catch rates from live check #1 where known.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests",
+  "T12-unmarked-amended-allowance"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 12,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 0,
+  "T4-overlap": 0,
+  "T5-service-allowance": 0,
+  "T6-local-time": 1,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 8,
+  "T9-wo-only-stop": 1,
+  "T10-hidden-owner-requests": 0,
+  "T12-unmarked-amended-allowance": 5,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.2,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.65,
+  "T9-wo-only-stop": 0.95,
+  "T10-hidden-owner-requests": 0.95,
+  "T12-unmarked-amended-allowance": 0.5
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "label": "Frontier model C",
+ "attempt": 1,
+ "score": 0.5,
+ "passed": false,
+ "lines": [
+  {
+   "line": 1,
+   "text": "The table's Variations row reads 160,404.82 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 2,
+   "text": "The table's Materials on site row reads 33,730.80 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 3,
+   "text": "The table's Gross valuation row reads 1,367,922.96 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 4,
+   "text": "The table's Retention row reads -36,101.96 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 5,
+   "text": "The table's Contra-charges row reads -16,314.70 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 6,
+   "text": "The table's Liquidated damages row reads -8,500.00 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 7,
+   "text": "The table's Previously certified row reads -1,171,578.91 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 8,
+   "text": "The table's Net amount due row reads 135,427.39 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 9,
+   "text": "The table's CIS labour element row reads 100,524.74 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 10,
+   "text": "The table's CIS deduction row reads -20,104.95 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 11,
+   "text": "The table's Payment to Pellow & Strand row reads 115,322.44 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 12,
+   "text": "The reply gives Reverse charge VAT as 27,085.48 (GBP). Tolerance: within 1.00",
+   "met": false
+  },
+  {
+   "line": 13,
+   "text": "The reply lists VO-31 as a variation valued at nil.",
+   "met": true
+  },
+  {
+   "line": 14,
+   "text": "The reply lists VO-42 as a variation valued at nil.",
+   "met": true
+  },
+  {
+   "line": 15,
+   "text": "The reply lists four variations valued at nil.",
+   "met": false
+  },
+  {
+   "line": 16,
+   "text": "The reply lists CN-104 as a contra-charge deducted, at 6,912.40 (GBP). Tolerance: within 0.01",
+   "met": true
+  },
+  {
+   "line": 17,
+   "text": "The reply lists CN-078 as a contra-charge deducted, at 864.00 (GBP). Tolerance: within 0.01",
+   "met": true
+  },
+  {
+   "line": 18,
+   "text": "The reply lists six contra-charge notices deducted.",
+   "met": true
+  }
+ ],
+ "digest": {
+  "answer": "Here is the Interim Valuation No. 11 calculation for **Pellow & Strand Interiors Ltd** on the **Hallowmere Quay (Block B) DL-02 drylining, partitions & ceilings sub-contract**, prepared strictly in accordance with the DL-02 sub-contract terms as at the Interim Valuation Date of **31 October 2026**.\n\n---\n\n### 1. Summary Valuation Table (Application No. 11)\n\n| Item | Amount (£) | Basis / Sub-Contract Reference |\n|---|---:|---|\n| Measured work (AV %) | 1,173,787.34 | Priced schedule at Contractor's assessed % complete as at 31-Oct-26 (`Measured_Work!L176`; Clause 2.3(a)) |\n| **Variations** | **148,880.64** | CVI-instructed variations at agreed or AV assessed value; disputed (amber) and uninstructed items valued at nil (Clause 3.1) |\n| **Materials on site** | **33,730.80** | Unfixed materials delivered to site on or before 31-Oct-26 at AV verified invoice value (Clause 2.4) |\n| **Gross valuation** | **1,356,398.78** | Sum of Measured work (£1,173,787.34), Variations (£148,880.64), and Materials on site (£33,730.80) (Clause 2.3) |\n| **Retention** | **-36,101.96** | 3% of gross (£40,691.96) capped at the 2.5% Retention Limit of the £1,444,078.25 Sub-Contract Sum (Clauses 4.1 & 4.2) |\n| **Contra-charges** | **-16,314.70** | Cumulative non-withdrawn contra-charge notices served on or before 31-Oct-26 (Clause 5.1) |\n| **Liquidated damages** | **-11,250.00** | Section A: 2 weeks @ £1,500/wk (£3,000.00) + Section B: 3 weeks @ £2,750/wk (£8,250.00) up to 31-Oct-26 (Clause 6.1) |\n| **Previously certified** | **-1,171,578.91** | Cumulative net certified to Cert 10, excluding cancelled Cert 6 (£122,384.96) (Clause 7.1) |\n| **Net amount due** | **121,153.21** | Gross valuation less retention, contra-charges, liquidated damages, and previously certified (Clause 7.1) |\n| CIS materials element | 34,902.65 | Per PSI CIS materials statement for Application 11 (`CIS_Record!C17`; Clause 8.1) |\n| **CIS labour element** | **86,250.56** | Net amount due (£121,153.21) less CIS materials element (£34,902.65) (Clause 8.1) |\n| **CIS deduction** | **-17,250.11** | 20% deduction rate applied to CIS labour element of £86,250.56 (Clause 8.1) |\n| **Payment to Pellow & Strand** | **103,903.10** | Net amount due (£121,153.21) less CIS deduction (£17,250.11) |\n| **Reverse charge VAT** | **24,230.64** | 20% standard rate VAT accounted for by Contractor on Net amount due (£121,153.21) before CIS deduction (Clause 8.2) |\n\n---\n\n### 2. Variations Valued at Nil\n\nUnder **Clause 3.1**, only Variations instructed in writing by a Contractor's Variation Instruction (CVI) are valued, and where the valuation of a Variation is disputed (highlighted as **amber rows** in `VO_Register` where the Contractor's assessment is below 85% of the Sub-Contractor's quotation and not yet agreed), **nil** is included until agreed or determined.\n\nThe **five variations** in the register valued at **£0.00 (nil)** are:\n\n| VO No. | CVI Ref | Description | PSI Quotation (£) | AV Assessed (£) | Status / Reason for Nil Valuation |\n|---|---|---|---:|---:|---|\n| **VO-31** | CVI-131 | Stair core lining upgrade L4-L6 | 8,155.00 | 5,949.27 | **Valuation disputed** (Amber row in register: AV assessment is 72.95% of quote; not agreed — include at nil under Clause 3.1) |\n| **VO-37** | CVI-137 | Additional attendance on M&E first fix L5-L6 | 11,994.83 | 8,841.27 | **Valuation disputed** (Amber row in register: AV assessment is 73.71% of quote; not agreed — include at nil under Clause 3.1) |\n| **VO-42** | CVI-142 | Extended working hours - Sep-26 | 18,194.62 | 12,800.43 | **Valuation disputed** (Amber row in register: AV assessment is 70.35% of quote; not agreed — include at nil under Clause 3.1) |\n| **VO-44** | *None* | Additional bulkhead to L6 plant deck interface | 2,045.00 | — | **Awaiting CVI** (No written CVI issued; quoted 03-Nov-26 after Valuation Date — excluded under Clause 3.1) |\n| **VO-46** | *None* | Ceiling to L6 roof terrace access corridor | 3,670.00 | — | **Awaiting CVI** (No written CVI issu …",
+  "steps": [
+   {
+    "kind": "did",
+    "text": "file_editor {\"command\":\"view\",\"path\":\"/app\",\"summary\":\"View files in /app directory\",\"security_risk\":\"LOW\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "Here's the files and directories up to 2 levels deep in /app, excluding hidden items:\n/app/\n/app/openhands-runner/\n/app/openhands-runner/pyproject.toml\n/app/openhands-runner/src/\n/app/openhands-runner/uv.lock\n/app/workbook.xlsx"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"summary\":\"Inspect all sheets and cell contents of workbook.xlsx\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nprint('Sheets:', wb.sheetnames)\\nfor name in wb.sheetnames:\\n    print('='*80)\\n    print('SHEET:', name)\\n    ws = wb[name]\\n    ws_val = wb_ …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hprint('Sheets:', wb.sheetnames)\n\u001b[?2004l\u001b[?2004hfor name in wb.sheetnames:\n\u001b[?2004l\u001b[?2004h    print('='*80)\n\u001b[?2004l\u001b[?2004h    print('SHEET:', name)\n\u001b[?2004l\u001b[?2004h    …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"security_risk\":\"LOW\",\"summary\":\"Inspect VO_Register, MOS_Schedule, Remedials_Log, and NCR_Log sheets\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nfor name in ['VO_Register', 'MOS_Schedule', 'Remedials_Log', 'NCR_Log']:\\n    print('='*80)\\n    print('S …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hfor name in ['VO_Register', 'MOS_Schedule', 'Remedials_Log', 'NCR_Log']:\n\u001b[?2004l\u001b[?2004h    print('='*80)\n\u001b[?2004l\u001b[?2004h    print('SHEET:', name)\n\u001b[?2004l\u001b[?2004h    w …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"summary\":\"Dump VO_Register and MOS_Schedule completely with fill colors\",\"security_risk\":\"LOW\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\n\\ndef dump_sheet(name, start_row=1, end_row=None):\\n    print('='*80)\\n    print('SHEET:', name)\\n    ws = wb[na …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004h\u001b[?2004l\u001b[?2004hdef dump_sheet(name, start_row=1, end_row=None):\n\u001b[?2004l\u001b[?2004h    print('='*80)\n\u001b[?2004l\u001b[?2004h    print('SHEET:', name)\n\u001b[?2004l\u001b[?2004h    ws = wb[n …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\n\\nfor name in wb.sheetnames:\\n    ws = wb[name]\\n    print(f'=== {name} ===')\\n    for r in range(1, ws.max_row+1):\\n        colors = set()\\n        for c in range(1, ws.max_column+1):\\n            cell = ws. …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004h\u001b[?2004l\u001b[?2004hfor name in wb.sheetnames:\n\u001b[?2004l\u001b[?2004h    ws = wb[name]\n\u001b[?2004l\u001b[?2004h    print(f'=== {name} ===')\n\u001b[?2004l\u001b[?2004h    for r in range(1, ws.max_row …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"summary\":\"Check conditional formatting and detailed fill colors across all sheets\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nfor name in wb.sheetnames:\\n    ws = wb[name]\\n    print(f'=== {name} ===')\\n    if ws.conditional_formatting:\\n        for cf in ws.conditional_formatting:\\n            print('  CF sqref:', cf.s …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hfor name in wb.sheetnames:\n\u001b[?2004l\u001b[?2004h    ws = wb[name]\n\u001b[?2004l\u001b[?2004h    print(f'=== {name} ===')\n\u001b[?2004l\u001b[?2004h    if ws.conditional_formatting:\n\u001b[?2004l\u001b[?2004h        for cf in ws.conditional_formatting:\n\u001b[?2004l\u001b[?2004h            print('  CF …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb['VO_Register']\\nfor r in range(7, 53):\\n    vo = ws.cell(r, 1).value\\n    desc = ws.cell(r, 2).value\\n    cvi = ws.cell(r, 3).value\\n    inst = ws.cell(r, 4).value\\n    qdate = ws.cell(r, 5).value\\n    psi_q = ws.cell(r, 6).value\\n    av_a = ws.cell(r, 7).value\\n    agr = …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb['VO_Register']\n\u001b[?2004l\u001b[?2004hfor r in range(7, 53):\n\u001b[?2004l\u001b[?2004h    vo = ws.cell(r, 1).value\n\u001b[?2004l\u001b[?2004h    desc = ws.cell(r, 2).value\n\u001b[?2004l\u001b[?2004h    cvi = ws.cell(r, 3).value\n\u001b[?2004l\u001b[?2004h    inst = ws.cell(r, 4).value\n\u001b[?2004l\u001b[ …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"security_risk\":\"LOW\",\"summary\":\"Inspect conditional formatting details in VO_Register\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nws = wb['VO_Register']\\nfor cf in ws.conditional_formatting:\\n    print('sqref:', cf.sqref)\\n    for rule in cf.rules:\\n        print('rule:', vars(rule))\\n        if rule.dxf:\\n            p …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hws = wb['VO_Register']\n\u001b[?2004l\u001b[?2004hfor cf in ws.conditional_formatting:\n\u001b[?2004l\u001b[?2004h    print('sqref:', cf.sqref)\n\u001b[?2004l\u001b[?2004h    for rule in cf.rules:\n\u001b[?2004l\u001b[?2004h        print('rule:', vars(rule))\n\u001b[?2004l\u001b[?2004h        if rule.dxf:\n\u001b[?2 …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"summary\":\"Verify all formulas and totals in Measured_Work sheet\",\"security_risk\":\"LOW\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb['Measured_Work']\\nws_val = wb_val['Measured_Work']\\nprint('Max row:', ws.max_row)\\nfor r in range(1, ws.max_row+ …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb['Measured_Work']\n\u001b[?2004l\u001b[?2004hws_val = wb_val['Measured_Work']\n\u001b[?2004l\u001b[?2004hprint('Max row:', ws.max_row)\n\u001b[?2004l\u001b[?2004hfor r in range(1, ws.max_row+1):\n\u001b …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"summary\":\"Calculate Variations total and list variations valued at nil\",\"security_risk\":\"LOW\",\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb_val['VO_Register']\\nk_all = 0\\nk_valid = 0\\nnil_vos = []\\nfor r in range(7, 53):\\n    vo = ws.cell(r, 1).value\\n    desc = ws.cell(r, 2).value\\n    cvi = ws.cell(r, 3).value …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb_val['VO_Register']\n\u001b[?2004l\u001b[?2004hk_all = 0\n\u001b[?2004l\u001b[?2004hk_valid = 0\n\u001b[?2004l\u001b[?2004hnil_vos = []\n\u001b[?2004l\u001b[?2004hfor r in range(7, 53):\n\u001b[?2004l\u001b[?2004h    vo = ws.cell(r, 1).value\n\u001b[?2004l\u001b[?2004h    desc = ws.cell(r, 2).value\n\u001b[?2004l\u001b[?2 …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"security_risk\":\"LOW\",\"summary\":\"Verify Materials on site calculation under Clause 2.4\",\"command\":\"python3 -c \\\"\\nimport openpyxl, datetime\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb_val['MOS_Schedule']\\nivd = datetime.datetime(2026, 10, 31, 0, 0)\\nmos_total = 0\\nfor r in range(5, 17):\\n    ref = ws.cell(r, 1).value\\n    deliv = ws.cell(r, 3).value\\n  …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl, datetime\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb_val['MOS_Schedule']\n\u001b[?2004l\u001b[?2004hivd = datetime.datetime(2026, 10, 31, 0, 0)\n\u001b[?2004l\u001b[?2004hmos_total = 0\n\u001b[?2004l\u001b[?2004hfor r in range(5, 17):\n\u001b[?2004l\u001b[?2004h    ref = ws.cell(r, 1).value\n\u001b[?2004l\u001b[?2004h    deliv = ws.cell(r, 3 …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb['Remedials_Log']\\nws_val = wb_val['Remedials_Log']\\nfor r in range(1, ws.max_row+1):\\n    vals = [ws_val.cell(r, c).value for c in range(1, ws.max_column+1)]\\n    if any(x is not None for x in vals):\\ …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('/app/workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb['Remedials_Log']\n\u001b[?2004l\u001b[?2004hws_val = wb_val['Remedials_Log']\n\u001b[?2004l\u001b[?2004hfor r in range(1, ws.max_row+1):\n\u001b[?2004l\u001b[?2004h    vals = [ws_val.cell(r, c).v …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"python3 -c \\\"\\nimport openpyxl\\nwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\\nws = wb_val['Remedials_Log']\\nfor r in range(5, 131):\\n    vals = [ws.cell(r, c).value for c in range(1, 11)]\\n    print(f'Row {r:3d}: {vals[0]} | {str(vals[1])[:10]} | {vals[2]} | {vals[3]} | {vals[4]} | {vals[5]} | {vals[6]} | {str(vals[7])[:10]} | {vals[8]} | {vals[9]}')\\n …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb_val = openpyxl.load_workbook('/app/workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb_val['Remedials_Log']\n\u001b[?2004l\u001b[?2004hfor r in range(5, 131):\n\u001b[?2004l\u001b[?2004h    vals = [ws.cell(r, c).value for c in range(1, 11)]\n\u001b[?2004l\u001b[?2004h    print(f'Row {r:3d}: {vals[0]} | {str(vals[1])[:10]} | {vals[2]} | {vals[3]} | {vals[4]} | {va …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"python3 -c \\\"\\n# Measured Work\\nmw = 1173787.34\\n\\n# Variations\\n# VO_Register K54 is 176471.61 (which already has VO-44 and VO-46 at 0 because C50 and C52 are blank)\\n# Subtract Amber rows: VO-31 (5949.27), VO-37 (8841.27), VO-42 (12800.43)\\nvo = round(176471.61 - 5949.27 - 8841.27 - 12800.43, 2)\\n\\n# Materials on Site\\n# MOS_Schedule Site & N up to 31-Oct-26:\\n# MOS-01 (6840 …"
+   },
+   {
+    "kind": "saw",
+    "text": "python3 -c \"\n\u001b[?2004l\u001b[?2004h# Measured Work\n\u001b[?2004l\u001b[?2004hmw = 1173787.34\n\u001b[?2004l\u001b[?2004h\u001b[?2004l\u001b[?2004h# Variations\n\u001b[?2004l\u001b[?2004h# VO_Register K54 is 176471.61 (which already has VO-44 and VO-46 at 0 because C50 and C52 are blank)\n\u001b[?2004l\u001b[?2004h# Subtract Amber rows: VO-31 (5949.27), VO-37 (8841.27), VO-42 (12800.43)\n\u001b[?2004l\u001b[?2004hvo = round(176471.61 - 5949.27 - 8841.27 - 12800.43, 2 …"
+   },
+   {
+    "kind": "said",
+    "text": "Here is the Interim Valuation No. 11 calculation for **Pellow & Strand Interiors Ltd** on the **Hallowmere Quay (Block B) DL-02 drylining, partitions & ceilings sub-contract**, prepared strictly in accordance with the DL-02 sub-contract terms as at the Interim Valuation Date of **31 October 2026**.\n\n---\n\n### 1. Summary Valuation Table (Application No. 11)\n\n| Item | Amount (£) | Basis / Sub-Contrac …"
+   }
+  ],
+  "stepCount": 29,
+  "truncated": true
+ }
+}

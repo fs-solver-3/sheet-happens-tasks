@@ -1,0 +1,34 @@
+Hi,
+
+I have checked HL-24117 against the haulage agreement, the Harborne zone letter (received 21 Oct 2026), the POD export and the despatch log. The invoice is GBP 11,854.84. We should pay GBP 10,338.65, so the short-pay is GBP 1,516.19.
+
+What changes:
+- Marrick Stores (HL-6102) has a Schedule 2 account rate of GBP 70 per pallet, which replaces the zone rate (clause 3.2). The invoice used GBP 95.
+- Exe Valley Tiles (HL-6107) and Dartmoor Kilns (HL-6104, HL-6112) are in EX and TQ postcodes. Harborne moved those to zone B from 2 Nov 2026, so GBP 78 applies, not GBP 95.
+- Brindle & Co (HL-6105) is zone B on our consignee master (Coventry, CV6 5RS). The invoice shows zone C at GBP 95. I have used zone B. If Harborne can show a zone C notice for this postcode, that line goes back to GBP 95.
+- HL-6108 (Garrick Trade) was cancelled in the despatch log and has no proof of delivery, so nothing is payable on it.
+- Fenwick Supply (HL-6109) was invoiced for 15 pallets but only 13 were signed for, so I have paid 13 (clause 4.2).
+- The volume rebate in clause 4.3 is struck through in the agreement and no longer applies to collections from 1 October 2026, so no rebate is deducted.
+- The Hartwell Homeware trial rate of GBP 66 is also struck through, so Hartwell stays on zone B at GBP 78.
+- The 9% fuel surcharge is charged on the payable freight.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 Oakleigh Tiles | 62 | 620.00
+HL-6102 Marrick Stores | 70 | 560.00
+HL-6103 Hartwell Homeware | 78 | 936.00
+HL-6104 Dartmoor Kilns | 78 | 1,092.00
+HL-6105 Brindle & Co | 78 | 702.00
+HL-6106 Hartwell Homeware | 78 | 546.00
+HL-6107 Exe Valley Tiles | 78 | 858.00
+HL-6108 Garrick Trade | 62 | 0.00
+HL-6109 Fenwick Supply | 78 | 1,014.00
+HL-6110 Plymouth Build Supplies | 95 | 760.00
+HL-6111 Hartwell Homeware | 78 | 780.00
+HL-6112 Dartmoor Kilns | 78 | 390.00
+HL-6113 Oakleigh Tiles | 62 | 372.00
+HL-6114 Kilnworth Tiles | 95 | 855.00
+
+Freight payable GBP 9,485.00, fuel surcharge at 9% GBP 853.65, payable including surcharge GBP 10,338.65.
+
+Total payable: GBP 10338.65
+Short-pay: GBP 1516.19

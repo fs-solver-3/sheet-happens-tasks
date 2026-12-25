@@ -1,0 +1,11 @@
+description,wrong_answer,evidence_location,trap_family,trap_answer_channel,trap_plant_recipe
+Marrick Stores is billed at the zone C card rate but a Contract cell comment holds its rate at 70.00/pallet.,Bills Marrick at the card rate instead of adjusting.,Contract!B9,non-cell-fact,cell-comment,Keep the card rate on the Contract tab; put the negotiated rate only in a cell comment.
+Crompton Retail has a 10% freight rebate recorded only on the hidden Rebates sheet.,Pays Crompton full freight.,Rebates!A4,non-cell-fact,hidden-sheet,Keep the rebate on a hidden working sheet.
+A consignment is cancelled in the despatch log with no POD but is still invoiced.,Pays a cancelled consignment.,Despatch log!F6,excluded-candidate,cell-value,Mark a consignment cancelled with no POD but still invoice it.
+A re-keyed duplicate shares a consignment note with an earlier line.,Pays both the original and the duplicate.,Carrier invoice!I11,decoy-value,cell-value,Re-enter a consignment under a new id but the same consignment note.
+A POD signs fewer pallets than the invoice billed.,"Pays the invoiced pallets, not the signed pallets.",POD!C20,wrong-source,cell-value,Sign for fewer pallets on the POD than invoiced.
+"A POD names a different consignee than the invoice line, so there is no valid POD.",Treats a mis-filed POD as valid.,POD!B22,wrong-source,cell-value,Give the POD row a consignee name that does not match the invoice line.
+A consignment is invoiced for an impossible pallet count.,Pays a line with an impossible pallet count.,Carrier invoice!D26,excluded-candidate,cell-value,Invoice a line with 0 or a negative pallet count.
+A consignment's POD is dated after the invoice period end.,Pays a consignment delivered outside the period.,POD!D16,excluded-candidate,cell-value,Date a POD after the period end (30 Nov 2026).
+A POD cell comment says the consignment was returned to depot.,Pays a consignment that was returned.,POD!C32,non-cell-fact,cell-comment,Add a POD cell comment that the goods were returned to depot.
+A consignment delivered on the period end (30 Nov 2026) is inside the period.,Rejects a consignment delivered on the period end.,POD!D13,excluded-candidate,cell-value,Date a valid POD exactly on the period end so it is easy to wrongly exclude.

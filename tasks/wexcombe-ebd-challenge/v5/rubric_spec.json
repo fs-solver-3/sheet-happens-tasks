@@ -1,0 +1,131 @@
+[
+{
+"text": "States HN12A's validated excess bed days as 11.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States HN12A's validated EBD amount as \u00a33,498.00.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States HN13B's validated excess bed days as 3.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States HN13B's validated EBD amount as \u00a3888.00.",
+"type": "trap",
+"trap": "9",
+"tol": "1"
+},
+{
+"text": "States HN14C's validated excess bed days as 7.",
+"type": "trap",
+"trap": "9",
+"tol": "0"
+},
+{
+"text": "States HN14C's validated EBD amount as \u00a32,016.00.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States HN22B's validated excess bed days as 5.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States HN22B's validated EBD amount as \u00a31,510.00.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States HN24C's validated excess bed days as 3.",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "States HN24C's validated EBD amount as \u00a3822.00.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States HC04B's validated excess bed days as 6.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States HC04B's validated EBD amount as \u00a32,010.00.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States FF31B's validated excess bed days as 7.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States FF31B's validated EBD amount as \u00a32,072.00.",
+"type": "trap",
+"trap": "4",
+"tol": "1"
+},
+{
+"text": "States LB40C's validated excess bed days as 4.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States LB40C's validated EBD amount as \u00a31,084.00.",
+"type": "trap",
+"trap": "7",
+"tol": "1"
+},
+{
+"text": "States MA08B's validated excess bed days as 3.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States MA08B's validated EBD amount as \u00a3786.00.",
+"type": "trap",
+"trap": "6",
+"tol": "1"
+},
+{
+"text": "States EA14Z's validated excess bed days as 5.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States EA14Z's validated EBD amount as \u00a32,025.00.",
+"type": "trap",
+"trap": "6",
+"tol": "1"
+},
+{
+"text": "States the total validated EBD amount as \u00a316,711.00.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States the challenge amount (the invoiced EBD amount minus the validated amount) as \u00a316,291.20.",
+"type": "answer",
+"tol": "1"
+}
+]

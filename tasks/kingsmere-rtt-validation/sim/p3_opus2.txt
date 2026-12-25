@@ -1,0 +1,25 @@
+Validated RTT position, census 30/09/2026
+
+Treatment function | Incomplete pathways | 52+ week waiters
+110 Trauma & Orthopaedics | 168 | 15
+120 ENT | 120 | 25
+130 Ophthalmology | 149 | 16
+101 Urology | 94 | 11
+330 Dermatology | 110 | 13
+320 Cardiology | 84 | 11
+502 Gynaecology | 98 | 14
+100 General Surgery | 114 | 8
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.7%
+
+The 8 patient-choice (PC) pathways at 52+ weeks are left out of the 52-week figure under policy 7.2 and reported separately, one in each treatment function. They are still counted in the incomplete pathways.
+
+Method. I started from the 948-line PTL and applied the access policy:
+- Duplicates (6.5): 3 patients had two pathways each, with the same NHS number, treatment function and clock start. These were a PAS migration record plus a user-created copy. I kept the migration record and removed P538228, P176233 and P125693 (-3).
+- Clock stops keyed against old Lorenzo IDs (5.3): the outcomes extract still uses pre-migration L- pathway IDs for some patients, so I matched those rows by NHS number plus treatment function. Five pathways had a clock-stopping outcome (30/34/35/36) on or before 30/09 and are closed: P372356, P198368, P533370, P130057 and P119412 (-5). I did not remove two other outcome 30 rows (Outcomes E251 and E456, L-4816475 and L-4861085). The RTT Validation Lead's comments on those cells say they were keyed in error: the patients cancelled on the day, so their clocks are still running. Four L- outcomes match on NHS number but not on treatment function, so they belong to different referrals and were ignored. P468548's treatment on 03/10 falls after the census, so it stays open.
+- Insourcing treatments (5.4): the validation sign-off picture on the Validation tab, signed 01/10, closes three pathways treated at Harlow Vale on 24/08, 12/09 and 18/09. Those outcomes have not been keyed in PAS yet. Removed P690656, P589176 and P739688 (-3).
+- First-appointment DNAs (6.3): I matched 14 PTL pathways to the rebooking log by NHS number plus treatment function. Each gets a new clock start on the date the patient contacted us to rebook, which moves several of them out of the long-wait bands.
+- Waiting time (5.2) is completed weeks from clock start to 30/09/2026. 52+ means 52 or more completed weeks, and under 18 means 17 or fewer. Outcomes 20, 21, 32 and 90 do not stop the clock under the policy (5.3), so I left those pathways open.
+948 - 3 - 5 - 3 = 937 incomplete pathways, of which 531 are under 18 weeks (56.7%).

@@ -1,0 +1,15 @@
+step,kind,location,detail
+1,lookup,"'TTA_Terms'!C5:D19, 'TTA_Terms'!A23:D25","Read the TTA: Purchase Date is the GRN received date (1.4), Net Purchases and QNP (1.5, 1.6), bands A to C applied to all QNP, a 0.50% growth bonus at 4% growth, and the JBP and on-account deductions."
+2,lookup,'Vendor_Master'!A5:G16,"Tarnmoor's accounts share the registered office and VAT number GB 284 6617 03: V-20017, V-20018, V-20019 and V-20641 ""TFG Selby Chilled"". Tarn Valley Foods is a different company."
+3,calculation,"'AP_Lines'!D2:D1216, 'AP_Lines'!F2:H1216, 'GRN_Log'!E2:E434","Found 32 ""/R"" lines (rows 738 to 769) repeating the 1 to 9 June invoices, with the invoiced cases double the GRN cases. Dropped the copies (GBP 248,329.33 of Tarnmoor lines)."
+4,calculation,"'AP_Lines'!H2:K1216, 'Product_Master'!G5:G60, 'Promo_Deals'!J5:J20","Every invoice line equals cases times cost, except 22 lines with a Matched CN, each short by exactly its credit note. Dropped the separate CRN lines for those 22 credit notes (GBP -64,497.45)."
+5,calculation,"'GRN_Log'!A2:B434, 'AP_Lines'!F2:F1216","Dated every line by its GRN received date and kept 1-Nov-25 to 31-Oct-26. Net Purchases 8,650,517.63."
+6,calculation,"'AP_Lines'!I2:I1216, 'Promo_Deals'!A5:H20","Supplier-funded deal lines 250,391.43. Wrenfield-funded deals stay in."
+7,lookup,"'Range_Review'!A5:F15, 'Range_Review'!H10:L21",The note moves the Delist Date of 304308 and 304210 to 15-Jun-26. The macaroni cheese line (304244) was retained on appeal.
+8,calculation,"'AP_Lines'!G2:G1216, 'GRN_Log'!B2:B434","Delisted lines received on or after their Delist Date: 188,443.55, including 126,717.78 for the two Wave 3 lines from 15 June."
+9,calculation,'Supplier_Account'!C12,"QNP 8,211,682.65; growth against 7,871,206.44 is 4.33%."
+10,calculation,"'TTA_Terms'!D24, 'TTA_Terms'!D12, 'TTA_Terms'!D13","Band B 2.25%: volume rebate 184,762.86. Growth of 4.33% is at least 4%, so the bonus is 41,058.41. Total 225,821.27."
+11,calculation,"'Mktg_Contributions'!A5:G14, 'FX_Agreement'!B7:B16","JBP 2025/26 receipts from Tarnmoor in the year: 15,738.39 + 22,500.00 + 20,711.08 + 26,000.00 + 18,347.84 = 103,297.31."
+12,lookup,'Supplier_Account'!A5:C8,"On-account Q1 to Q3: 34,150.00 + 31,870.00 + 33,420.00 = 99,440.00. The 2024/25 settlement is excluded."
+13,calculation,(from steps 10 to 12),"Rebate claim due = 225,821.27 - 103,297.31 - 99,440.00 = 23,083.96."
+14,calculation,'GRN_Log'!B2:B434,"QNP by Purchase Date quarter: 2,321,999.10, 2,060,195.45, 1,777,066.28, 2,052,421.82."

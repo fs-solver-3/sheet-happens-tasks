@@ -1,0 +1,88 @@
+{
+ "traps": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "lines_detail": [
+  {
+   "requires": []
+  },
+  {
+   "requires": []
+  },
+  {
+   "requires": []
+  },
+  {
+   "requires": []
+  },
+  {
+   "requires": [
+    "T2"
+   ]
+  },
+  {
+   "requires": [
+    "T2"
+   ]
+  },
+  {
+   "requires": [
+    "T2"
+   ]
+  },
+  {
+   "requires": [
+    "T2"
+   ]
+  },
+  {
+   "requires": [
+    "T1"
+   ]
+  },
+  {
+   "requires": [
+    "T1"
+   ]
+  },
+  {
+   "requires": [
+    "T1"
+   ]
+  },
+  {
+   "requires": [
+    "T1"
+   ]
+  },
+  {
+   "requires": [
+    "T3"
+   ]
+  },
+  {
+   "requires": [
+    "T3"
+   ]
+  },
+  {
+   "requires": [
+    "T3"
+   ]
+  },
+  {
+   "requires": [
+    "T1",
+    "T3"
+   ]
+  },
+  {
+   "requires": [
+    "T1",
+    "T3"
+   ]
+  }
+ ]
+}

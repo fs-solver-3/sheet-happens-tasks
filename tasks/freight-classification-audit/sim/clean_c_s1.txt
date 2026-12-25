@@ -1,0 +1,35 @@
+I've checked the 14 consignments on HL-24117 against the haulage agreement, the proof-of-delivery returns, the despatch log and the consignee list. We should pay **GBP 9,684.88** against the invoiced GBP 11,854.84, which is a short-pay of **GBP 2,169.96**.
+
+**Where the invoice is wrong:**
+- **Zone changes for Devon (HL-6104, 6107, 6112).** A scanned Harborne letter is pasted into the Consignees tab. It is dated 19/10/2026 and stamped received 21/10. It moves EX (Exeter) and TQ (Torquay) postcodes from zone C to zone B for collections from 2 November. Dartmoor Kilns (TQ13) and Exe Valley Tiles (EX2) should therefore be charged at £78, not £95. Plymouth (PL) stays in zone C.
+- **Account rates not applied (HL-6102, 6103, 6106, 6111).** The agreement's account-rate schedule replaces the zone rate for these customers. Marrick Stores should be £70 a pallet, not £95. Hartwell Homeware's Rugby depot should be £66, not £78.
+- **Brindle & Co charged at the wrong zone (HL-6105).** Their postcode is CV6 (Coventry), which our records put in zone B. Harborne charged zone C and we have no written notice of a change, so I've used £78.
+- **Cancelled consignment billed (HL-6108).** Garrick Trade's 6 pallets were cancelled in the despatch log and there is no proof of delivery, so nothing is payable.
+- **Pallet count too high (HL-6109).** Fenwick Supply signed for 13 pallets, not the 15 invoiced. Freight is payable only on pallets signed for.
+- **Volume rebate not deducted.** We deduct 5% of freight on each consignment of 10 or more signed pallets. The 9% fuel surcharge is then charged on the freight after the rebate.
+
+I worked out each line the same way as the approved September check: round the rebate to the penny, then round (freight − rebate) × 1.09. The contract lets us withhold a disputed amount and pay the balance by the due date, 23/12/2026.
+
+**Before you approve:**
+- **Amendment No. 1:** the contract tab says it was signed 22/09/2026 and applies from 1 October, but its terms aren't in the workbook. I couldn't check it, so make sure it doesn't change any rates.
+- **Kilnworth Tiles (HL-6114):** their account C-1127 isn't in our consignee list. The "Zone per our master" check column on the Invoice tab uses an approximate lookup, so for this row it picks up a different customer's zone and the check is wrong. Their postcode is SA6 (Swansea) and I've accepted Harborne's zone C at £95. Worth confirming, and adding them to the consignee list.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 642.01 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 66.00 | 820.12 |
+| HL-6104 | 78.00 | 1,130.77 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 66.00 | 503.58 |
+| HL-6107 | 78.00 | 888.46 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,050.00 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 66.00 | 683.43 |
+| HL-6112 | 78.00 | 425.10 |
+| HL-6113 | 62.00 | 405.48 |
+| HL-6114 | 95.00 | 931.95 |
+
+Total payable: GBP 9,684.88
+Short-pay: GBP 2,169.96

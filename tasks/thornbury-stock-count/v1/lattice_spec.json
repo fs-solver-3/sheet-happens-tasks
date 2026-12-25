@@ -1,0 +1,6 @@
+{
+ "_comment": "Thornbury year-end count. Lines per trap = rubric lines that trap alone breaks. Probabilities from LESSONS.md section 3 analogues.",
+ "traps": ["dock-receipt","vmi-consigned","dup-tag","transposed-part","uom-case","out-transfer","picture-recount","struck-std"],
+ "lines": {"free": 2, "dock-receipt": 2, "vmi-consigned": 2, "dup-tag": 2, "transposed-part": 3, "uom-case": 2, "out-transfer": 3, "picture-recount": 2, "struck-std": 3, "all": 1},
+ "catch_prob": {"dock-receipt": 0.9, "vmi-consigned": 0.85, "dup-tag": 0.7, "transposed-part": 0.75, "uom-case": 0.7, "out-transfer": 0.35, "picture-recount": 0.5, "struck-std": 0.06}
+}

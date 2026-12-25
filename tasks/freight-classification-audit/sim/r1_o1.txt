@@ -1,0 +1,32 @@
+Hi,
+
+You're right, it's high. Harborne billed GBP 10,724.51 (GBP 9,839.00 freight plus 9% fuel). I checked each line against the haulage agreement, the zone change letter Harborne sent us in October, the POD export and our despatch log. This is what we should pay:
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 675.80 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 78.00 | 1,020.24 |
+| HL-6104 | 78.00 | 1,190.28 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 78.00 | 595.14 |
+| HL-6107 | 78.00 | 935.22 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,105.26 |
+| HL-6110 | 95.00 | 1,035.50 |
+| HL-6111 | 78.00 | 850.20 |
+| HL-6112 | 78.00 | 425.10 |
+
+Why the lines differ from the invoice:
+- HL-6102 (Marrick Stores): Marrick has an account rate of GBP 70 per pallet for all delivery points under Schedule 2, and clause 3.2 says that replaces the zone rate. Harborne charged the zone C rate of GBP 95.
+- HL-6104, HL-6112 (Dartmoor Kilns, TQ13) and HL-6107 (Exe Valley Tiles, EX2): Harborne's letter of 19 October (ref HL/AM/2610-07, pictured on the Consignees tab) moved the EX and TQ postcode areas from zone C to zone B for collections from 2 November. Under clause 3.1 that means GBP 78, not GBP 95. Our Consignees list still shows zone C for these two, so it needs updating.
+- HL-6105 (Brindle & Co, Coventry CV6): this is a zone B delivery and Harborne billed it as zone C. Should be GBP 78.
+- HL-6108 (Garrick Trade): the booking was cancelled in our despatch log and there's no POD, so nothing is payable.
+- HL-6109 (Fenwick Supply): the POD shows 13 pallets signed for, not the 15 invoiced. Clause 4.2 says we pay on signed pallets.
+- Hartwell Homeware (HL-6103, HL-6106, HL-6111): the old GBP 66 Rugby trial rate is struck out of Schedule 2 following Amendment No. 1, which applies from 1 October. So the zone B rate of GBP 78 that Harborne charged is correct. (The Sep check used GBP 66, but that was before the amendment.)
+- Fuel is 9% of the corrected freight on each line (clause 4.1), rounded to the penny.
+
+Corrected freight is GBP 8,448.00 plus GBP 760.32 fuel. Under clause 5.3 we can pay that balance by the 23/12/2026 due date and hold back the rest as disputed. One small thing: HL-24117 is out of sequence with Harborne's recent invoice numbers (HL-25989 was the week before). It doesn't change the figures, but it's worth mentioning when we send the remittance.
+
+Total payable: GBP 9,208.32
+Short-pay: GBP 1,516.19

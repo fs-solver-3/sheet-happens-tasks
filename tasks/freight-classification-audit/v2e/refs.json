@@ -1,0 +1,56 @@
+{
+ "rebate_row": 15,
+ "acct_row": 13,
+ "iv_rows": {
+  "HL-6101": 5,
+  "HL-6102": 6,
+  "HL-6103": 7,
+  "HL-6104": 8,
+  "HL-6105": 9,
+  "HL-6106": 10,
+  "HL-6107": 11,
+  "HL-6108": 12,
+  "HL-6109": 13,
+  "HL-6110": 14,
+  "HL-6111": 15,
+  "HL-6112": 16,
+  "HL-6113": 17,
+  "HL-6114": 18
+ },
+ "inv_total_row": 19,
+ "amend_row": 21,
+ "zone_clause_row": 12,
+ "pod_rows": {
+  "HL-6101": 11,
+  "HL-6102": 12,
+  "HL-6103": 13,
+  "HL-6104": 14,
+  "HL-6105": 15,
+  "HL-6106": 16,
+  "HL-6107": 17,
+  "HL-6108": null,
+  "HL-6109": 18,
+  "HL-6110": 19,
+  "HL-6111": 20,
+  "HL-6112": 21,
+  "HL-6113": 22,
+  "HL-6114": 23
+ },
+ "cancel_row": 677,
+ "cs_rows": {
+  "Dartmoor Kilns": 42,
+  "Exe Valley Tiles": 49,
+  "Fenwick Supply": 52,
+  "Hartwell Homeware": 59,
+  "Oakleigh Tiles": 62,
+  "Brindle & Co": 80,
+  "Marrick Stores": 89,
+  "Plymouth Build Supplies": 99,
+  "Garrick Trade": 100
+ },
+ "sep_rows": [
+  5,
+  13
+ ],
+ "n_cached": 117
+}

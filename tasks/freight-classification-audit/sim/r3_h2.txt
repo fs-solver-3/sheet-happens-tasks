@@ -1,0 +1,29 @@
+Hi,
+
+I've checked HL-24117 against the haulage agreement, the Harborne zone letter, the proof-of-delivery export and the despatch log. The invoice is GBP 11854.84 and we should pay GBP 10338.65, so the short-pay is GBP 1516.19. Four things account for it:
+
+1. Zone changes. Harborne's letter of 19 October moves EX (Exeter) and TQ (Torquay) from zone C to zone B for collections from 2 November. Exe Valley Tiles (HL-6107) and Dartmoor Kilns (HL-6104, HL-6112) are therefore charged at 78, not 95. Brindle & Co (CV6) is zone B on our master and has been overcharged at 95.
+2. Marrick Stores has a 70 per pallet account rate under Schedule 2, which covers all its delivery points. It was invoiced at 95.
+3. Amendment No. 1 (clause 9.1, from 1 October) removed the Hartwell 66 trial rate and the 5% volume rebate. Hartwell is therefore paid at the zone B rate of 78, which is what was invoiced, and no rebate is deducted.
+4. HL-6108 (Garrick Trade) was cancelled in the despatch log and has no proof of delivery, so nothing is payable. Fenwick Supply (HL-6109) signed for 13 pallets, not the 15 invoiced, so it is paid for 13.
+
+Kilnworth Tiles (C-1127) is missing from our consignee master, so the zone lookup for it returns the wrong row. Its Swansea postcode puts it in zone C, which is what was invoiced, so I have left it at 95. The master needs the code added.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 78.00 | 1020.24
+HL-6104 | 78.00 | 1190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 78.00 | 595.14
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 (cancelled) | 0.00
+HL-6109 | 78.00 (13 pallets signed) | 1105.26
+HL-6110 | 95.00 | 828.40
+HL-6111 | 78.00 | 850.20
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+HL-6114 | 95.00 | 931.95
+
+Total payable: GBP 10338.65
+Short-pay: GBP 1516.19

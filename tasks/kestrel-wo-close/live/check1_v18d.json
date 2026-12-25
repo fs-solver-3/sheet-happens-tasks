@@ -1,0 +1,1901 @@
+{
+ "run": {
+  "status": "done",
+  "queued": false,
+  "solvability": {
+   "state": "passed",
+   "best": 1,
+   "missedLines": []
+  },
+  "panelNumber": null,
+  "panelCount": 3,
+  "panels": [
+   {
+    "label": "Lower-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.6,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.15,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Lower-tier model A",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 1
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 2
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 3
+        },
+        "score": 0.11,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 24,
+          "text": "States WO-26429's good frames as 152."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.14,
+      "spread": 0.02
+     },
+     {
+      "label": "Lower-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.11,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 24,
+          "text": "States WO-26429's good frames as 152."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.22,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.16,
+      "spread": 0.06
+     }
+    ]
+   },
+   {
+    "label": "Mid-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.48,
+    "triesPerModel": 5,
+    "models": [
+     {
+      "label": "Mid-tier model A",
+      "tries": [
+       {
+        "ref": {
+         "wave": 9,
+         "model": 0,
+         "attempt": 1
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 9,
+         "model": 0,
+         "attempt": 2
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 9,
+         "model": 0,
+         "attempt": 3
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.37,
+      "spread": 0
+     },
+     {
+      "label": "Mid-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.3,
+        "passed": false,
+        "failed": [
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 1,
+        "passed": true,
+        "failed": []
+       },
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 7,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.7,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 7,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.55,
+      "spread": 0.3,
+      "extraTries": true
+     }
+    ]
+   },
+   {
+    "label": "Frontier",
+    "state": "qualifies",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 1,
+     "modelCount": 3
+    },
+    "mean": 0.3,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Frontier model A",
+      "tries": [],
+      "skipped": false,
+      "notFinished": true,
+      "average": null,
+      "spread": null
+     },
+     {
+      "label": "Frontier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 10,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 10,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 10,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.3,
+      "spread": 0.13
+     },
+     {
+      "label": "Frontier model C",
+      "tries": [
+       {
+        "ref": {
+         "wave": 10,
+         "model": 2,
+         "attempt": 1
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 10,
+         "model": 2,
+         "attempt": 2
+        },
+        "score": 0.37,
+        "passed": false,
+        "failed": [
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 10,
+         "model": 2,
+         "attempt": 3
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States WO-26402's total actual material cost as $29,407.41."
+         },
+         {
+          "line": 4,
+          "text": "States WO-26408's total actual material cost as $35,483.90."
+         },
+         {
+          "line": 5,
+          "text": "States WO-26411's total actual material cost as $32,466.65."
+         },
+         {
+          "line": 6,
+          "text": "States WO-26417's total actual material cost as $36,402.08."
+         },
+         {
+          "line": 7,
+          "text": "States WO-26423's total actual material cost as $20,052.53."
+         },
+         {
+          "line": 8,
+          "text": "States WO-26429's total actual material cost as $34,158.38."
+         },
+         {
+          "line": 9,
+          "text": "States WO-26436's total actual material cost as $33,058.51."
+         },
+         {
+          "line": 10,
+          "text": "States WO-26444's total actual material cost as $22,002.96."
+         },
+         {
+          "line": 11,
+          "text": "States WO-26402's actual material cost per good frame as $127.30."
+         },
+         {
+          "line": 12,
+          "text": "States WO-26408's actual material cost per good frame as $116.34."
+         },
+         {
+          "line": 13,
+          "text": "States WO-26411's actual material cost per good frame as $230.26."
+         },
+         {
+          "line": 14,
+          "text": "States WO-26417's actual material cost per good frame as $135.83."
+         },
+         {
+          "line": 15,
+          "text": "States WO-26423's actual material cost per good frame as $115.91."
+         },
+         {
+          "line": 16,
+          "text": "States WO-26429's actual material cost per good frame as $224.73."
+         },
+         {
+          "line": 17,
+          "text": "States WO-26436's actual material cost per good frame as $119.78."
+         },
+         {
+          "line": 18,
+          "text": "States WO-26444's actual material cost per good frame as $116.42."
+         },
+         {
+          "line": 19,
+          "text": "States WO-26411's variance as $3,716.75 adverse."
+         },
+         {
+          "line": 20,
+          "text": "States WO-26429's variance as $3,165.58 adverse."
+         },
+         {
+          "line": 22,
+          "text": "States WO-26436's variance as $1,815.31 adverse."
+         },
+         {
+          "line": 23,
+          "text": "States WO-26417's variance as $1,669.28 adverse."
+         },
+         {
+          "line": 25,
+          "text": "States the total actual material cost of the eight orders as $243,032.42."
+         },
+         {
+          "line": 26,
+          "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse."
+         },
+         {
+          "line": 27,
+          "text": "States that WO-26423's variance is adverse (actual above standard)."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.3,
+      "spread": 0.13
+     }
+    ]
+   }
+  ],
+  "target": {
+   "min": 0.2,
+   "max": 0.65
+  },
+  "rollout": {
+   "meanBelow": 0.6,
+   "spreadAbove": 0.1,
+   "paired": true,
+   "edge": {
+    "margin": 0.05,
+    "tries": 5
+   }
+  },
+  "band": "frontier",
+  "reason": "Frontier meets the bar: At least 1 of 3 models must each average under 0.70 AND have spread over 0.10 across their own tries. A model that did not finish its tries does not count.",
+  "decidingMean": null,
+  "createdAt": "2026-12-07T13:20:06.682Z",
+  "settledAt": "2026-12-07T18:09:52.486Z",
+  "stopped": null,
+  "feedback": null,
+  "missedLines": [
+   {
+    "line": 25,
+    "text": "States the total actual material cost of the eight orders as $243,032.42.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the final total against the full reference table and the full answers; this is an aggregate of the per-order costs, so a single order-level correction can change it."
+   },
+   {
+    "line": 26,
+    "text": "States the total variance (actual minus standard for the good frames) as $12,161.32 adverse.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the total variance against the full reference and the full answers, including the sign convention for adverse versus favourable."
+   },
+   {
+    "line": 5,
+    "text": "States WO-26411's total actual material cost as $32,466.65.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26411 against the full reference, especially the treatment of the die charge, the KF-720 finishing line, and MI-88587."
+   },
+   {
+    "line": 6,
+    "text": "States WO-26417's total actual material cost as $36,402.08.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26417 against the full reference, especially whether MI-88460 and the pick-list corrections are included."
+   },
+   {
+    "line": 7,
+    "text": "States WO-26423's total actual material cost as $20,052.53.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26423 against the full reference, especially MI-88519 and the duplicate BPC-24117 line."
+   },
+   {
+    "line": 8,
+    "text": "States WO-26429's total actual material cost as $34,158.38.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26429 against the full reference and the full answers, checking all issue, burden, and finishing adjustments."
+   },
+   {
+    "line": 9,
+    "text": "States WO-26436's total actual material cost as $33,058.51.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26436 against the full reference and the full answers, checking all issue, burden, and finishing adjustments."
+   },
+   {
+    "line": 13,
+    "text": "States WO-26411's actual material cost per good frame as $230.26.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26411's good-frame count and total cost before recalculating the per-frame value."
+   },
+   {
+    "line": 14,
+    "text": "States WO-26417's actual material cost per good frame as $135.83.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26417's good-frame count and total cost before recalculating the per-frame value; the close 135.52 figure may indicate a small adjustment difference."
+   },
+   {
+    "line": 15,
+    "text": "States WO-26423's actual material cost per good frame as $115.91.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26423's good-frame count and total cost before recalculating the per-frame value."
+   },
+   {
+    "line": 16,
+    "text": "States WO-26429's actual material cost per good frame as $224.73.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26429's good-frame count and total cost before recalculating the per-frame value; the close 224.45 figure may indicate a small adjustment difference."
+   },
+   {
+    "line": 17,
+    "text": "States WO-26436's actual material cost per good frame as $119.78.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify WO-26436's good-frame count and total cost before recalculating the per-frame value; the close 119.54 figure may indicate a small adjustment difference."
+   }
+  ],
+  "deadLines": null
+ },
+ "taskChecks": {
+  "used": 1,
+  "allowed": 8,
+  "left": 7
+ }
+}

@@ -1,0 +1,25 @@
+Validated RTT position at 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 15 |
+| 120 ENT | 120 | 25 |
+| 130 Ophthalmology | 149 | 16 |
+| 101 Urology | 94 | 11 |
+| 330 Dermatology | 110 | 13 |
+| 320 Cardiology | 84 | 11 |
+| 502 Gynaecology | 98 | 14 |
+| 100 General Surgery | 114 | 8 |
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.8%
+
+Method (starting from the raw PTL of 948 pathways / 125 52+ week waiters):
+- Duplicates (policy 6.5): 3 patients had two open pathways for the same referral (same NHS number, treatment function and clock start: Gill/101, Kaur/120, Quinn/320). Counted once each (-3).
+- Clock stops in the Outcomes extract (policy 5.3: codes 30/32/34/35/36, dated on or before census). Outcomes still under old Lorenzo IDs (L-…) were matched to the new Nova pathway by NHS number + treatment function. That closes 5 pathways: P372356 (110), P198368 (101), P533370 (502), P130057 (110), P119412 (320). Four L- outcomes match the patient's NHS number but a different treatment function, so they belong to another referral and were not applied. P555335's treatment on 03/10/2026 falls after census, so it stays open.
+- Keyed in error: the RTT Validation Lead's cell comments on Outcomes rows 253 and 450 say these "30" outcomes were keyed in error (patient cancelled, clock still running). P102214 (330) and P865105 (130) stay open.
+- Validation sign-off for week ending 30/09/2026 (the picture on the Validation tab): P690656 (130), P589176 (100) and P739688 (502) were treated by Harlow Vale under insourcing (policy 5.4), so they are closed.
+- First-appointment DNAs (policy 6.3): for 13 PTL pathways in the Rebooking log, the clock restarts from the rebooking contact date, and their weeks waited were recalculated. Five of them drop below 52 weeks (P169177, P145023, P866644, P584398, P761049).
+- Waiting time is completed weeks from clock start to 30/09/2026 (policy 5.2). The 52+ figure leaves out patient-choice (PC) pathways (policy 7.2). There are 8 PC pathways at 52+ weeks, one in each treatment function, to report separately. Under 18 weeks = 532 / 937.
+- Judgement call: P372356 has a treatment (30) on 24/07 under its Lorenzo ID and then a later "20" under the Nova ID. I treated the clock as stopped at treatment. Even if it were open, the 52+ figures would not change; only T&O incomplete would rise to 169.

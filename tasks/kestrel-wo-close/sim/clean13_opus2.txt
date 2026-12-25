@@ -1,0 +1,45 @@
+I worked out the costs for the eight orders closed in October. The workbook's own formulas would have given wrong numbers, so I corrected the records before costing. These are the changes:
+
+**Material issued**
+- **WO-26402:** I left out MI-88283 (479.4 m of glazing bead). It has no pick-list line and repeats MI-88279, which has the same lot and quantity. Including it would make bead usage 6.0 m per frame against the usual 4.0.
+- **Three issues booked to the wrong order:** the order numbers on these issues have their digits swapped compared with the pick lists. The pick lists, and profile usage on comparable orders, show they belong to the closed order:
+  - MI-88460 moves from WO-26471 to WO-26417.
+  - MI-88519 moves from WO-26432 to WO-26423.
+  - MI-88586 moves from WO-26441 to WO-26411.
+- **MI-88530 (WO-26444):** I used 603.5 m, the pick-list quantity, instead of the 630.5 m keyed on the issue.
+- **MI-88414:** I kept the lot on the issue (L-5350) rather than the pick list's L-5381. L-5381 doesn't have enough stock to cover it.
+- **MI-88391 ($2,400 extrusion die on WO-26411):** I left this out. It's a one-off tooling charge, not material.
+- **P-3020 sash weight:** the profile weights tab shows 0.613 kg/m. I used 0.912 kg/m, which is the bar weight (5.928 kg) divided by 6.5 m. The received quantities come to whole numbers of bars only at that weight.
+- **Rheintal lots:** this supplier is German, so I've assumed its prices are in euros. I converted them at the monthly average rate for the month each lot was received. This is an assumption: the GRN log has no currency column.
+
+**Burden**
+- Domestic profile issued from 1 September is burdened at 4.6%. The controller approved that rate (memo FM-26-114, in a comment on the burden table), but it hasn't been entered in the table yet.
+
+**Outside finishing**
+- **BPC-24117:** I left out the $2,553 "x 480 frames" line on WO-26423. It's the invoice subtotal, and the remittance paid only $2,553 in total.
+- **BPC-24112:** I left out a $494.10 line charged to WO-26411. It's for KF-720 frames, and WO-26411 is a KF-600 order that had already been coated.
+- **Delivery charges:** I kept the $85 delivery charges on the finishing invoices, since they're charged to the order.
+
+**Good frames**
+- **WO-26408:** I left out FGR-31437 (24 frames). It's a KF-300 receipt on a KF-450 order.
+- **WO-26429:** I left out FGR-31480 (6 frames). Those frames were pulled back from stock, re-beaded and received a second time.
+- **WO-26436:** I took off 12 frames that QA scrapped on 27 October. The ERP reversal for them hasn't been raised yet.
+
+**Before the report goes out**
+- The ERP needs fixing for the three swapped order numbers, MI-88530, the scrap reversal on WO-26436 and the P-3020 weight.
+- Someone should confirm the currency on the Rheintal invoices.
+- The KF-720 coating line on BPC-24112 needs to be charged to the right order.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $34,012.34 | 305 | $111.52 | $113.20 | $513.66 favourable |
+| WO-26411 | $32,090.65 | 141 | $227.59 | $203.90 | $3,340.75 adverse |
+| WO-26417 | $34,465.60 | 268 | $128.60 | $129.60 | $267.20 favourable |
+| WO-26423 | $19,401.54 | 173 | $112.15 | $112.40 | $43.66 favourable |
+| WO-26429 | $33,562.35 | 152 | $220.80 | $203.90 | $2,569.55 adverse |
+| WO-26436 | $31,636.43 | 276 | $114.62 | $113.20 | $393.23 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $236,869.01
+Total variance: $5,997.91 adverse

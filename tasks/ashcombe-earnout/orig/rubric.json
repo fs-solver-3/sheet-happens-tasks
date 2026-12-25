@@ -1,0 +1,98 @@
+{
+  "criteria": [
+    {
+      "id": "c001",
+      "source": "trap",
+      "text": "States UK EBITDA as 2,029.1.",
+      "trap_ref": 3,
+      "tolerance": "within 0.2"
+    },
+    {
+      "id": "c002",
+      "source": "trap",
+      "text": "States DE EBITDA (translated) as 1,132.6.",
+      "trap_ref": 2,
+      "tolerance": "within 0.6"
+    },
+    {
+      "id": "c003",
+      "source": "golden",
+      "text": "States Unadjusted EBITDA as 3,161.7.",
+      "tolerance": "within 0.6"
+    },
+    {
+      "id": "c004",
+      "source": "trap",
+      "text": "States Buyer Group Contract exclusions as -452.5.",
+      "tolerance": "within 0.3",
+      "trap_ref": 4
+    },
+    {
+      "id": "c005",
+      "source": "golden",
+      "text": "Lists Corvane Sensors s.r.o. as excluded for Oct-25 to Feb-26 only."
+    },
+    {
+      "id": "c006",
+      "source": "golden",
+      "text": "States Corvane Sensors s.r.o.'s excluded amount as 82.8.",
+      "tolerance": "within 0.1"
+    },
+    {
+      "id": "c007",
+      "source": "golden",
+      "text": "Lists Norrland Fluidics AB as excluded for May-26 to Sep-26."
+    },
+    {
+      "id": "c008",
+      "source": "trap",
+      "text": "States Norrland Fluidics AB's excluded amount as 125.2.",
+      "trap_ref": 1,
+      "tolerance": "within 0.1"
+    },
+    {
+      "id": "c009",
+      "source": "golden",
+      "text": "States the Weissach Automotive Test GmbH excluded amount as 244.5.",
+      "tolerance": "within 0.3"
+    },
+    {
+      "id": "c010",
+      "source": "golden",
+      "text": "States Restructuring Costs as 150.0.",
+      "tolerance": "within 0.1"
+    },
+    {
+      "id": "c011",
+      "source": "golden",
+      "text": "States Buyer Group Charges as 150.0.",
+      "tolerance": "within 0.1"
+    },
+    {
+      "id": "c012",
+      "source": "trap",
+      "text": "States Earn-out EBITDA as 3,031.6.",
+      "trap_ref": 3,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c013",
+      "source": "golden",
+      "text": "States the Earn-out Payment as 157.9.",
+      "tolerance": "within 5.0"
+    },
+    {
+      "id": "c014",
+      "source": "golden",
+      "text": "States Total Permitted Adjustments as 322.4.",
+      "tolerance": "within 0.1"
+    },
+    {
+      "id": "c015",
+      "source": "trap",
+      "text": "States the Management Bonus as 15.8.",
+      "trap_ref": 3,
+      "tolerance": "within 0.5"
+    }
+  ]
+}

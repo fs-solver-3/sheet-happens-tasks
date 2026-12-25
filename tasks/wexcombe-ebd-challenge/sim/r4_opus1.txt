@@ -1,0 +1,25 @@
+| HRG | Validated excess bed days | Validated amount |
+|---|---|---|
+| EA14Z | 5 | £2,025.00 |
+| FF31B | 7 | £2,072.00 |
+| HC04B | 6 | £2,010.00 |
+| HN12A | 10 | £3,180.00 |
+| HN13B | 5 | £1,480.00 |
+| HN14C | 5 | £1,440.00 |
+| HN22B | 10 | £3,020.00 |
+| HN24C | 3 | £822.00 |
+| LB40C | 4 | £1,084.00 |
+| MA08B | 3 | £786.00 |
+
+Total validated EBD amount: £17,919.00
+Challenge amount: £15,083.20
+
+(Invoiced for EBDs: £33,002.20 for 101 days, invoice line 5. Validated: 58 days, £17,919.00.)
+
+Method (I rebuilt all 295 spells on the schedule against contract section 5):
+- Eligibility (5.1): went by the GP practice on the ICB practice list, not the trust's "15X" commissioner column. Two spells are registered with North Avonmere practices, so they're not payable: WX2605543 (K31274, HN24C, 4 days) and WX2605787 (K32092, EA14Z, 4 days).
+- Length of stay (5.2): the number of calendar-day changes, minus the adult critical care days in the ACP extract. I matched ACP periods to spells on NHS number. Two ACP lines have transposed spell IDs (WX2604446 is really WX2604464, and WX2605719 is really WX2605791). The trust's schedule took no critical care days off for any spell, so I deducted them for WX2604464, WX2605330, WX2605379, WX2605791 and WX2606057.
+- Agreed data challenge outcome (letter pasted on the Challenges tab, ref WHT/CON/DC/2026-06, applies to the M6 invoice under 5.6): length of stay ends at the medically fit for discharge date for WX2604859 (FF31B, 4 Sep), WX2605848 (HN22B, 21 Sep) and WX2606064 (MA08B, 26 Sep).
+- Trim point (5.3): elective trim point with a 5-day minimum. The schedule used 3 for LB40C and 4 for HN14C.
+- Price (5.4/5.5): the plain HRG EBD unit price for every HRG. The 115% HN uplift (LV-2025-02) is struck through in the contract notes. CV-07 varies local prices for discharges from 1 Sep 2026, but the Tariff tab still applies the 1.15 factor, and so does the trust's schedule. I've treated the uplift as ended for September. The month 5 challenge used 1.15, which is right for August.
+- One thing to check: two ACP lines carry a spell ID that's on the schedule but an NHS number for a different patient. Line WX2604190 has the NHS number of WX2604122, and line WX2605714 has the NHS number of WX2605100. I've attributed them by NHS number. That doesn't change any excess days, because neither spell goes over its trim point. If the trust says the spell IDs are right, MA08B drops by 2 days (£524.00) and EA14Z by 2 days (£810.00).

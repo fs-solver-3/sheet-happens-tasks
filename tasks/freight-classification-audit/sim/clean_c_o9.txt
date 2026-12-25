@@ -1,0 +1,34 @@
+I checked HL-24117 against the haulage agreement, the proof-of-delivery (POD) export, the despatch log and our customer list. The invoice totals GBP 11,854.84, which matches the payables register. By the agreement we owe GBP 10,217.62, so we should short-pay GBP 1,637.22.
+
+**Where the invoice is wrong:**
+1. **HL-6108 (Garrick Trade):** the despatch log shows this collection as Cancelled and Harborne's POD export has no record of it, so nothing is payable.
+2. **HL-6109 (Fenwick Supply):** Harborne charged for 15 pallets but only 13 were signed for. Clause 4.2 says we pay on pallets signed for.
+3. **HL-6102 (Marrick Stores):** charged at the zone C rate of £95 per pallet instead of our account rate of £70 (Schedule 2, clause 3.2).
+4. **HL-6103, HL-6106 and HL-6111 (Hartwell Homeware):** charged at the zone B rate of £78 instead of our account rate of £66.
+5. **HL-6105 (Brindle & Co):** charged as zone C at £95, but our customer list puts this delivery address in zone B at £78. The file has no written zone change from Harborne.
+6. **Volume rebate missing:** clause 4.3 gives us 5% off freight on each consignment of 10 or more signed pallets. That applies to HL-6101, 6103, 6104, 6107, 6109 and 6111. Fuel is then charged at 9% on the freight after the rebate. I rounded the same way as the September check.
+
+**Before you approve:**
+- **Amendment No. 1:** the Contract tab says it applies from 1 October 2026 but doesn't say what it changes. If it altered the account rates, the rebate or the zones, these figures would change. Please check the signed amendment.
+- **HL-6114 (Kilnworth Tiles, C-1127):** this customer isn't in our customer list. I accepted zone C at £95 because the postcode (SA6) is in Swansea, and every other Swansea customer is zone C.
+- **Column H on the Invoice tab ("Zone per our master"):** don't rely on it. Its lookup can return a near match, so it shows Kilnworth as zone B, which is the zone of a different customer, Lincoln Interiors Direct (C-1126).
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+---|---|---
+HL-6101 | 62.00 | 642.01
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 820.12
+HL-6104 | 95.00 | 1,377.22
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 95.00 | 1,082.10
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,050.00
+HL-6110 | 95.00 | 828.40
+HL-6111 | 66.00 | 683.43
+HL-6112 | 95.00 | 517.75
+HL-6113 | 62.00 | 405.48
+HL-6114 | 95.00 | 931.95
+
+Total payable: GBP 10,217.62
+Short-pay: GBP 1,637.22

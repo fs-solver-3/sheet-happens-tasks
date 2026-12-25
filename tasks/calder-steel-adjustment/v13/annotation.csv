@@ -1,0 +1,9 @@
+step,kind,location,detail
+1,lookup,Contract terms!C12:C18,"Schedule 7: base $844.15/st; adj = (quarter index - base)/2000 x blank wt, 4 dp; Q3 uses Q2 average; ship-to 4410 by ASN date, net of returns against Q3 shipments; corrected values used."
+2,lookup,"Contract terms!A15:C15, Contract terms!C21","Clause 7.4 (6% limit): whole row struck, deleted by Amendment No. 2 from 1 Jul 2026. No limit."
+3,lookup,Index!E13,"Correction notice picture anchored at Index!E13: 15 May 1,058 and 22 May 1,053 replace the published 1,112 and 1,107 in Index!B73:B74."
+4,calculation,Index!A2:B101,"Feed dates are week commencing; add 4 days to get week ending. Q2 2026 = weeks ending 3 Apr to 26 Jun (Index!A67 to A79), 13 weeks with the two corrections = 1,030.3077."
+5,calculation,Appendix B!A4:E9,"Adjustment per piece for each of the six parts from its blank weight in lb; Appendix B!E6:E9 are in kg (number format), so convert to 5.12, 11.40, 3.48 and 2.36 lb."
+6,lookup,"Shipments!A2:L1057, Remittances!A2:D309, Customers!A2:E6","Q3 pieces: ship-to 4410 only (Hermosillo excluded), by ship date (30-Sep in, 30-Jun out), excluding $0.00 samples; drop ASN-58945 and ASN-59184 (cell notes: cancelled ASNs re-sent as ASN-58953 and ASN-59190). Count ASN-59006 and ASN-59147 by their lots only (paid once); ASN-58791 really shipped 10 Jul (in) and ASN-59300 8 Oct (out)."
+7,lookup,Returns!A2:I23,"Net RMA-3316 and RMA-3318 (against Q3 ASNs); RMA-3313 is against a June ASN - not netted. RMA-3325, RMA-3326, RMA-3327, RMA-3328 (credit pending) are against Q3 ASNs - netted."
+8,calculation,Steel memos!F8,"Amounts = pieces x adj; total $99,725.21; less interim DM-6619 $36,758.44; balance $62,966.77."

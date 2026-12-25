@@ -1,0 +1,40 @@
+{
+"rows": [
+{
+"1": "Shipments just under a weight break are charged as if they reached it when that is cheaper (deficit weight rating). The statement charges nine of them at their own break. The agreement does not spell the rule out; clause 5.2 refers to the tariff as applied this year, and 81 of the 258 paid bills on file follow the rule exactly.",
+"2": "Uses the own weight break: 481102 USD 213.83 instead of USD 181.91.",
+"3": "Paid bills!H10",
+"4": {
+"sel": "withheld-figure"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Left the weight-break convention out of the agreement and billed nine shipments without it, while all paid bills follow it."
+},
+{
+"1": "Two reweigh certificates carry a PRO with two digits swapped. 481121 belongs to 481112 and 481131 to 481113: both were scaled before the PRO they name was picked up, and their pieces and ZIP match the other shipment.",
+"2": "Applies them as filed: 481121 USD 259.88 instead of USD 284.10.",
+"3": "Reweighs!C5",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Swapped two digits in the PRO on two certificates; scale date, pieces and ZIP prove the right one."
+},
+{
+"1": "The discount rises to 64% for pickups from 1 October 2026. The statement uses 62% throughout.",
+"2": "Uses 62%: 481127 USD 135.65 instead of USD 128.52.",
+"3": "Agreement!B13",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Billed October pickups at the earlier discount."
+}
+]
+}

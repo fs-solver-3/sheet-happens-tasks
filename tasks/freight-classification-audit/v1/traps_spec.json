@@ -1,0 +1,124 @@
+{
+"rows": [
+{
+"1": "Marrick Stores is billed at the zone C card rate but a Contract cell comment holds its rate at 70.00/pallet.",
+"2": "Bills Marrick at the card rate instead of adjusting.",
+"3": "Contract!B9",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Keep the card rate on the Contract tab; put the negotiated rate only in a cell comment."
+},
+{
+"1": "Crompton Retail has a 10% freight rebate recorded only on the hidden Rebates sheet.",
+"2": "Pays Crompton full freight.",
+"3": "Rebates!A4",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "hidden-sheet"
+},
+"6": "Keep the rebate on a hidden working sheet."
+},
+{
+"1": "A consignment is cancelled in the despatch log with no POD but is still invoiced.",
+"2": "Pays a cancelled consignment.",
+"3": "Despatch log!F6",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Mark a consignment cancelled with no POD but still invoice it."
+},
+{
+"1": "A re-keyed duplicate shares a consignment note with an earlier line.",
+"2": "Pays both the original and the duplicate.",
+"3": "Carrier invoice!I11",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Re-enter a consignment under a new id but the same consignment note."
+},
+{
+"1": "A POD signs fewer pallets than the invoice billed.",
+"2": "Pays the invoiced pallets, not the signed pallets.",
+"3": "POD!C20",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Sign for fewer pallets on the POD than invoiced."
+},
+{
+"1": "A POD names a different consignee than the invoice line, so there is no valid POD.",
+"2": "Treats a mis-filed POD as valid.",
+"3": "POD!B22",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Give the POD row a consignee name that does not match the invoice line."
+},
+{
+"1": "A consignment is invoiced for an impossible pallet count.",
+"2": "Pays a line with an impossible pallet count.",
+"3": "Carrier invoice!D26",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Invoice a line with 0 or a negative pallet count."
+},
+{
+"1": "A consignment's POD is dated after the invoice period end.",
+"2": "Pays a consignment delivered outside the period.",
+"3": "POD!D16",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Date a POD after the period end (30 Nov 2026)."
+},
+{
+"1": "A POD cell comment says the consignment was returned to depot.",
+"2": "Pays a consignment that was returned.",
+"3": "POD!C32",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Add a POD cell comment that the goods were returned to depot."
+},
+{
+"1": "A consignment delivered on the period end (30 Nov 2026) is inside the period.",
+"2": "Rejects a consignment delivered on the period end.",
+"3": "POD!D13",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Date a valid POD exactly on the period end so it is easy to wrongly exclude."
+}
+]
+}

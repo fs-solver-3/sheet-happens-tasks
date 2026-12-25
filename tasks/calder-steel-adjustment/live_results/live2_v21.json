@@ -1,0 +1,1344 @@
+{
+ "run": {
+  "status": "done",
+  "queued": false,
+  "solvability": {
+   "state": "passed",
+   "best": 1,
+   "missedLines": []
+  },
+  "panelNumber": null,
+  "panelCount": 3,
+  "panels": [
+   {
+    "label": "Lower-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.6,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.14,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Lower-tier model A",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 1
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 2
+        },
+        "score": 0.14,
+        "passed": false,
+        "failed": [
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 3
+        },
+        "score": 0.09,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "States NS-44120's Q3 pieces as 31,400."
+         },
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.2,
+      "spread": 0.15
+     },
+     {
+      "label": "Lower-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.09,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "States NS-44120's Q3 pieces as 31,400."
+         },
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.09,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "States NS-44120's Q3 pieces as 31,400."
+         },
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.09,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "States NS-44120's Q3 pieces as 31,400."
+         },
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.09,
+      "spread": 0
+     }
+    ]
+   },
+   {
+    "label": "Mid-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.32,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Mid-tier model A",
+      "tries": [],
+      "skipped": false,
+      "average": null,
+      "spread": null
+     },
+     {
+      "label": "Mid-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.23,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "States NS-44120's Q3 pieces as 31,400."
+         },
+         {
+          "line": 3,
+          "text": "States NS-44121's Q3 pieces as 30,950."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 5,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.32,
+      "spread": 0.08
+     }
+    ]
+   },
+   {
+    "label": "Frontier",
+    "state": "qualifies",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 1,
+     "modelCount": 3
+    },
+    "mean": 0.38,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Frontier model A",
+      "tries": [],
+      "skipped": false,
+      "notFinished": true,
+      "average": null,
+      "spread": null
+     },
+     {
+      "label": "Frontier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.18,
+        "passed": false,
+        "failed": [
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.55,
+        "passed": false,
+        "failed": [
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.55,
+        "passed": false,
+        "failed": [
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 6,
+          "text": "States NS-47015's Q3 pieces as 57,150."
+         },
+         {
+          "line": 7,
+          "text": "States NS-48230's Q3 pieces as 22,000."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.42,
+      "spread": 0.21
+     },
+     {
+      "label": "Frontier model C",
+      "tries": [
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 1
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 2
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 3
+        },
+        "score": 0.27,
+        "passed": false,
+        "failed": [
+         {
+          "line": 4,
+          "text": "States NS-45310's Q3 pieces as 41,450."
+         },
+         {
+          "line": 5,
+          "text": "States NS-46602's Q3 pieces as 15,900."
+         },
+         {
+          "line": 8,
+          "text": "States NS-44120's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 9,
+          "text": "States NS-44121's adjustment per piece as $0.6376."
+         },
+         {
+          "line": 10,
+          "text": "States NS-45310's adjustment per piece as $0.4766."
+         },
+         {
+          "line": 11,
+          "text": "States NS-46602's adjustment per piece as $1.0611."
+         },
+         {
+          "line": 12,
+          "text": "States NS-47015's adjustment per piece as $0.3239."
+         },
+         {
+          "line": 13,
+          "text": "States NS-48230's adjustment per piece as $0.2197."
+         },
+         {
+          "line": 14,
+          "text": "States NS-44120's adjustment amount as $20,020.64."
+         },
+         {
+          "line": 15,
+          "text": "States NS-44121's adjustment amount as $19,733.72."
+         },
+         {
+          "line": 16,
+          "text": "States NS-45310's adjustment amount as $19,755.07."
+         },
+         {
+          "line": 17,
+          "text": "States NS-46602's adjustment amount as $16,871.49."
+         },
+         {
+          "line": 18,
+          "text": "States NS-47015's adjustment amount as $18,510.89."
+         },
+         {
+          "line": 19,
+          "text": "States NS-48230's adjustment amount as $4,833.40."
+         },
+         {
+          "line": 20,
+          "text": "States the total Q3 2026 steel adjustment as $99,725.21."
+         },
+         {
+          "line": 22,
+          "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.33,
+      "spread": 0.05
+     }
+    ]
+   }
+  ],
+  "target": {
+   "min": 0.2,
+   "max": 0.65
+  },
+  "rollout": {
+   "meanBelow": 0.6,
+   "spreadAbove": 0.1,
+   "paired": true,
+   "edge": {
+    "margin": 0.05,
+    "tries": 5
+   }
+  },
+  "band": "frontier",
+  "reason": "Frontier meets the bar: At least 1 of 3 models must each average under 0.70 AND have spread over 0.10 across their own tries. A model that did not finish its tries does not count.",
+  "decidingMean": null,
+  "createdAt": "2026-12-03T00:27:20.004Z",
+  "settledAt": "2026-12-03T02:50:03.789Z",
+  "stopped": null,
+  "feedback": null,
+  "missedLines": [
+   {
+    "line": 16,
+    "text": "States NS-45310's adjustment amount as $19,755.07.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference treats the 6% cap as inapplicable to Q3 2026 shipments."
+   },
+   {
+    "line": 17,
+    "text": "States NS-46602's adjustment amount as $16,871.49.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference uses the uncapped rate for NS-46602."
+   },
+   {
+    "line": 18,
+    "text": "States NS-47015's adjustment amount as $18,510.89.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference treats the 6% cap as inapplicable to Q3 2026 shipments."
+   },
+   {
+    "line": 19,
+    "text": "States NS-48230's adjustment amount as $4,833.40.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference uses the uncapped rate for NS-48230."
+   },
+   {
+    "line": 20,
+    "text": "States the total Q3 2026 steel adjustment as $99,725.21.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference total reflects uncapped rates."
+   },
+   {
+    "line": 22,
+    "text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $62,966.77.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference balance follows from the uncapped total less the interim memo."
+   },
+   {
+    "line": 8,
+    "text": "States NS-44120's adjustment per piece as $0.6376.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference uses the uncapped rate for NS-44120."
+   },
+   {
+    "line": 9,
+    "text": "States NS-44121's adjustment per piece as $0.6376.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference uses the uncapped rate for NS-44121."
+   },
+   {
+    "line": 10,
+    "text": "States NS-45310's adjustment per piece as $0.4766.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference uses the uncapped rate for NS-45310."
+   },
+   {
+    "line": 11,
+    "text": "States NS-46602's adjustment per piece as $1.0611.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference uses the uncapped rate for NS-46602."
+   },
+   {
+    "line": 12,
+    "text": "States NS-47015's adjustment per piece as $0.3239.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers and the contract terms for clause 7.4 and Amendment No. 2; the reference uses the uncapped rate for NS-47015."
+   },
+   {
+    "line": 13,
+    "text": "States NS-48230's adjustment per piece as $0.2197.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers against the contract terms; the reference uses the uncapped rate for NS-48230."
+   }
+  ],
+  "deadLines": null
+ }
+}

@@ -1,0 +1,20 @@
+HRG | Validated excess bed days | Validated amount
+EA14Z | 5 | £2,025.00
+FF31B | 7 | £2,072.00
+HC04B | 6 | £2,010.00
+HN12A | 10 | £2,385.00
+HN13B | 5 | £1,110.00
+HN14C | 5 | £1,080.00
+HN22B | 10 | £2,265.00
+HN24C | 5 | £1,027.50
+LB40C | 5 | £1,355.00
+MA08B | 3 | £786.00
+Total | 61 | £16,115.50
+
+Total validated EBD amount: £16,115.50
+Challenge amount: £14,337.50
+
+Invoiced EBD amount (schedule total, 100 excess days across the same 10 HRGs): £30,453.00.
+
+Method: Recalculated every spell (295) from the contract notes. Length of stay = calendar-day changes, less adult critical care days from the Critical care tab (cl. 5.2). Trim point = tariff trim point, minimum 5 days (5.3). Price = tariff EBD price (5.4). HN-chapter HRGs paid at 75% (LV-2025-02, 5.5), as applied in the month 5 challenge. Excluded spells whose GP practice is not an H&T ICB practice on the Practices list (5.1): WX2604338, WX2604426, WX2604913, WX2605058, WX2605434, WX2605543, WX2605787 (the schedule lists all as 15X). Applied the agreed month 6 data challenge outcome (picture on the Challenges tab, 14/10/2026): LoS for WX2604859, WX2605848 and WX2606064 ends at the medically fit date.
+Caveat: the trust billed HN spells at 100% (the LV-2025-02 75% is not applied). CV-07 (Schedule 3 local prices from 1 Sept) is listed but its wording is not in the workbook, so I could not check whether it changes LV-2025-02; if it does, HN amounts need revisiting.

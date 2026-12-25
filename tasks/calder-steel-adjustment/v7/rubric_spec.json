@@ -1,0 +1,131 @@
+[
+{
+"text": "Lists exactly six customer parts in the table.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States NS-44120's Q3 pieces as 31,800.",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "States NS-44121's Q3 pieces as 31,250.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States NS-45310's Q3 pieces as 41,700.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States NS-46602's Q3 pieces as 16,050.",
+"type": "trap",
+"trap": "6",
+"tol": "0"
+},
+{
+"text": "States NS-47015's Q3 pieces as 56,800.",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "States NS-48230's Q3 pieces as 21,820.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States NS-44120's adjustment per piece as $0.6376.",
+"type": "trap",
+"trap": "1",
+"tol": "0.00005"
+},
+{
+"text": "States NS-44121's adjustment per piece as $0.6376.",
+"type": "trap",
+"trap": "1",
+"tol": "0.00005"
+},
+{
+"text": "States NS-45310's adjustment per piece as $0.4766.",
+"type": "trap",
+"trap": "1",
+"tol": "0.00005"
+},
+{
+"text": "States NS-46602's adjustment per piece as $1.0611.",
+"type": "trap",
+"trap": "1",
+"tol": "0.00005"
+},
+{
+"text": "States NS-47015's adjustment per piece as $0.3239.",
+"type": "trap",
+"trap": "11",
+"tol": "0.00005"
+},
+{
+"text": "States NS-48230's adjustment per piece as $0.2197.",
+"type": "trap",
+"trap": "2",
+"tol": "0.00005"
+},
+{
+"text": "States NS-44120's adjustment amount as $20,275.68.",
+"type": "trap",
+"trap": "5",
+"tol": "1"
+},
+{
+"text": "States NS-44121's adjustment amount as $19,925.00.",
+"type": "trap",
+"trap": "10",
+"tol": "1"
+},
+{
+"text": "States NS-45310's adjustment amount as $19,874.22.",
+"type": "trap",
+"trap": "3",
+"tol": "1"
+},
+{
+"text": "States NS-46602's adjustment amount as $17,030.66.",
+"type": "trap",
+"trap": "6",
+"tol": "1"
+},
+{
+"text": "States NS-47015's adjustment amount as $18,397.52.",
+"type": "trap",
+"trap": "9",
+"tol": "1"
+},
+{
+"text": "States NS-48230's adjustment amount as $4,793.85.",
+"type": "trap",
+"trap": "9",
+"tol": "1"
+},
+{
+"text": "States the total Q3 2026 steel adjustment as $100,296.93.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "Identifies DM-6619 as the interim memo deducted from the Q3 total.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States the balance to bill (the total adjustment minus the interim memo already billed) as $63,538.49.",
+"type": "answer",
+"tol": "1"
+}
+]

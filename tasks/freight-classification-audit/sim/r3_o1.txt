@@ -1,0 +1,35 @@
+Hi, I've checked HL-24117 (w/c 16/11/2026) against the agreement, the POD returns, the despatch log, the consignee master and Harborne's zone-change letter dated 19/10/2026. Harborne have billed GBP 11,854.84 (GBP 10,876.00 freight plus GBP 978.84 fuel). We should pay GBP 10,338.65.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 675.80 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 78.00 | 1,020.24 |
+| HL-6104 | 78.00 | 1,190.28 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 78.00 | 595.14 |
+| HL-6107 | 78.00 | 935.22 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,105.26 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 78.00 | 850.20 |
+| HL-6112 | 78.00 | 425.10 |
+| HL-6113 | 62.00 | 405.48 |
+| HL-6114 | 95.00 | 931.95 |
+
+Payable = pallets signed for on the POD x rate, plus 9% fuel surcharge (clause 4.1).
+
+What I changed from the invoice:
+- HL-6102 Marrick Stores: invoiced at the zone C rate of 95. Marrick has a Schedule 2 account rate of 70 for all delivery points, and under clause 3.2 that replaces the zone rate.
+- HL-6104 and HL-6112 Dartmoor Kilns (TQ13) and HL-6107 Exe Valley Tiles (EX2): invoiced at zone C (95). Harborne's letter of 19/10/2026 (the image on the Consignees tab) moved EX and TQ postcodes to zone B from 2 November, so these are 78. Our consignee master still shows zone C for them and needs updating.
+- HL-6105 Brindle & Co (Coventry, CV6): invoiced as zone C (95). Our master and the postcode both put it in zone B, so 78.
+- HL-6108 Garrick Trade: the booking is marked Cancelled in the despatch log and there's no POD for it, so nothing is payable (6 pallets, GBP 405.48 incl. fuel, invoiced).
+- HL-6109 Fenwick Supply: invoiced 15 pallets but only 13 were signed for on the POD. Clause 4.2 says we pay on the pallets signed for.
+
+Left as invoiced:
+- Hartwell Homeware (HL-6103/6106/6111) at zone B 78. The 66 trial account rate is struck out in the contract, so it no longer applies, even though the September check used it.
+- No 5% volume rebate. Clause 4.3 is struck out too, so I haven't deducted it, unlike the September check.
+- HL-6114 Kilnworth Tiles (Swansea, SA6) at zone C 95. Note that C-1127 isn't in our consignee master. The "Zone per our master" column on the Invoice tab uses an approximate-match VLOOKUP, so it picks up C-1126 (Lincoln, zone B) for this row and should be ignored. All our other Swansea (SA) accounts are zone C. Kilnworth needs adding to the master.
+
+Total payable: GBP 10,338.65
+Short-pay: GBP 1,516.19

@@ -1,0 +1,10 @@
+{
+  "domain": "finance",
+  "category": "review-a-draft",
+  "workbook_type": "model",
+  "task_archetype": "structured-report",
+  "primary_ask_type": "compute",
+  "primary_answer_channel": "formula-text",
+  "hours_spent": 6,
+  "ai_use": "The task was created by me; I formulated the task itself, the terms of the SPA, traps 1 to 8, and the initial golden solution. Then, at my behest, AI created the workbook, traps 9 to 14, the answer to the test trap, revised the golden solution, and reworded the rubric lines."
+}

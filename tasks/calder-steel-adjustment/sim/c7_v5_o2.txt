@@ -1,0 +1,27 @@
+I've worked out the Q3 2026 steel adjustment: **$78,622.14 in total, which leaves $41,863.70 to bill** after the interim memo.
+
+**How I calculated it**
+- **Prices used:** The adjustment uses the Q2 2026 steel price average because the contract uses the quarter before shipment (clause 7.3). The 13 weekly prices average $1,038.6154 per short ton, against the contract's starting price of $844.15. That is $194.4654 per ton, applied to each part's blank weight from Appendix B.
+- **6% cap per piece (clause 7.4):** This cap limits four parts: NS-44120, NS-44121, NS-45310 and NS-46602. NS-47015 and NS-48230 come in under it.
+- **Pieces:** I counted Lansing (ship-to 4410) shipments dated 1 July to 30 September that were invoiced at the Appendix B price (clause 7.5).
+  - I left out four no-charge shipment lines (ASNs 58838, 58968, 59086 and 59128; 1,450 pieces in all) because they weren't invoiced at that price.
+  - Two shipment lines have mistyped customer part numbers. ASN-58896 says NS-48320 and ASN-59030 says NS-47051. Their Calder part numbers show they are NS-48230 and NS-47015, so I counted them under those parts.
+- **Returns:** I took off returns made against Q3 shipments: RMA-3316, 3318, 3325 and 3326. RMA-3325 and 3326 sit in hidden rows on the Returns tab and their credits are still pending, but the contract nets them anyway. I didn't take off RMA-3313, which was against a June shipment, or RMA-3321, which was against an October one.
+- **Interim memo:** I deducted DM-6619 ($36,758.44, July shipments), as clause 7.7 requires.
+
+**Before the memo goes out**
+- **Amendment No. 2:** The workbook notes that it changes Schedule 7 for shipments from 1 July 2026, but it doesn't include the amendment's text. I assumed the Contract terms tab already reflects it. Please check those clauses against the signed amendment.
+- **Q2 claim:** The filed Q2 claim (DM-6588) doesn't appear to have netted out returns. For example, its NS-44121 count of 31,350 is gross shipments, and the 600 pieces returned under RMA-3313 weren't taken off. Norvane's buyer may raise this, though it doesn't change the Q3 figure.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo: $36,758.44
+Balance to bill: $41,863.70

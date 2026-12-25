@@ -1,0 +1,149 @@
+[
+{
+"text": "States HL-6102's rate as GBP 70.00 per pallet.",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "States HL-6103's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "States HL-6104's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States HL-6105's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States HL-6106's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "States HL-6107's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States HL-6111's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "States HL-6112's rate as GBP 78.00 per pallet.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States HL-6114's rate as GBP 95.00 per pallet.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States HL-6101's payable as GBP 675.80.",
+"type": "trap",
+"trap": "2",
+"tol": "0.05"
+},
+{
+"text": "States HL-6102's payable as GBP 610.40.",
+"type": "trap",
+"trap": "5",
+"tol": "0.05"
+},
+{
+"text": "States HL-6103's payable as GBP 1,020.24.",
+"type": "trap",
+"trap": "1",
+"tol": "0.05"
+},
+{
+"text": "States HL-6104's payable as GBP 1,190.28.",
+"type": "trap",
+"trap": "4",
+"tol": "0.05"
+},
+{
+"text": "States HL-6105's payable as GBP 765.18.",
+"type": "trap",
+"trap": "8",
+"tol": "0.05"
+},
+{
+"text": "States HL-6106's payable as GBP 595.14.",
+"type": "trap",
+"trap": "1",
+"tol": "0.05"
+},
+{
+"text": "States HL-6107's payable as GBP 935.22.",
+"type": "trap",
+"trap": "4",
+"tol": "0.05"
+},
+{
+"text": "States HL-6108's payable as GBP 0.00.",
+"type": "trap",
+"trap": "6",
+"tol": "0.05"
+},
+{
+"text": "States HL-6109's payable as GBP 1,105.26.",
+"type": "trap",
+"trap": "7",
+"tol": "0.05"
+},
+{
+"text": "States HL-6110's payable as GBP 828.40.",
+"type": "answer",
+"tol": "0.05"
+},
+{
+"text": "States HL-6111's payable as GBP 850.20.",
+"type": "trap",
+"trap": "1",
+"tol": "0.05"
+},
+{
+"text": "States HL-6112's payable as GBP 425.10.",
+"type": "trap",
+"trap": "4",
+"tol": "0.05"
+},
+{
+"text": "States HL-6113's payable as GBP 405.48.",
+"type": "answer",
+"tol": "0.05"
+},
+{
+"text": "States HL-6114's payable as GBP 931.95.",
+"type": "trap",
+"trap": "3",
+"tol": "0.05"
+},
+{
+"text": "States the total payable as GBP 10,338.65.",
+"type": "trap",
+"trap": "1",
+"tol": "0.10"
+},
+{
+"text": "States the short-pay (invoice total minus total payable) as GBP 1,516.19.",
+"type": "answer",
+"tol": "0.10"
+}
+]

@@ -1,0 +1,25 @@
+RTT validated position at census 30/09/2026
+
+Treatment function | Incomplete pathways | 52+ week waiters
+110 Trauma & Orthopaedics | 168 | 15
+120 ENT | 120 | 25
+130 Ophthalmology | 150 | 17
+101 Urology | 94 | 11
+330 Dermatology | 110 | 13
+320 Cardiology | 84 | 11
+502 Gynaecology | 99 | 15
+100 General Surgery | 115 | 8
+
+Total incomplete pathways: 940
+Total 52+ week waiters: 115
+Waiting under 18 weeks: 56.6%
+
+Method:
+- Start from the 948 PTL rows. Weeks waited = completed weeks from clock start to the census date in Read me B4 (30/09/2026), per the access policy 5.2.
+- Duplicates (6.5): three NHS numbers each had two pathways with the same treatment function and clock start. The second of each pair was closed (P538228, P986588, P600222). Both members of each pair are unflagged, so the 52+ count is the same whichever is closed.
+- Clock stops (5.3): five re-issued pathways (L-prefixed in Outcomes, after the July PAS change) were matched to the PTL on NHS number and treatment function and closed: L-4115790, L-4723922, L-4737293, L-4064466, L-4149011. Outcomes 10, 20 and 21 do not stop the clock.
+- Not applied: L-4816475 (Dermatology) and L-4861085 (Ophthalmology) are outcome 30 entries marked in the workbook as keyed in error, with the clock still running and reversal pending in Nova, so those pathways stay open. P555335 has an outcome 30 dated 03/10/2026, after the census, so it stays open.
+- Not applied, for checking: four L-prefixed outcomes (L-4882115, L-4061949, L-4817261, L-4230131) have a patient NHS number on the PTL but a different treatment function. Treated as separate referrals; if they are the same pathway, the totals fall by up to four.
+- Rebooking (6.3): 13 open pathways with a first-appointment DNA in the rebooking log had the clock restarted at the date the patient contacted the trust to rebook. The other 38 rebooking-log patients are not on the open PTL and each has a stop outcome on the same treatment function, so they are already closed; no change.
+- The 52+ figure excludes 8 open PC-flagged pathways (10 PC-flagged in total), as in policy 7.2. PC pathways remain in the incomplete total and the under-18-week figure.
+- The draft Board summary counts 948 incomplete pathways (raw PTL count); the validated figure is 940.

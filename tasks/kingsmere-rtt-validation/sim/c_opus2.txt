@@ -1,0 +1,26 @@
+Validated RTT position at the 30/09/2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 16 |
+| 120 ENT | 120 | 26 |
+| 130 Ophthalmology | 149 | 17 |
+| 101 Urology | 94 | 12 |
+| 330 Dermatology | 110 | 14 |
+| 320 Cardiology | 84 | 12 |
+| 502 Gynaecology | 98 | 15 |
+| 100 General Surgery | 114 | 9 |
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 121
+Waiting under 18 weeks: 56.8%
+
+Method: I started from the 948 open pathways on the PTL and validated them against the access policy and the other tabs.
+- Clocks stopped by Outcomes (5 removed). PTL pathway IDs only match one stopping outcome, and that one is dated 03/10/2026, after the census, so P555335 stays open. The remaining stops were keyed under old Lorenzo "L-" IDs from before the July PAS change. I matched those on NHS number plus treatment function and removed P372356, P198368, P533370, P130057 and P119412. I left four L- outcomes alone because they share an NHS number but sit in a different treatment function, so they belong to a separate referral.
+- Keyed-in-error outcomes (kept open). Cell comments on Outcomes E253 and E450 (Jo Pemberton, 29/09) say those two outcome-30 entries were wrong: the patients cancelled and the clock is still running. P102214 (Dermatology) and P865105 (Ophthalmology) therefore stay on the list.
+- Insourced treatment (3 removed). The signed validation sheet on the Validation tab (KUH/EAT/VAL/2026-39) shows P690656, P589176 and P739688 were treated at Harlow Vale before the census, so their clocks stopped under policy 5.4.
+- Duplicates (3 removed). Three pairs share an NHS number, treatment function and clock start: P538228 duplicates P644756, P986588 duplicates P176233 and P600222 duplicates P125693. Policy 6.5 counts one pathway per referral, so I took one of each pair off.
+- First-appointment DNAs (13 clocks reset). Where the rebooking log matches a PTL pathway on NHS number plus treatment function, the clock now starts on the date the patient contacted us to rebook (policy 6.3). This takes a few pathways out of the 52+ week band.
+- Patient-choice flag. Rule 7.2 has been struck through in the access policy, so PC-flagged pathways are no longer taken out of the 52-week figure. All 10 PC pathways are counted.
+- Weeks waited are completed weeks from clock start to 30/09/2026. "52+" means 52 or more completed weeks, and "under 18" means 17 or fewer. The percentage is 532 / 937.
+For comparison, the raw PTL count was 948 pathways and 125 waiters at 52+ weeks once PC pathways were excluded.

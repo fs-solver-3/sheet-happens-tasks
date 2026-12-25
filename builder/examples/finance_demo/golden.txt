@@ -1,0 +1,1 @@
+Term Loan A 150.0 ... Net leverage 2.97x Interest cover 5.00x; margin 3.00%

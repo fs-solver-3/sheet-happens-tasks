@@ -1,0 +1,1966 @@
+{
+ "run": {
+  "status": "done",
+  "queued": false,
+  "solvability": {
+   "state": "passed",
+   "best": 1,
+   "missedLines": []
+  },
+  "panelNumber": null,
+  "panelCount": 3,
+  "panels": [
+   {
+    "label": "Lower-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.6,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.26,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Lower-tier model A",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 1
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 2
+        },
+        "score": 0.36,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 0,
+         "attempt": 3
+        },
+        "score": 0.26,
+        "passed": false,
+        "failed": [
+         {
+          "line": 1,
+          "text": "Reports active registered patients as 53."
+         },
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.32,
+      "spread": 0.06
+     },
+     {
+      "label": "Lower-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.15,
+        "passed": false,
+        "failed": [
+         {
+          "line": 1,
+          "text": "Reports active registered patients as 53."
+         },
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.1,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 2,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.33,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.2,
+      "spread": 0.12
+     }
+    ]
+   },
+   {
+    "label": "Mid-tier",
+    "state": "insufficient",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 2,
+     "modelCount": 2
+    },
+    "mean": 0.1,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Mid-tier model A",
+      "tries": [],
+      "skipped": false,
+      "average": null,
+      "spread": null
+     },
+     {
+      "label": "Mid-tier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 4,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.08,
+        "passed": false,
+        "failed": [
+         {
+          "line": 1,
+          "text": "Reports active registered patients as 53."
+         },
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 11,
+          "text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 4,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.1,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 4,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.13,
+        "passed": false,
+        "failed": [
+         {
+          "line": 1,
+          "text": "Reports active registered patients as 53."
+         },
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.1,
+      "spread": 0.03
+     }
+    ]
+   },
+   {
+    "label": "Frontier",
+    "state": "qualifies",
+    "bar": {
+     "meanBelow": 0.7,
+     "spreadAbove": 0.1,
+     "minModels": 1,
+     "modelCount": 3
+    },
+    "mean": 0.5,
+    "triesPerModel": 3,
+    "models": [
+     {
+      "label": "Frontier model A",
+      "tries": [],
+      "skipped": false,
+      "notFinished": true,
+      "average": null,
+      "spread": null
+     },
+     {
+      "label": "Frontier model B",
+      "tries": [
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 1
+        },
+        "score": 0.08,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 11,
+          "text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 2
+        },
+        "score": 0.26,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 11,
+          "text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 1,
+         "attempt": 3
+        },
+        "score": 0.08,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 11,
+          "text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 16,
+          "text": "Treats DMR-114's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 17,
+          "text": "Treats DMR-138's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 18,
+          "text": "Treats DMR-147's July 2026 HbA1c as withdrawn under the laboratory's analyser B notice."
+         },
+         {
+          "line": 19,
+          "text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026."
+         },
+         {
+          "line": 20,
+          "text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet."
+         },
+         {
+          "line": 21,
+          "text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141."
+         },
+         {
+          "line": 22,
+          "text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 25,
+          "text": "Treats DMR-122's 11 August 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 26,
+          "text": "Treats DMR-156's 3 September 2026 point-of-care HbA1c as not valid because the point-of-care analyser was past its 2 July 2026 calibration due date."
+         },
+         {
+          "line": 27,
+          "text": "Treats DMR-103's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 28,
+          "text": "Treats DMR-139's annual review as not completed because its outcome code shows as Did not attend."
+         },
+         {
+          "line": 29,
+          "text": "Treats DMR-116's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 30,
+          "text": "Treats DMR-149's annual review as not counting because it was signed off by a healthcare assistant."
+         },
+         {
+          "line": 31,
+          "text": "Treats DMR-131's annual review as outside the window because a cell comment on its review date says it took place in 2025."
+         },
+         {
+          "line": 32,
+          "text": "Treats DMR-106's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 33,
+          "text": "Treats DMR-142's annual review as not counting because its row in the Reviews log is struck through."
+         },
+         {
+          "line": 34,
+          "text": "Treats DMR-120's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 35,
+          "text": "Treats DMR-155's in-window HbA1c as not valid because its row in the HbA1c log is struck through."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       }
+      ],
+      "skipped": false,
+      "average": 0.14,
+      "spread": 0.1
+     },
+     {
+      "label": "Frontier model C",
+      "tries": [
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 1
+        },
+        "score": 0.56,
+        "passed": false,
+        "failed": [
+         {
+          "line": 2,
+          "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40."
+         },
+         {
+          "line": 3,
+          "text": "Reports the number of patients with a completed annual review in the last 12 months as 41."
+         },
+         {
+          "line": 4,
+          "text": "Reports patients overdue for review as 12."
+         },
+         {
+          "line": 5,
+          "text": "Reports HbA1c coverage as 75.4 percent."
+         },
+         {
+          "line": 6,
+          "text": "Reports review coverage as 77.3 percent."
+         },
+         {
+          "line": 9,
+          "text": "States that HbA1c coverage is 1.9 percentage points below review coverage."
+         },
+         {
+          "line": 10,
+          "text": "Reports that 13 active patients have no valid HbA1c in the last 12 months."
+         },
+         {
+          "line": 12,
+          "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage."
+         },
+         {
+          "line": 13,
+          "text": "States that 28 active patients have both a valid HbA1c and a completed annual review."
+         },
+         {
+          "line": 14,
+          "text": "States that 12 active patients have a valid HbA1c but no completed annual review."
+         },
+         {
+          "line": 15,
+          "text": "States that 13 active patients have a completed annual review but no valid HbA1c."
+         },
+         {
+          "line": 23,
+          "text": "Treats DMR-111's 6.9% HbA1c of 17 March 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 24,
+          "text": "Treats DMR-143's 7.6% HbA1c of 4 August 2026 as a valid result recorded in percent units."
+         },
+         {
+          "line": 36,
+          "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 37,
+          "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab."
+         },
+         {
+          "line": 38,
+          "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         },
+         {
+          "line": 39,
+          "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab."
+         }
+        ]
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 2
+        },
+        "score": 1,
+        "passed": true,
+        "failed": []
+       },
+       {
+        "ref": {
+         "wave": 6,
+         "model": 2,
+         "attempt": 3
+        },
+        "score": 1,
+        "passed": true,
+        "failed": []
+       }
+      ],
+      "skipped": false,
+      "average": 0.85,
+      "spread": 0.25
+     }
+    ]
+   }
+  ],
+  "target": {
+   "min": 0.2,
+   "max": 0.65
+  },
+  "rollout": {
+   "meanBelow": 0.6,
+   "spreadAbove": 0.1,
+   "paired": true,
+   "edge": {
+    "margin": 0.05,
+    "tries": 5
+   }
+  },
+  "band": "frontier",
+  "reason": "Frontier meets the bar: At least 1 of 3 models must each average under 0.70 AND have spread over 0.10 across their own tries. A model that did not finish its tries does not count.",
+  "decidingMean": null,
+  "createdAt": "2026-12-01T21:16:31.018Z",
+  "settledAt": "2026-12-02T00:07:50.658Z",
+  "stopped": null,
+  "feedback": null,
+  "missedLines": [
+   {
+    "line": 2,
+    "text": "Reports the number of patients with a valid HbA1c in the last 12 months as 40.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers' inclusion logic against the reference's patient-level corrections, especially the struck-through definition rows and withdrawn results."
+   },
+   {
+    "line": 4,
+    "text": "Reports patients overdue for review as 12.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers' treatment of struck-through review rows and telephone reviews against the reference before changing this line."
+   },
+   {
+    "line": 5,
+    "text": "Reports HbA1c coverage as 75.4 percent.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers' HbA1c numerator and denominator against the reference's patient-level corrections."
+   },
+   {
+    "line": 6,
+    "text": "Reports review coverage as 77.3 percent.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers' review numerator against the reference, particularly which telephone and struck-through reviews count."
+   },
+   {
+    "line": 9,
+    "text": "States that HbA1c coverage is 1.9 percentage points below review coverage.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Confirm the full answers correctly identify which coverage rate is lower after applying the reference's counts."
+   },
+   {
+    "line": 12,
+    "text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers' calculation against the reference's coverage counts and rounding."
+   },
+   {
+    "line": 14,
+    "text": "States that 12 active patients have a valid HbA1c but no completed annual review.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers' cross-tabulation of HbA1c and review status against the reference's patient-level corrections."
+   },
+   {
+    "line": 36,
+    "text": "Counts DMR-100's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Confirm the full answers noticed the struck-through definition rows; the reference treats point-of-care results as countable in this case."
+   },
+   {
+    "line": 37,
+    "text": "Counts DMR-151's point-of-care HbA1c as valid, not applying the struck-through point-of-care rule on the Definitions tab.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers' point-of-care handling against the reference and the struck-through Definitions tab rows."
+   },
+   {
+    "line": 38,
+    "text": "Counts DMR-124's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Check the full answers' treatment of telephone reviews against the reference and the struck-through Definitions tab rows."
+   },
+   {
+    "line": 39,
+    "text": "Counts DMR-159's telephone annual review as completed, not applying the struck-through telephone rule on the Definitions tab.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Confirm the full answers counted telephone reviews correctly after reading the struck-through Definitions tab rows."
+   },
+   {
+    "line": 3,
+    "text": "Reports the number of patients with a completed annual review in the last 12 months as 41.",
+    "cause": "genuine_failure",
+    "label": "Hard as intended",
+    "note": "Verify the full answers' review inclusion criteria against the reference, especially telephone and struck-through review rows."
+   }
+  ],
+  "deadLines": null
+ }
+}

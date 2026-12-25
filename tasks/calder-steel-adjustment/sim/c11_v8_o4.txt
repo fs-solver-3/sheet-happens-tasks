@@ -1,0 +1,28 @@
+The balance to bill is **$28,697.62**: a Q3 total of $65,456.06, less the $36,758.44 already billed on interim memo DM-6619.
+
+**How I got there:**
+- **Index:** Clause 7.3 says to use the average for the quarter before shipment, so Q3 uses the Q2 2026 average. That is $1,038.6154 per short ton (13 weeks). The base is $844.15 (clause 7.1), which matches the Q4 2025 average in the workbook. That gives $0.097233 per lb of blank weight.
+- **6% limit (clause 7.4):** The adjustment comes out above 6% of the piece price for NS-44120, NS-44121, NS-45310 and NS-46602, so those four are capped at 6%. NS-47015 and NS-48230 are below the limit and are not capped.
+- **Pieces:** I counted ship-to 4410 shipments with ship dates from 1 July to 30 September 2026 (219 ASN lines), with these corrections:
+  - **Cancelled ASNs left out:** ASN-58945 (700 × NS-44121) and ASN-59184 (950 × NS-48230). The cell comments say Norvane's EDI rejected them and they were re-sent as ASN-58953 and ASN-59190, so counting them would double the pieces.
+  - **Zero-price lines left out:** ASN-58838, 58969, 59087 and 59129 (1,450 pieces) were invoiced at $0, not the Appendix B price, so clause 7.5 doesn't cover them.
+  - **Mistyped part numbers fixed:** ASN-58896 says "NS-48320" and ASN-59031 says "NS-47051". Their Calder part numbers show they are NS-48230 and NS-47015, so I counted them under those parts.
+  - **Returns deducted:** RMA-3316 (450 × NS-45310) and RMA-3318 (200 × NS-46602). Both are against Q3 shipments and already have credit memos.
+  - **Returns not deducted:** RMA-3325 to 3328 (hidden rows on the Returns tab) are against Q3 shipments, but their credits are still pending. Clause 7.5 only deducts returns once the credit memo is issued. RMA-3313 and RMA-3321 are against June and October shipments, so they don't belong to Q3.
+
+**Please check before the memo goes out:**
+- **Blank weights for NS-47015 and NS-48230:** Clause 7.2 says to use the weights listed in Appendix B, so I did: 1.5785 lb and 1.0705 lb. But these look like kilograms. The Part master has 3.48 lb and 2.36 lb, and 3.48 lb is exactly 1.5785 kg. With the Part master weights, Q3 would be about $9,090 higher. Billing that would contradict the contract as written, and the buyer checks every line. Commercial should raise this with Norvane separately rather than add it to this memo. The Q2 claim (DM-6588) used the same Appendix B figures.
+- **Amendment No. 2:** It amends Schedule 7 for shipments from 1 July 2026. The workbook only has the transcribed terms, so I've assumed clauses 7.1 to 7.7 already include the change. Please check this against the signed amendment.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 57,150 | $0.1535 | $8,772.53 |
+| NS-48230 | 22,000 | $0.1041 | $2,290.20 |
+
+Total Q3 2026 steel adjustment: $65,456.06
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $28,697.62

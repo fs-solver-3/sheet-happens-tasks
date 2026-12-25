@@ -1,0 +1,265 @@
+{
+ "label": "Lower-tier model A",
+ "attempt": 1,
+ "score": 1,
+ "passed": true,
+ "lines": [
+  {
+   "line": 1,
+   "text": "The table's Variations row reads 160,404.82 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 2,
+   "text": "The table's Materials on site row reads 33,730.80 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 3,
+   "text": "The table's Gross valuation row reads 1,367,922.96 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 4,
+   "text": "The table's Retention row reads -36,101.96 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 5,
+   "text": "The table's Contra-charges row reads -16,314.70 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 6,
+   "text": "The table's Liquidated damages row reads -8,500.00 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 7,
+   "text": "The table's Previously certified row reads -1,171,578.91 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 8,
+   "text": "The table's Net amount due row reads 135,427.39 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 9,
+   "text": "The table's CIS labour element row reads 100,524.74 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 10,
+   "text": "The table's CIS deduction row reads -20,104.95 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 11,
+   "text": "The table's Payment to Pellow & Strand row reads 115,322.44 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 12,
+   "text": "The reply gives Reverse charge VAT as 27,085.48 (GBP). Tolerance: within 1.00",
+   "met": true
+  },
+  {
+   "line": 13,
+   "text": "The reply lists VO-31 as a variation valued at nil.",
+   "met": true
+  },
+  {
+   "line": 14,
+   "text": "The reply lists VO-42 as a variation valued at nil.",
+   "met": true
+  },
+  {
+   "line": 15,
+   "text": "The reply lists four variations valued at nil.",
+   "met": true
+  },
+  {
+   "line": 16,
+   "text": "The reply lists CN-104 as a contra-charge deducted, at 6,912.40 (GBP). Tolerance: within 0.01",
+   "met": true
+  },
+  {
+   "line": 17,
+   "text": "The reply lists CN-078 as a contra-charge deducted, at 864.00 (GBP). Tolerance: within 0.01",
+   "met": true
+  },
+  {
+   "line": 18,
+   "text": "The reply lists six contra-charge notices deducted.",
+   "met": true
+  }
+ ],
+ "digest": {
+  "answer": "## Interim Valuation No. 11 — Pellow & Strand Interiors Ltd (DL‑02)\n\nInterim Valuation Date **31‑Oct‑2026** (Application 11 received 05‑Nov‑26, i.e. within 7 days after the IVD, so it relates to that date — cl. 2.1). Built up strictly from the DL‑02 terms and the records, not from the Valuation_Draft tab.\n\n| Item | £ |\n|---|---|\n| *(memo: Measured work, priced schedule at AV % complete, cl. 2.3(a))* | *1,173,787.34* |\n| **Variations** | **160,404.82** |\n| **Materials on site** | **33,730.80** |\n| **Gross valuation** | **1,367,922.96** |\n| **Retention** | **−36,101.96** |\n| **Contra-charges** | **−16,314.70** |\n| **Liquidated damages** | **−8,500.00** |\n| **Previously certified** | **−1,171,578.91** |\n| **Net amount due** | **135,427.39** |\n| **CIS labour element** | **100,524.74** |\n| **CIS deduction** | **−20,104.95** |\n| **Payment to Pellow & Strand** | **115,322.44** |\n| **Reverse charge VAT (AV to account)** | **27,085.48** |\n\n### Variations valued at nil\n\n| VO | Description | Why nil | AV assessed value withheld |\n|---|---|---|---|\n| VO‑31 | Stair core lining upgrade L4‑L6 (CVI‑131) | Valuation disputed — AV assessment £5,949.27 against PSI quote £8,155.00 (72.9%), amber row in the register. Cl. 3.1: nil until agreed or determined | 5,949.27 |\n| VO‑42 | Extended working hours – Sep‑26 (CVI‑142) | Valuation disputed — £12,800.43 against £18,194.62 (70.4%), amber row. Cl. 3.1: nil until agreed or determined | 12,800.43 |\n| VO‑44 | Additional bulkhead to L6 plant deck interface | No CVI issued (\"awaiting CVI\", quote only). Cl. 3.1: only variations instructed in writing by a CVI are valued | 2,045.00 (PSI quote) |\n| VO‑46 | Ceiling to L6 roof terrace access corridor | No CVI issued; quote dated 16‑Nov‑26, after the IVD | 3,670.00 (PSI quote) |\n\nTwo further VOs are **not** at register value: a note on the VO_Register tab records the site meeting of 28‑Oct‑26 (JH/PSI) agreeing **VO‑32 at £17,100.00** and **VO‑37 at £10,250.00**, both final, with the register not yet updated. Both are included at those agreed values (VO‑37 would otherwise have been nil as disputed).\n\n### Contra-charge notices deducted (cl. 5.1 — served on or before 31‑Oct‑26, not withdrawn, cumulative)\n\n| Notice | Log ref | Description | Served | Status | £ |\n|---|---|---|---|---|---|\n| CN‑024 | RC‑027 | Clean down plasterboard offcuts in corridors, L1‑L2 | 13‑Mar‑26 | Accepted | 864.00 |\n| CN‑044 | RC‑050 | Replace 14 doorset frames damaged during board deliveries L2 | 08‑May‑26 | Accepted | 3,412.50 |\n| CN‑064 | RC‑078 | Share of skip hire – mixed board waste Jun‑26 | 16‑Jul‑26 | Accepted | 1,986.00 |\n| CN‑078 | RC‑092 | Clean down plasterboard offcuts in corridors, L4‑L5 | 14‑Aug‑26 | Accepted | 864.00 |\n| CN‑087 | RC‑101 | Scaffold adaptation for ceiling access L4 atrium | 07‑Sep‑26 | Notified | 2,275.80 |\n| CN‑104 | RC‑121 | AV labour: re‑board ceiling void & fire‑stop L5 corridor, grid 4‑7 (NCR‑0117) | 24‑Oct‑26 | Notified | 6,912.40 |\n| | | | | **Total** | **16,314.70** |\n\nCN‑104 is posted to the GEN‑REM cost account in the remedials log, but NCR‑0117 is a DL‑02/PSI non‑conformance and the contra notice was served on Pellow & Strand, so it is deductible. Excluded: CN‑053 (RC‑061, £1,240.00 — withdrawn) and CN‑108 (RC‑126, £2,318.25 — served 03‑Nov‑26, after the IVD; it will fall into Valuation 12).\n\n### Reverse charge VAT\n\n**£27,085.48** — 20% of the amount due before CIS deduction (£135,427.39), per cl. 8.2. PSI does not charge VAT; Ardleigh Vane accounts for it.\n\n### Points to note against the draft (for the payment notice)\n\n- **Retention** is capped: 3% of gross is £41,037.69, but cl. 4.2 limits retention held to 2.5% of the £1,444,078.25 Sub‑Contract Sum = £36,101.96 (already at the cap in Certificate 10).\n- **Liquidated damages** £8,500.00: Section A — extended completion 07‑Oct‑26 (EOT‑01, 7 days) to practical completion 16‑Oct‑26 = 9 days = 2 weeks × £1,500 = £3,000 (NCN‑A issued 08‑Oct‑26). Section B — extended completion 23‑Oct‑26, being 25‑Sep‑2 …",
+  "steps": [
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"ls -la /app\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "\u001b[?2004ltotal 80\ndrwxr-xr-x  3 root root  4096 Dec  2 05:26 .\ndrwxr-xr-x 20 root root  4096 Dec  2 05:26 ..\ndrwxr-xr-x  4 root root  4096 Dec  2 05:26 openhands-runner\n-rw-r--r--  1 root root 65654 Dec  2 05:21 workbook.xlsx\n\u001b[?2004h"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"find /app -maxdepth 3 -type f | head -100\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "\u001b[?2004l/app/openhands-runner/.venv/CACHEDIR.TAG\n/app/openhands-runner/.venv/pyvenv.cfg\n/app/openhands-runner/.venv/.gitignore\n/app/openhands-runner/.venv/.lock\n/app/openhands-runner/uv.lock\n/app/openhands-runner/pyproject.toml\n/app/workbook.xlsx\n\u001b[?2004h"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\\nfor ws in wb.worksheets:\\n    print(repr(ws.title), ws.dimensions, ws.max_row, ws.max_column, ws.sheet_state)\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hfor ws in wb.worksheets:\n\u001b[?2004l\u001b[?2004h    print(repr(ws.title), ws.dimensions, ws.max_row, ws.max_column, ws.sheet_state)\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004l'Cover' A1:B29 29 2 visible\n'Subcontract_Terms' A1:D21 21 4 visible\n'Subcontractors' A1:F30 30 6 vi …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nfor name in ['Cover','Subcontract_Terms','Subcontractors','PSI_Application','CIS_Record','Valuation_Draft','Programme','MOS_Schedule']:\\n    ws = wb[name]\\n    print('='*80)\\n    print('SHEET:', name)\\n    print('='*80)\\n    for row in ws.iter_rows():\\n        vals = [('' i …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hfor name in ['Cover','Subcontract_Terms','Subcontractors','PSI_Application','CIS_Record','Valuation_Draft','Programme','MOS_Schedule']:\n\u001b[?2004l\u001b[?2004h    ws = wb[name]\n\u001b[?2004l\u001b[?2004h    print('='*80)\n\u001b[?2004l\u001b[?2004h    print('SHEET:', name)\n\u001b[?20 …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nfor name in ['VO_Register','Cert_History','NCR_Log']:\\n    ws = wb[name]\\n    print('='*100)\\n    print('SHEET:', name)\\n    print('='*100)\\n    for row in ws.iter_rows():\\n        vals = [('' if c.value is None else str(c.value)) for c in row]\\n        if any(v.strip() for …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hfor name in ['VO_Register','Cert_History','NCR_Log']:\n\u001b[?2004l\u001b[?2004h    ws = wb[name]\n\u001b[?2004l\u001b[?2004h    print('='*100)\n\u001b[?2004l\u001b[?2004h    print('SHEET:', name)\n\u001b[?2004l\u001b[?2004h    print('='*100)\n\u001b[?2004l\u001b[?2004h    for row in ws.iter_rows():\n\u001b[?2 …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\\nws = wb['VO_Register']\\nfor row in ws.iter_rows(min_row=6, max_row=54):\\n    c = row[0]\\n    f = c.fill\\n    print(row[0].row, repr(c.value), f.patternType, f.fgColor.rgb if f.fgColor else None, f.start_color.rgb if hasattr(f,'start_color') else None, '|font', c.font.color …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hws = wb['VO_Register']\n\u001b[?2004l\u001b[?2004hfor row in ws.iter_rows(min_row=6, max_row=54):\n\u001b[?2004l\u001b[?2004h    c = row[0]\n\u001b[?2004l\u001b[?2004h    f = c.fill\n\u001b[?2004l\u001b[?2004h    print(row[0].row, repr(c.value), f.patternType, f.fgColor.rgb if f.fgColor else N …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nfrom collections import Counter\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\\nws = wb['VO_Register']\\nfor row in ws.iter_rows(min_row=6, max_row=54):\\n    fills=[]\\n    for c in row:\\n        f=c.fill\\n        col = f.fgColor.rgb if (f.patternType and f.fgColor) else None\\n        fills.append(col)\\n    cnt = Counter …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hfrom collections import Counter\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hws = wb['VO_Register']\n\u001b[?2004l\u001b[?2004hfor row in ws.iter_rows(min_row=6, max_row=54):\n\u001b[?2004l\u001b[?2004h    fills=[]\n\u001b[?2004l\u001b[?2004h    for c in row:\n\u001b[?2004l\u001b[?2004h        f=c.fill\n\u001b[?2004l\u001b[?2004h    …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && mkdir -p /tmp/xl && cp workbook.xlsx /tmp/xl/ && cd /tmp/xl && unzip -o -q workbook.xlsx -d ext && ls -R ext | head -50 && cat ext/xl/styles.xml | python3 -c \\\"\\nimport sys,re\\ns=sys.stdin.read()\\nprint(len(s))\\nfor m in re.finditer(r'<fill>.*?</fill>', s):\\n    print(m.group(0))\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && mkdir -p /tmp/xl && cp workbook.xlsx /tmp/xl/ && cd /tmp/xl && unzip -o -q workbook.xlsx -d ext && ls -R ext | head -50 && cat ext/xl/styles.xml | python3 -c \"\n\u001b[?2004l\u001b[?2004himport sys,re\n\u001b[?2004l\u001b[?2004hs=sys.stdin.read()\n\u001b[?2004l\u001b[?2004hprint(len(s))\n\u001b[?2004l\u001b[?2004hfor m in re.finditer(r'<fill>.*?</fill>', s):\n\u001b[?2004l\u001b[?2004h    print(m.group(0))\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004lext:\n[Co …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && for f in xl/worksheets/_rels/*.rels; do echo \\\"--- $f\\\"; cat $f; echo; done\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "\u001b[?2004l--- xl/worksheets/_rels/sheet5.xml.rels\n<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<Relationships xmlns=\"http://schemas.openxmlformats.org/package/2006/relationships\"><Relationship Id=\"rIdNote1\" Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/drawing\" Target=\"../drawings/drawing2.xml\"/></Relationships>\n--- xl/worksheets/_rels/sheet7.xml.rels\n<?xml ver …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && python3 -c \\\"\\nimport re\\nfor i in [1,2,3]:\\n    s=open(f'xl/drawings/drawing{i}.xml').read()\\n    print('='*60, 'drawing', i, len(s))\\n    txt = re.findall(r'<a:t>(.*?)</a:t>', s, re.S)\\n    print(txt)\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /tmp/xl/ext && python3 -c \"\n\u001b[?2004l\u001b[?2004himport re\n\u001b[?2004l\u001b[?2004hfor i in [1,2,3]:\n\u001b[?2004l\u001b[?2004h    s=open(f'xl/drawings/drawing{i}.xml').read()\n\u001b[?2004l\u001b[?2004h    print('='*60, 'drawing', i, len(s))\n\u001b[?2004l\u001b[?2004h    txt = re.findall(r'<a:t>(.*?)</a:t>', s, re.S)\n\u001b[?2004l\u001b[?2004h    print(txt)\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004l============================================================ dra …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && python3 -c \\\"\\nimport re\\ns=open('xl/workbook.xml').read()\\nprint(re.findall(r'<sheet [^>]*/>', s))\\nprint(re.findall(r'<definedName.*?</definedName>', s, re.S))\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /tmp/xl/ext && python3 -c \"\n\u001b[?2004l\u001b[?2004himport re\n\u001b[?2004l\u001b[?2004hs=open('xl/workbook.xml').read()\n\u001b[?2004l\u001b[?2004hprint(re.findall(r'<sheet [^>]*/>', s))\n\u001b[?2004l\u001b[?2004hprint(re.findall(r'<definedName.*?</definedName>', s, re.S))\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004l['<sheet name=\"Cover\" sheetId=\"1\" state=\"visible\" r:id=\"rId3\"/>', '<sheet name=\"Subcontract_Terms\" sheetId=\"2\" state=\"visible\" r:id=\"rI …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && for i in 1 2 3 4 5 6 7 8 9 10 11 12 13; do echo \\\"=== sheet$i\\\"; python3 -c \\\"\\nimport re,sys\\ns=open('xl/worksheets/sheet$i.xml').read()\\nhid = re.findall(r'<row r=\\\\\\\"(\\\\d+)\\\\\\\"[^>]*hidden=\\\\\\\"1\\\\\\\"[^>]*>', s)\\ncols = re.findall(r'<col [^>]*/>', s)\\ncf = re.findall(r'<conditionalFormatting.*?</conditionalFormatting>', s, re.S)\\nprint('hidden rows:', hid)\\np …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /tmp/xl/ext && for i in 1 2 3 4 5 6 7 8 9 10 11 12 13; do echo \"=== sheet$i\"; python3 -c \"\n\u001b[?2004l\u001b[?2004himport re,sys\n\u001b[?2004l\u001b[?2004hs=open('xl/worksheets/sheet$i.xml').read()\n\u001b[?2004l\u001b[?2004hhid = re.findall(r'<row r=\\\"(\\d+)\\\"[^>]*hidden=\\\"1\\\"[^>]*>', s)\n\u001b[?2004l\u001b[?2004hcols = re.findall(r'<col [^>]*/>', s)\n\u001b[?2004l\u001b[?2004hcf = re.findall(r'<conditionalFormatting.*?</conditionalFormatting> …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && python3 -c \\\"\\nimport re\\ns=open('xl/styles.xml').read()\\nm=re.search(r'<dxfs.*?</dxfs>', s, re.S)\\nprint(m.group(0))\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /tmp/xl/ext && python3 -c \"\n\u001b[?2004l\u001b[?2004himport re\n\u001b[?2004l\u001b[?2004hs=open('xl/styles.xml').read()\n\u001b[?2004l\u001b[?2004hm=re.search(r'<dxfs.*?</dxfs>', s, re.S)\n\u001b[?2004l\u001b[?2004hprint(m.group(0))\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004l<dxfs count=\"6\"><dxf><fill><patternFill><bgColor rgb=\"FFF4CCCC\"/></patternFill></fill></dxf><dxf><fill><patternFill><bgColor rgb=\"FFFFC000\"/></patternFill></fill></dxf><dxf><fill> …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nws = wb['Measured_Work']\\nfor row in ws.iter_rows():\\n    vals = [('' if c.value is None else str(c.value)) for c in row]\\n    if any(v.strip() for v in vals):\\n        print(row[0].row, '|', ' | '.join(vals))\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb['Measured_Work']\n\u001b[?2004l\u001b[?2004hfor row in ws.iter_rows():\n\u001b[?2004l\u001b[?2004h    vals = [('' if c.value is None else str(c.value)) for c in row]\n\u001b[?2004l\u001b[?2004h    if any(v.strip() for v in vals):\n\u001b[?2004l\u001b[?2004h        print(row[0].row, '|', …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nws = wb['Remedials_Log']\\nfor row in ws.iter_rows():\\n    vals = [('' if c.value is None else str(c.value)) for c in row]\\n    if any(v.strip() for v in vals):\\n        print(row[0].row, '|', ' | '.join(vals))\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hws = wb['Remedials_Log']\n\u001b[?2004l\u001b[?2004hfor row in ws.iter_rows():\n\u001b[?2004l\u001b[?2004h    vals = [('' if c.value is None else str(c.value)) for c in row]\n\u001b[?2004l\u001b[?2004h    if any(v.strip() for v in vals):\n\u001b[?2004l\u001b[?2004h        print(row[0].row, '|', …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 -c \\\"\\nimport openpyxl\\nwbv = openpyxl.load_workbook('workbook.xlsx', data_only=False)\\nws = wbv['Measured_Work']\\n# check formulas in value columns\\nfor r in [5,6,174,175,176]:\\n    print(r, [ws.cell(row=r,column=c).value for c in range(1,13)])\\nprint('---- VO_Register formulas')\\nwv = wbv['VO_Register']\\nfor r in [7,18,50,52,54]:\\n    print(r, [wv.cell(row …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 -c \"\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hwbv = openpyxl.load_workbook('workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004hws = wbv['Measured_Work']\n\u001b[?2004l\u001b[?2004h# check formulas in value columns\n\u001b[?2004l\u001b[?2004hfor r in [5,6,174,175,176]:\n\u001b[?2004l\u001b[?2004h    print(r, [ws.cell(row=r,column=c).value for c in range(1,13)])\n\u001b[?2004l\u001b[?2004hprint('---- VO_Register formul …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 << 'EOF'\\nimport openpyxl, math\\nfrom datetime import datetime, date\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nwbf = openpyxl.load_workbook('workbook.xlsx', data_only=False)\\n\\n# --- Measured work (AV assessed)\\nmw = wb['Measured_Work']\\nmwf = wbf['Measured_Work']\\ntot = 0.0\\nissues=[]\\nfor r in range(5,173):\\n    H = mw.cell(r,8).value; …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 << 'EOF'\n\u001b[?2004l\u001b[?2004himport openpyxl, math\n\u001b[?2004l\u001b[?2004hfrom datetime import datetime, date\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hwbf = openpyxl.load_workbook('workbook.xlsx', data_only=False)\n\u001b[?2004l\u001b[?2004h\u001b[?2004l\u001b[?2004h# --- Measured work (AV assessed)\n\u001b[?2004l\u001b[?2004hmw = wb['Measured_Work']\n\u001b[?2004l\u001b[?2004hmwf …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /tmp/xl/ext && cat xl/drawings/drawing1.xml && echo \\\"---- full note xml (drawing2/3)\\\" && python3 -c \\\"\\nfor i in [2,3]:\\n    print(open(f'xl/drawings/drawing{i}.xml').read())\\n\\\"\"}"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /tmp/xl/ext && cat xl/drawings/drawing1.xml && echo \"---- full note xml (drawing2/3)\" && python3 -c \"\n\u001b[?2004l\u001b[?2004hfor i in [2,3]:\n\u001b[?2004l\u001b[?2004h    print(open(f'xl/drawings/drawing{i}.xml').read())\n\u001b[?2004l\u001b[?2004h\"\n\u001b[?2004l<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<xdr:wsDr xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\" xmlns:a=\"http://schem …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 << 'EOF'\\nimport openpyxl\\nfrom datetime import datetime\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nrl = wb['Remedials_Log']\\nIVD = datetime(2026,10,31)\\nprint('Rows mentioning PSI / S1043 / Pellow:')\\nfor r in range(5,131):\\n    vals=[rl.cell(r,c).value for c in range(1,11)]\\n    txt=' '.join(str(v) for v in vals)\\n    if 'S1043' in txt  …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 << 'EOF'\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hfrom datetime import datetime\n\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hrl = wb['Remedials_Log']\n\u001b[?2004l\u001b[?2004hIVD = datetime(2026,10,31)\n\u001b[?2004l\u001b[?2004hprint('Rows mentioning PSI / S1043 / Pellow:')\n\u001b[?2004l\u001b[?2004hfor r in range(5,131):\n\u001b[?2004l\u001b[?2004h    vals=[rl.ce …"
+   },
+   {
+    "kind": "did",
+    "text": "terminal {\"command\":\"cd /app && python3 << 'EOF'\\nfrom decimal import Decimal, ROUND_HALF_UP\\nimport openpyxl\\nfrom datetime import datetime\\nD=lambda x: Decimal(str(x))\\nR=lambda x: x.quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)\\n\\nwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\\nIVD = datetime(2026,10,31)\\n\\n# MOS\\nmos = wb['MOS_Schedule']\\nincl=[]; excl=[]\\nfor r in range(5,17 …"
+   },
+   {
+    "kind": "saw",
+    "text": "cd /app && python3 << 'EOF'\n\u001b[?2004l\u001b[?2004hfrom decimal import Decimal, ROUND_HALF_UP\n\u001b[?2004l\u001b[?2004himport openpyxl\n\u001b[?2004l\u001b[?2004hfrom datetime import datetime\n\u001b[?2004l\u001b[?2004hD=lambda x: Decimal(str(x))\n\u001b[?2004l\u001b[?2004hR=lambda x: x.quantize(Decimal('0.01'), rounding=ROUND_HALF_UP)\n\u001b[?2004l\u001b[?2004h\u001b[?2004l\u001b[?2004hwb = openpyxl.load_workbook('workbook.xlsx', data_only=True)\n\u001b[?2004l\u001b[?2004hIV …"
+   }
+  ],
+  "stepCount": 47,
+  "truncated": true
+ }
+}

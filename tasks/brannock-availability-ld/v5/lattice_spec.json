@@ -1,0 +1,38 @@
+{
+ "_comment": "v5: 24 lines. T1 strike 9 (missed 9/9 at medium); T8 two swapped grid stops 4 own lines (+WTG05 C shared with T4); T9 WO-only stop, WO text no longer says 'stopped' 2; T6 3; easy traps 1 each; LDs derived.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 9,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 1,
+  "T4-overlap": 1,
+  "T5-service-allowance": 1,
+  "T6-local-time": 3,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 4,
+  "T9-wo-only-stop": 2,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.05,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.5,
+  "T9-wo-only-stop": 0.5
+ }
+}

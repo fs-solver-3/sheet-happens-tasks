@@ -1,0 +1,32 @@
+I worked this out from the workbook's own records, following Schedule 7 as it is written on the Contract terms tab. The Q3 2026 adjustment comes to **$77,584.70**. After taking off the interim memo DM-6619, **$40,826.26** is left to bill.
+
+**How each input was set**
+- **Quarter index ($1,030.3077 per ton):** Clause 7.3 uses the average of the 13 weekly HRC prices in Q2 2026. Clause 7.6 says MetalsWire's corrections must be used. The correction notice is a picture placed on the Index tab, and it changes 15 May from 1,112 to 1,058 and 22 May from 1,107 to 1,053. The price list itself still has the old figures, which would give $1,038.6154.
+- **Base index:** $844.15, from clause 7.1.
+- **6% limit:** Clause 7.4 caps the adjustment at 6% of the piece price. The cap applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602.
+- **Shipments counted:** ship-to 4410, shipped 1 July to 30 September 2026.
+  - Two lines had mistyped part numbers. I matched them to the right part through the Calder part number: ASN-58896 (950 pieces, really NS-48230) and ASN-59030 (1,600 pieces, really NS-47015).
+  - Four lines were invoiced at $0, so they are not "invoiced at the Appendix B piece price" (clause 7.5) and I left them out: ASN-58838, 58968, 59086 and 59128 (1,450 pieces in total).
+- **Returns taken off:** clause 7.5 deducts pieces returned against shipments made in Q3.
+  - RMA-3316 (450 pieces) and RMA-3318 (200 pieces) are already credited.
+  - RMA-3325 (350 pieces) and RMA-3326 (180 pieces) have been received but not yet credited. They sit in hidden rows on the Returns tab, so a normal view won't show them.
+  - RMA-3313 is against a June shipment, so it belongs to Q2 and isn't counted here.
+
+**Check on the method:** the same method reproduces the Q2 claim to within $0.01: $47,504.40 against $47,504.39 on DM-6588.
+
+**The interim memo was overbilled:** DM-6619 charged $36,758.44 for July shipments. That figure uses the uncorrected index and leaves out the 6% cap. July on the correct basis is $27,223.57, so the interim overbilled by about $9,535. I've deducted the amount actually billed, as clause 7.7 says, so the full Q3 total still comes out right. Their buyer may still ask about the difference, so Commercial should have an explanation ready.
+
+**Open point on Amendment No. 2:** it changes Schedule 7 from 1 July 2026. I assumed the Contract terms tab already includes that change, but the amendment text itself isn't in the workbook, so please check it before the memo goes out.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $77,584.70
+Less interim memo: $36,758.44
+Balance to bill: $40,826.26

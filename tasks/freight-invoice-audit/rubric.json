@@ -1,0 +1,20 @@
+{
+  "criteria": [
+    "States the Marrick Stores payable subtotal as GBP 2,899.40.",
+    "States the Crompton Retail payable subtotal as GBP 3,345.21.",
+    "States the invoiced value excluded for cancelled consignments as GBP 2,836.18.",
+    "States the invoiced value excluded for re-keyed duplicate consignments as GBP 1,358.14.",
+    "States the Brindle & Co payable subtotal as GBP 1,700.40.",
+    "States the Oakleigh Tiles payable subtotal as GBP 2,094.98.",
+    "States the Hartwell Homeware payable subtotal as GBP 1,275.30.",
+    "States the POD short-pallet adjustment on CONS-21 as GBP 255.06.",
+    "States the total fuel surcharge included in the payable as GBP 1,046.43.",
+    "States the Crompton freight rebate deducted as GBP 371.69.",
+    "States the total payable as GBP 12,673.43.",
+    "States the total invoiced as GBP 18,530.00.",
+    "States the short-pay as GBP 5,856.57.",
+    "States that 5 consignments are paid nothing.",
+    "States that the payable differs from the invoiced amount for 14 of the 22 consignments.",
+    "States that the payable equals the invoiced amount for 8 of the 22 consignments."
+  ]
+}

@@ -1,0 +1,27 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 100 General Surgery | 113 | 8 |
+| 101 Urology | 92 | 11 |
+| 110 Trauma & Orthopaedics | 166 | 15 |
+| 120 ENT | 119 | 25 |
+| 130 Ophthalmology | 148 | 16 |
+| 320 Cardiology | 83 | 11 |
+| 330 Dermatology | 109 | 13 |
+| 502 Gynaecology | 97 | 14 |
+
+Total incomplete pathways: 927
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 57.4%
+
+Method:
+- Started from the PTL (948 open pathways). Waits are completed weeks from clock start to 30/09/2026.
+- Took out 3 duplicates (6.5). Three patients each had two pathways with the same treatment function and clock start, one keyed by MIGRATION and one by USER. I counted each once: P644756/P538228 (Urology), P176233/P986588 (ENT), P125693/P600222 (Cardiology).
+- Closed 5 pathways with a clock stop (outcomes 30/32/34/35/36) dated on or before the census. These outcomes were keyed under the old Lorenzo "L-" IDs, so I matched them to the Nova pathways by NHS number and treatment function: P372356 (T&O), P198368 (Urology), P533370 (Gynae), P130057 (T&O, decision not to treat) and P119412 (Cardiology). Outcomes 10/20/21 don't stop the clock, and P555335's treatment on 03/10/2026 falls after the census, so all of those stay open.
+- Kept 2 pathways open even though they have a treatment outcome: P102214 (Dermatology) and P865105 (Ophthalmology). The Validation Lead's cell notes on Outcomes rows 253 and 449 say these were keyed in error (patient cancelled on the day).
+- Closed 3 more pathways (5.4) from the signed validation sign-off for week ending 30/09, which is the picture on the Validation tab. These were treated at Harlow Vale under insourcing, but the outcome isn't on PAS yet: P690656 (Ophthalmology, 12/09), P589176 (General Surgery, 18/09) and P739688 (Gynaecology, 24/08).
+- Reset the clock for 13 first-appointment DNAs (6.3) using the rebooking log. The new clock start is the date the patient contacted us to rebook. The pathways are P169177, P145023, P866644, P584398, P761049, P600096, P649963, P244532, P915290, P129713, P175827, P811134 and P763800 (matched to the PTL by NHS number + treatment function). This mainly moves long waits down.
+- Left out the 10 PC-flagged patient-choice pathways (7.2), none of which overlap the changes above. They should be listed in a separate note to the Board.
+- I did not close 4 "L-" clock stops where the NHS number matches but the treatment function differs. Those patients' open pathways are in a different specialty, so they are separate pathways.
+- For comparison, the draft Board summary taken straight from the PTL shows 938 incomplete, 125 at 52+ weeks and 56.6% under 18 weeks.

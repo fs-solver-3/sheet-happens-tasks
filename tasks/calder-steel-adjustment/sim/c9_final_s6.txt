@@ -1,0 +1,25 @@
+Notes on the basis, before the table:
+
+- **Quarter index:** Clause 7.3 uses the quarter before the shipment quarter, so the Q3 index is the Q2 2026 average of the 13 weekly assessments, or $1,038.6154. The base is $844.15.
+- **Cap:** Clause 7.4 caps the adjustment at 6% of the piece price. It limits four parts: NS-44120, NS-44121, NS-45310 and NS-46602. NS-47015 and NS-48230 come in under the cap.
+- **Pieces:** I counted Lansing (ship-to 4410) lines with a Q3 ship date and invoiced at the Appendix B price.
+  - I excluded the Hermosillo (4470) shipments.
+  - I excluded four zero-price lines: ASN-58838, ASN-58969, ASN-59087 and ASN-59129.
+  - I included ASN-58896 (950 pieces) and ASN-59031 (1,600 pieces). They carry part numbers NS-48320 and NS-47051, which look like typos for NS-48230 and NS-47015. The Calder part numbers and prices match those parts. Confirm the part numbers before the buyer sees the memo.
+- **Returns:** I netted returns by the ship date of the ASN they were raised against, not the RMA date.
+  - Netted: RMA-3316, RMA-3318, RMA-3325 and RMA-3326. The last two are still credit pending but relate to September shipments.
+  - Not netted: RMA-3313, because its ASN shipped in June, and RMA-3321, because its ASN shipped in October.
+- **Interim memo:** DM-6619 (July shipments, $36,758.44) is the only interim Q3 memo. Clause 7.7 deducts it.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---|---|---|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,950 | $0.4452 | $14,224.14 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 22,770 | $0.2295 | $5,225.72 |
+
+Total Q3 2026 steel adjustment: $79,151.81
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $42,393.37

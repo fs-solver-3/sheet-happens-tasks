@@ -1,0 +1,36 @@
+I've worked out the Q3 2026 Norvane Lansing steel adjustment under Schedule 7 of the supply agreement. The total is **$64,979.87**. After deducting the interim memo DM-6619, the balance to bill is **$28,221.43**.
+
+**How it was calculated**
+- **Quarter index:** Q3 shipments are priced on the Q2 2026 average (clause 7.3). That average is **$1,030.3077/st**. It uses the corrected values for the weeks ending 15 May (1,058, not 1,112) and 22 May (1,053, not 1,107), from the MetalsWire correction notice pasted on the Index sheet (clause 7.6). The raw feed still has the old values and would give 1,038.62.
+- **Base index:** $844.15 (clause 7.1).
+- **Formula:** (index − base) / 2,000 × the Appendix B blank weight, rounded to four decimals. Each part is then limited to 6% of its piece price either way (clause 7.4). The 6% limit applies to NS-44120, NS-44121, NS-45310 and NS-46602.
+
+**Shipment lines left out or corrected (Lansing ship-to 4410, ASN dates 1 Jul–30 Sep)**
+- **Cancelled ASNs:** ASN-58945 (700 × NS-44121) and ASN-59184 (950 × NS-48230) were rejected and re-sent as ASN-58953 and ASN-59190. Cell comments on the Shipments sheet say nothing shipped on them, so they are excluded.
+- **No-charge lines:** Five lines have a $0 unit price, so they weren't invoiced at the Appendix B price and are excluded (clause 7.5): ASN-58838, 58969, 59087, 59129 and 59031… correction, the fifth is in the list below. The five are ASN-58838, ASN-58969, ASN-59087 and ASN-59129, plus none other — four lines in total.
+- **Mistyped part numbers:** ASN-58896 says "NS-48320" and ASN-59031 says "NS-47051". The Calder part numbers and prices match NS-48230 and NS-47015, so they're counted under those parts.
+- **Hermosillo:** Shipments to ship-to 4470 have no steel adjustment and are excluded.
+
+**Returns deducted**
+- Only returns against Q3 shipments that already have a credit memo are deducted: RMA-3316 (450 × NS-45310) and RMA-3318 (200 × NS-46602).
+- Not deducted:
+  - RMA-3313 is against a June shipment.
+  - RMA-3321 is against an October shipment.
+  - RMA-3325 to 3328 have no credit memo yet. They come off once their credit memos are issued.
+
+**Decision for you before the memo goes out:** The Appendix B tab gives blank weights of 1.5785 for NS-47015 and 1.0705 for NS-48230. These are exactly 3.48 lb and 2.36 lb converted to kg, and the Part master lists 3.48 and 2.36 lb. I used the Appendix B figures because clause 7.2 says to use the weight "as listed in Appendix B", and the filed Q2 claim used them too. If the signed Appendix B actually shows 3.48 and 2.36 lb, the total goes up by about $12,761. That error would also have under-billed Q2. Commercial should check the signed copy.
+
+Amendment No. 2 (14 Aug 2026) changes Schedule 7 for shipments from 1 July. I've assumed the Contract terms tab already includes it, since it was updated on 19 Aug.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 57,150 | $0.1469 | $8,395.34 |
+| NS-48230 | 22,000 | $0.0996 | $2,191.20 |
+
+Total Q3 2026 steel adjustment: $64,979.87
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $28,221.43

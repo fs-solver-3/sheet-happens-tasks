@@ -1,0 +1,1 @@
+# Reconstructed 2026-12-05 from the session transcript: mirror_check.sh (opus, effort max, agent=1), 2026-12-02 ~01:22-01:31 UTC, out_dir since cleared. 6 tries ran; t1/t2/t5 returned the 5-hour usage-limit message and are dropped. Scores rescaled to 4 dp from failed-line counts on the 39-line mirror_score.json.

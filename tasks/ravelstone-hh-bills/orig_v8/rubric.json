@@ -1,0 +1,25 @@
+{
+ "criteria": [
+  "The answer table shows Maidstone Metered kWh as 387,037.4 kWh and no other figure for it.",
+  "The answer table shows Ashford Metered kWh as 435,035.1 kWh and no other figure for it.",
+  "The answer table shows Ashford Maximum demand kVA as 1,107.0 kVA and no other figure for it.",
+  "The answer table shows Ashford Chargeable capacity kVA as 1,200.0 kVA and no other figure for it.",
+  "The answer table shows Ashford Exceeded capacity kVA as 0.0 kVA and no other figure for it.",
+  "The answer table shows Ashford DUoS charge as GBP 10,587.08 and no other figure for it.",
+  "The answer table shows Sittingbourne Metered kWh as 287,628.1 kWh and no other figure for it.",
+  "The answer table shows Hastings Metered kWh as 310,256.6 kWh and no other figure for it.",
+  "The answer table shows Hastings Chargeable kVArh as 4,442.4 kVArh and no other figure for it.",
+  "The answer table shows Hastings DUoS charge as GBP 8,011.99 and no other figure for it.",
+  "The answer table shows Crawley Maximum demand kVA as 1,040.0 kVA and no other figure for it.",
+  "The answer table shows Crawley Chargeable capacity kVA as 1,100.0 kVA and no other figure for it.",
+  "The answer table shows Crawley Exceeded capacity kVA as 0.0 kVA and no other figure for it.",
+  "The answer table shows Crawley DUoS charge as GBP 9,863.88 and no other figure for it.",
+  "The answer table shows Sittingbourne Chargeable capacity kVA as 950.0 kVA and no other figure for it.",
+  "The answer table shows Sittingbourne DUoS charge as GBP 7,374.65 and no other figure for it.",
+  "The answer table shows Maidstone Chargeable capacity kVA as 1,250.0 kVA and no other figure for it.",
+  "The answer table shows Maidstone Exceeded capacity kVA as 0.0 kVA and no other figure for it.",
+  "The answer table shows Maidstone DUoS charge as GBP 9,766.83 and no other figure for it.",
+  "The Sites above MIC line says None and names no site.",
+  "The closing line gives Total DUoS as GBP 45,604.43 and no other figure for it."
+ ]
+}

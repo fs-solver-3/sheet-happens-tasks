@@ -1,0 +1,35 @@
+I checked the invoice against the haulage agreement, the proof-of-delivery returns, the despatch log and the consignee list. We should pay **GBP 9,684.88**, not the invoiced GBP 11,854.84, and short-pay GBP 2,169.96.
+
+**Why the invoice is too high:**
+1. **Hartwell Homeware and Marrick Stores have account rates.** Under clause 3.2 and Schedule 2, Hartwell is charged GBP 66 per pallet and Marrick GBP 70. Harborne charged the zone rates of 78 and 95. The September check (HL-23711) used these same account rates, and it was approved.
+2. **Harborne changed its zones.** There's a scanned Harborne letter dated 19 Oct 2026 placed as a picture on the Consignees sheet. It moves the EX and TQ postcode areas from zone C to zone B for collections from 2 Nov 2026. Clause 3.1 says a zone change Harborne notifies in writing applies from its effective date. So Dartmoor Kilns (TQ13, twice) and Exe Valley Tiles (EX2) should be GBP 78, not 95.
+3. **Brindle & Co is in zone B.** Their Coventry postcode CV6 is zone B in our list, but Harborne invoiced zone C.
+4. **HL-6108 (Garrick Trade) was cancelled.** The despatch log shows the booking as cancelled and there is no proof of delivery, so nothing is payable.
+5. **HL-6109 (Fenwick Supply) has fewer pallets than invoiced.** Harborne invoiced 15 pallets but only 13 were signed for. Clause 4.2 says we pay on signed pallets.
+6. **No volume rebate was deducted.** Clause 4.3 gives a 5% rebate on consignments of 10 or more signed pallets, with fuel charged after the rebate. That applies to HL-6101, 6103, 6104, 6107, 6109 and 6111.
+
+Each payable amount is (pallets × rate − rebate) × 1.09, rounded to the penny, the same method as the September check.
+
+**Kilnworth Tiles (C-1127) is not in our consignee list.** The zone lookup on the Invoice sheet uses an approximate match, so it quietly returns the zone of the row above (Exe Valley Tiles). Their postcode, SA6, is Swansea, and the other Swansea accounts are zone C, so I've accepted the invoiced zone C rate of GBP 95. Kilnworth should be added to the consignee list.
+
+Clause 5.3 lets us withhold the disputed amount and pay the rest by the due date, 23/12/2026.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 642.01 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 66.00 | 820.12 |
+| HL-6104 | 78.00 | 1,130.77 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 66.00 | 503.58 |
+| HL-6107 | 78.00 | 888.46 |
+| HL-6108 | n/a (cancelled, no proof of delivery) | 0.00 |
+| HL-6109 | 78.00 | 1,050.00 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 66.00 | 683.43 |
+| HL-6112 | 78.00 | 425.10 |
+| HL-6113 | 62.00 | 405.48 |
+| HL-6114 | 95.00 | 931.95 |
+
+Total payable: GBP 9,684.88
+Short-pay: GBP 2,169.96

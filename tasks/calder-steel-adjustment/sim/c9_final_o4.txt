@@ -1,0 +1,26 @@
+I worked through the workbook and found nine things that change the numbers. Each one is backed by something in the file:
+
+- **Quarter index (clause 7.3):** Q3 shipments use the Q2 2026 average of 13 weeks. MetalsWire sent a correction notice dated 2-Jun-26, which is pasted as an image on the Index sheet. It changes 15-May from 1,112 to 1,058 and 22-May from 1,107 to 1,053. The data feed hasn't been updated yet, so I used the corrected values, as clause 7.6 requires. The corrected average is **$1,030.3077/st**; the uncorrected feed gives about $1,039.
+- **6% cap (clause 7.4):** It is struck through on the Contract terms sheet. Amendment No. 2 applies to shipments from 1 July 2026, so I applied no cap. This makes a big difference, because the Q2 claim's method would have capped five of the six parts.
+- **Cancelled ASNs:** ASN-58945 and ASN-59184 are excluded. Cell comments say they were rejected by EDI and re-sent as ASN-58953 and ASN-59190, so counting both would double the pieces.
+- **Mistyped part numbers:** ASN-58896 says "NS-48320" and ASN-59031 says "NS-47051". Their Calder part numbers and prices match NS-48230 and NS-47015, so I counted them under those parts.
+- **No-charge lines:** Four lines have a $0 price (ASN-58838, 58969, 59087, 59129). Clause 7.5 only covers pieces invoiced at the Appendix B price, so I excluded them.
+- **Returns (clause 7.5):** I netted out the RMAs raised against Q3 shipments. These are RMA-3316 and RMA-3318, plus RMA-3325 and RMA-3326, which are still waiting for credit. The last two are hidden by the filter on the Returns sheet. RMA-3313 is against a June shipment and RMA-3321 is against an October one, so I left both out.
+- **Other sites:** Hermosillo (ship-to 4470) shipments are excluded.
+- **Interim memo:** DM-6619 is deducted, as clause 7.7 requires.
+- **Calculation:** Adjustment per piece = (1,030.3077 − 844.15) / 2,000 × blank weight, rounded to $0.0001. Each amount is pieces × that rate, rounded to the cent.
+
+Before Commercial issues the memo, someone should check the two key terms in the signed Amendment No. 2. The workbook shows the cap as struck through but doesn't include the amendment's text.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.6376 | $20,275.68 |
+| NS-44121 | 31,250 | $0.6376 | $19,925.00 |
+| NS-45310 | 41,700 | $0.4766 | $19,874.22 |
+| NS-46602 | 16,050 | $1.0611 | $17,030.66 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $100,296.93
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $63,538.49

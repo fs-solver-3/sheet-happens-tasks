@@ -1,0 +1,16 @@
+{
+ "combos": {
+  "Category": "Extract with Rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Embedded-Image",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.2,
+ "aiuse": "DRAFT for you to edit: I designed the task, its scenario and the traps with an AI assistant, which generated the workbook data, the scanned supplier letter image, the golden answer and the rubric from that design. After local test runs of AI solvers, the assistant and I removed and replaced several traps."
+}

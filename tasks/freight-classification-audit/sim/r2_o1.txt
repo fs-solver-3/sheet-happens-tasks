@@ -1,0 +1,35 @@
+Hi,
+
+You're right, HL-24117 is overcharged. Harborne have invoiced GBP 10,922.89 (GBP 10,021.00 freight plus 9% fuel). Here's what I make it we owe:
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 78.00 | 1,020.24
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 78.00 | 595.14
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 828.40
+HL-6111 | 78.00 | 850.20
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+
+What's different from the invoice:
+- HL-6102 (Marrick Stores): charged at the zone C rate of 95.00. Marrick's account rate of 70.00 in Schedule 2 is still live (it isn't struck through), so it replaces the zone rate (clause 3.2).
+- HL-6104 and HL-6112 (Dartmoor Kilns, TQ13) and HL-6107 (Exe Valley Tiles, EX2): charged as zone C. Harborne's letter of 19 October (ref HL/AM/2610-07, the scan on the Consignees tab) moved the EX and TQ postcode areas from zone C to zone B for collections from 2 November, so these go at 78.00. Plymouth (PL) stays in zone C, so HL-6110 at 95.00 is right.
+- HL-6105 (Brindle & Co): charged as zone C, but Brindle is in Coventry (CV6), which is zone B on our consignee list. 78.00.
+- HL-6108 (Garrick Trade, 6 pallets): the booking was cancelled in the despatch log and there's no POD for it, so nothing is payable.
+- HL-6109 (Fenwick Supply): invoiced for 15 pallets but only 13 were signed for on the POD, and clause 4.2 says we pay on signed pallets.
+
+Things I checked that don't change anything:
+- Hartwell Homeware (HL-6103, HL-6106, HL-6111) is at the zone B rate of 78.00. The old 66.00 Rugby trial rate is struck out of Schedule 2 under Amendment No. 1, which covers collections from 1 October.
+- I haven't taken off a volume rebate. Clause 4.3 (5% on consignments of 10 or more pallets) is also struck out by Amendment No. 1, so the rebate we used on the September check (HL-23711) no longer applies.
+- Fuel is 9% of freight on every consignment (clause 4.1), and it's included in the Payable figures above.
+
+I'd pay the balance and tell Harborne in the remittance which amount we're holding back and why. Clause 5.3 lets us withhold the disputed part.
+
+Total payable: GBP 9,406.70
+Short-pay: GBP 1,516.19

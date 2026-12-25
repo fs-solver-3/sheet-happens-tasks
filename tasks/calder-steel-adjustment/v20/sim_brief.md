@@ -1,0 +1,3 @@
+LOCAL TEST BRIEF ONLY - not the task prompt (the user writes prompt.md in their own words).
+
+Can you work out the Q3 2026 steel adjustment we bill Norvane Seating's Lansing plant under our supply agreement? Commercial wants to send the debit memo this week and their buyer checks every line, so I want our own numbers from the records. Put it here in your reply as a table, one row per part shipped in Q3: Customer part | Pieces | Adjustment per piece | Adjustment amount. Adjustment per piece to four decimals, amounts to the cent. Then three lines: "Total Q3 2026 steel adjustment: $X", "Less interim memo: $X" and "Balance to bill: $X".

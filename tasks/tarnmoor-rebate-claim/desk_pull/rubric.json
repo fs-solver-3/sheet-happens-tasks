@@ -1,0 +1,112 @@
+{
+  "criteria": [
+    {
+      "id": "c001",
+      "source": "trap",
+      "text": "The table's Net Purchases row reads 8,650,517.63 (GBP).",
+      "trap_ref": 1,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c002",
+      "source": "trap",
+      "text": "The table's Supplier-funded promotional purchases row reads -250,391.43 (GBP).",
+      "trap_ref": 3,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c003",
+      "source": "trap",
+      "text": "The table's Delisted product purchases row reads -188,443.55 (GBP).",
+      "trap_ref": 4,
+      "tolerance": "within 0.5"
+    },
+    {
+      "id": "c004",
+      "source": "trap",
+      "text": "The table's Qualifying Net Purchases row reads 8,211,682.65 (GBP).",
+      "trap_ref": 2,
+      "tolerance": "within 2.0"
+    },
+    {
+      "id": "c005",
+      "source": "trap",
+      "text": "The table's Growth on prior year (%) row reads 4.33%.",
+      "trap_ref": 2,
+      "tolerance": "within 0.01%"
+    },
+    {
+      "id": "c006",
+      "source": "trap",
+      "text": "The table's Rebate rate (%) row reads 2.25%.",
+      "trap_ref": 4
+    },
+    {
+      "id": "c007",
+      "source": "trap",
+      "text": "The table's Volume rebate row reads 184,762.86 (GBP).",
+      "trap_ref": 1,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c008",
+      "source": "trap",
+      "text": "The table's Growth bonus row reads 41,058.41 (GBP).",
+      "trap_ref": 2,
+      "tolerance": "within 0.5"
+    },
+    {
+      "id": "c009",
+      "source": "trap",
+      "text": "The table's Total rebate earned row reads 225,821.27 (GBP).",
+      "trap_ref": 3,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c010",
+      "source": "golden",
+      "text": "The table's JBP contributions offset row reads -103,297.31 (GBP).",
+      "tolerance": "within 0.5"
+    },
+    {
+      "id": "c011",
+      "source": "golden",
+      "text": "The table's On-account rebate received row reads -99,440.00 (GBP).",
+      "tolerance": "within 0.01"
+    },
+    {
+      "id": "c012",
+      "source": "golden",
+      "text": "The table's Rebate claim due row reads 23,083.96 (GBP).",
+      "tolerance": "within 2.0"
+    },
+    {
+      "id": "c013",
+      "source": "trap",
+      "text": "The reply gives Q1 (Nov to Jan) Qualifying Net Purchases of 2,321,999.10 (GBP).",
+      "trap_ref": 2,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c014",
+      "source": "trap",
+      "text": "The reply gives Q2 (Feb to Apr) Qualifying Net Purchases of 2,060,195.45 (GBP).",
+      "trap_ref": 3,
+      "tolerance": "within 1.0"
+    },
+    {
+      "id": "c015",
+      "source": "trap",
+      "trap_ref": 1,
+      "tolerance": "within 1.0",
+      "text": "The reply gives third-quarter (Q3) Qualifying Net Purchases of 1,777,066.28 (GBP)."
+    },
+    {
+      "id": "c016",
+      "source": "trap",
+      "text": "The reply gives Q4 (Aug to Oct) Qualifying Net Purchases of 2,052,421.82 (GBP).",
+      "trap_ref": 4,
+      "tolerance": "within 1.0"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "swap_rows": [
+  408,
+  412
+ ],
+ "brev_row": 5,
+ "eur_rows": [
+  285,
+  376,
+  443
+ ],
+ "tx_issue_row": 362,
+ "tx_pick_row": 363,
+ "p3020_row": 5,
+ "wo26471_row": 32,
+ "wo26417_row": 12,
+ "dup_total_row": 24,
+ "dup_item_rows": [
+  22,
+  23
+ ],
+ "rem_row": 51,
+ "nearmiss_rows": [
+  225,
+  226,
+  227
+ ],
+ "ove_row": 2,
+ "closed_rows": {
+  "WO-26402": 9,
+  "WO-26408": 10,
+  "WO-26411": 11,
+  "WO-26417": 12,
+  "WO-26423": 13,
+  "WO-26429": 14,
+  "WO-26436": 15,
+  "WO-26444": 16
+ },
+ "qa_row": 74,
+ "mis_fin_row": 21,
+ "die_issue_row": 293,
+ "die_grn_row": 332,
+ "rerec_fg_row": 82,
+ "rework_qa_row": 58,
+ "mis_fg_row": 39,
+ "n_cached": 5518,
+ "t12_issue_row": 432,
+ "t12_pick_row": 570,
+ "t12_grn_row": 391,
+ "t13_issue_row": 185,
+ "t13_orig_row": 181,
+ "t13_grn_row": 185,
+ "t14_issue_row": 421,
+ "t14_pick_row": 410,
+ "t15_issue_row": 316,
+ "t15_pick_row": 281,
+ "t16_issue_row": 489,
+ "t16_pick_row": 307
+}

@@ -1,0 +1,39 @@
+I've worked out the actual material cost for all eight orders from the records. All eight come out over standard for the frames they produced, except WO-26402, which is $233.71 under. Several records needed correcting first, and the corrections below change the numbers, so they should go to the plant manager with the report.
+
+**Corrections to material issued:**
+- **Mis-keyed issues.** In five places the material issue record disagrees with its pick list. I used the pick list each time, because the issue record shows two digits swapped or an order number that doesn't fit (stock that couldn't exist, or an order that hadn't started):
+  - MI-88530 is 603.5 m, not 630.5 m.
+  - MI-88460 belongs to WO-26417, not WO-26471.
+  - MI-88586 belongs to WO-26411, not WO-26441.
+  - MI-88519 belongs to WO-26423, not WO-26432.
+  - MI-88414 came from lot L-5381, not L-5350.
+- **Duplicate issue.** MI-88283 is a duplicate on WO-26402 with no pick list behind it. It would also take more from lot L-5283 than was received, so I left it out.
+- **Die charge.** The $2,400 extrusion die (TL-4490) issued to WO-26411 is tooling, not material, so I left it out.
+- **Sash profile weight.** The weights table gives P-3020 at 0.613 kg/m, but its 5.928 kg bar over 6.5 m means 0.912 kg/m. I used 0.912.
+- **Ohio Valley surcharge.** Their letter of 25-Aug (an image on the Supplier master tab) adds 8% to profile shipped on or after 15-Sep-26. I applied it using the supplier despatch date.
+- **Euro prices.** The Rheintal lots are priced in euros. I converted them at the average rate for the month each lot was received.
+- **Burden rate.** Domestic profile is burdened at 4.6%, not the 4.0% in the table. A note on the burden rates tab says the controller approved 4.6% for issues from 1-Sep-26 but nobody had updated the table. Burden is charged on the full US-dollar cost, including the surcharge.
+
+**Corrections to outside finishing:**
+- The $2,553 line coded to WO-26423 on invoice BPC-24117 is for 480 frames on a 180-frame order. It equals the invoice's other two lines added together, and only $2,553 was paid on that invoice, so it's a duplicate total. I left it out.
+- The $494.10 line on BPC-24112 is for KF-720 frames but is coded to WO-26411, which makes KF-600 frames. I left it out.
+- I included the re-coats and delivery charges on these orders, including WO-26402's re-coat, which was invoiced after the order closed.
+
+**Corrections to good frames:**
+- **WO-26408:** I removed a receipt of 24 KF-300 frames booked to this KF-450 order.
+- **WO-26429:** I removed 6 frames that were pulled back from the finished goods store and booked in a second time, which counted them twice.
+- **WO-26436:** I removed 12 frames that QA scrapped. The reversal hasn't been entered in the system yet.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,703.89 | 231 | $128.59 | $129.60 | $233.71 favourable |
+| WO-26408 | $35,746.30 | 305 | $117.20 | $113.20 | $1,220.30 adverse |
+| WO-26411 | $32,466.65 | 141 | $230.26 | $203.90 | $3,716.75 adverse |
+| WO-26417 | $36,402.08 | 268 | $135.83 | $129.60 | $1,669.28 adverse |
+| WO-26423 | $20,052.53 | 173 | $115.91 | $112.40 | $607.33 adverse |
+| WO-26429 | $34,395.38 | 152 | $226.29 | $203.90 | $3,402.58 adverse |
+| WO-26436 | $33,058.51 | 276 | $119.78 | $113.20 | $1,815.31 adverse |
+| WO-26444 | $22,395.21 | 189 | $118.49 | $112.40 | $1,151.61 adverse |
+
+Total actual material cost: $244,220.55
+Total variance: $13,349.45 adverse

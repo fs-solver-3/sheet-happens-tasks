@@ -1,0 +1,18 @@
+{
+ "combos": {
+  "Category": "Extract with Rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Embedded-Image",
+   "Cell-Comment",
+   "Format",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.2,
+ "aiuse": "DRAFT for you to confirm or edit: I built this task with an AI assistant (Claude). I chose the manufacturing cost-close scenario and directed the work. The assistant proposed the traps, generated the workbook data, the scanned supplier letter image, the golden answer, the rubric and the solution steps, and ran test solves with another model. I reviewed each round of results and decided what to change: I had an unfair trap (crossed-out invoice lines) removed, and I gave it real-world articles on factory spreadsheet errors, which led to the swapped-date trap. I wrote the prompt myself."
+}

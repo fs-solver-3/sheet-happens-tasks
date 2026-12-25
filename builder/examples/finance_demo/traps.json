@@ -1,0 +1,26 @@
+[
+ {
+  "id": "trap1",
+  "what": "Term Loan B drawn in sterling, shown only by number format",
+  "wrong_answer": "40.0 taken as dollars",
+  "evidence": [
+   "Debt schedule!D9",
+   "Terms!B14"
+  ],
+  "family": "unit-or-basis",
+  "channel": "number-format-masked",
+  "recipe": "typed 40, custom \u00a3 format on D9"
+ },
+ {
+  "id": "trap2",
+  "what": "LTM EBITDA cell sums three quarters not four",
+  "wrong_answer": "45.0",
+  "evidence": [
+   "P&L!G20",
+   "Terms!B5"
+  ],
+  "family": "formula-semantics",
+  "channel": "formula-text",
+  "recipe": "range left one column short"
+ }
+]

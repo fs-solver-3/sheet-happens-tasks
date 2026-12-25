@@ -1,0 +1,41 @@
+{
+ "_comment": "v6: 27 lines. T10 hidden 'Owner requests' sheet limits WTG06's O301 stop (3 lines). T1 strike 9; T8 4; T6 3; T9 2; easy 1 each; LDs derived.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 9,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 1,
+  "T4-overlap": 1,
+  "T5-service-allowance": 1,
+  "T6-local-time": 3,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 4,
+  "T9-wo-only-stop": 2,
+  "all": 1,
+  "T10-hidden-owner-requests": 3
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.05,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.5,
+  "T9-wo-only-stop": 0.5,
+  "T10-hidden-owner-requests": 0.5
+ }
+}

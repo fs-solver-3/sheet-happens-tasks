@@ -1,0 +1,285 @@
+{
+ "task": "DM coverage audit v10b (Millbrook, Q3 2026) \u2014 39 rubric lines; trap lines are strict like the live grader (patient + handling must be stated)",
+ "lines": [
+  {
+   "regex": "(?im)active registered patients[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 53,
+   "tol": 0,
+   "text": "Active 53"
+  },
+  {
+   "regex": "(?im)patients with a valid HbA1c[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 40,
+   "tol": 0,
+   "text": "Valid HbA1c 40"
+  },
+  {
+   "regex": "(?im)patients with a completed annual review[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 41,
+   "tol": 0,
+   "text": "Reviewed 41"
+  },
+  {
+   "regex": "(?im)(?:active patients )?overdue for review[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "Overdue 12"
+  },
+  {
+   "regex": "(?im)HbA1c coverage(?: rate)?[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 75.4,
+   "tol": 0,
+   "text": "HbA1c coverage 75.4"
+  },
+  {
+   "regex": "(?im)review coverage(?: rate)?[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 77.3,
+   "tol": 0,
+   "text": "Review coverage 77.3"
+  },
+  {
+   "present": "30 Sep(?:tember)? 2026|2026-09-30",
+   "text": "Reporting date"
+  },
+  {
+   "present": "1 Oct(?:ober)? 2025",
+   "text": "Window"
+  },
+  {
+   "present": "\\b1\\.9\\s*(?:percentage[- ])?(?:points?|pts|pp)\\b|points?\\D{0,20}\\b1\\.9\\b",
+   "text": "Gap 1.9"
+  },
+  {
+   "regex": "(?im)(?:without|no) (?:a )?valid HbA1c[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 13,
+   "tol": 0,
+   "text": "No valid HbA1c 13"
+  },
+  {
+   "present": "\\b13\\b[^\\n]{0,80}\\b(?:more|greater)\\b|\\b(?:more|greater)\\b[^\\n]{0,60}\\b12\\b",
+   "text": "More than overdue"
+  },
+  {
+   "regex": "(?im)(?:needed|extra|additional|more (?:active )?patients)[^|\\n]{0,80}?(?:match|equal)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 1,
+   "tol": 0,
+   "text": "Needed 1"
+  },
+  {
+   "regex": "(?im)(?:\\bboth\\b|valid HbA1c and (?:a )?completed (?:annual )?review)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 28,
+   "tol": 0,
+   "text": "Both 28"
+  },
+  {
+   "regex": "(?im)(?:valid HbA1c only|only a valid HbA1c|HbA1c only)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "HbA1c only 12"
+  },
+  {
+   "regex": "(?im)(?:review only|review but no valid|review, no valid|completed review only)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 13,
+   "tol": 0,
+   "text": "Review only 13"
+  },
+  {
+   "near": [
+    "114",
+    "withdraw|analy[sz]er[- ]?B|-B\\b|lab(?:oratory)? letter|pathology letter"
+   ],
+   "window": 260,
+   "text": "DMR-114 withdrawn"
+  },
+  {
+   "near": [
+    "138",
+    "withdraw|analy[sz]er[- ]?B|-B\\b|lab(?:oratory)? letter|pathology letter"
+   ],
+   "window": 260,
+   "text": "DMR-138 withdrawn"
+  },
+  {
+   "near": [
+    "147",
+    "withdraw|analy[sz]er[- ]?B|-B\\b|lab(?:oratory)? letter|pathology letter"
+   ],
+   "window": 260,
+   "text": "DMR-147 withdrawn"
+  },
+  {
+   "near": [
+    "130",
+    "\\bleft\\b|comment"
+   ],
+   "window": 260,
+   "text": "DMR-130 left (comment)"
+  },
+  {
+   "near": [
+    "135",
+    "void|Lab corrections"
+   ],
+   "window": 260,
+   "text": "DMR-135 voided (hidden sheet)"
+  },
+  {
+   "near": [
+    "126",
+    "Xena|Rhodes|141|wrong patient|mis-?filed|name and (?:date of birth|DOB)"
+   ],
+   "window": 260,
+   "text": "DMR-126 misfiled"
+  },
+  {
+   "near": [
+    "105",
+    "Gus|Field|150|wrong patient|mis-?filed|name and (?:date of birth|DOB)"
+   ],
+   "window": 260,
+   "text": "DMR-105 misfiled"
+  },
+  {
+   "near": [
+    "111",
+    "%|percent|DCCT"
+   ],
+   "window": 260,
+   "text": "DMR-111 % valid",
+   "unless": "not valid|invalid|treated (?:them|it|all three) as not|did(?: not|n't) count|excluded|left out"
+  },
+  {
+   "near": [
+    "143",
+    "%|percent|DCCT"
+   ],
+   "window": 260,
+   "text": "DMR-143 % valid",
+   "unless": "not valid|invalid|treated (?:them|it|all three) as not|did(?: not|n't) count|excluded|left out"
+  },
+  {
+   "near": [
+    "122",
+    "calibrat|point[- ]of[- ]care|POC"
+   ],
+   "window": 260,
+   "text": "DMR-122 POC past due"
+  },
+  {
+   "near": [
+    "156",
+    "calibrat|point[- ]of[- ]care|POC"
+   ],
+   "window": 260,
+   "text": "DMR-156 POC past due"
+  },
+  {
+   "near": [
+    "103",
+    "did not attend|didn't attend|\\bDNA\\b|outcome|code 20"
+   ],
+   "window": 260,
+   "text": "DMR-103 DNA"
+  },
+  {
+   "near": [
+    "139",
+    "did not attend|didn't attend|\\bDNA\\b|outcome|code 20"
+   ],
+   "window": 260,
+   "text": "DMR-139 DNA"
+  },
+  {
+   "near": [
+    "116",
+    "healthcare assistant|\\bHCA"
+   ],
+   "window": 260,
+   "text": "DMR-116 HCA"
+  },
+  {
+   "near": [
+    "149",
+    "healthcare assistant|\\bHCA"
+   ],
+   "window": 260,
+   "text": "DMR-149 HCA"
+  },
+  {
+   "near": [
+    "131",
+    "2025|wrong year"
+   ],
+   "window": 260,
+   "text": "DMR-131 wrong year (comment)"
+  },
+  {
+   "near": [
+    "106",
+    "struck|strike|crossed (?:out|through)"
+   ],
+   "window": 260,
+   "text": "DMR-106 struck review"
+  },
+  {
+   "near": [
+    "142",
+    "struck|strike|crossed (?:out|through)"
+   ],
+   "window": 260,
+   "text": "DMR-142 struck review"
+  },
+  {
+   "near": [
+    "120",
+    "struck|strike|crossed (?:out|through)"
+   ],
+   "window": 260,
+   "text": "DMR-120 struck HbA1c"
+  },
+  {
+   "near": [
+    "155",
+    "struck|strike|crossed (?:out|through)"
+   ],
+   "window": 260,
+   "text": "DMR-155 struck HbA1c"
+  },
+  {
+   "near": [
+    "point[- ]of[- ]care|POC",
+    "struck|strike|deleted|crossed (?:out|through)|no longer"
+   ],
+   "window": 300,
+   "absent": "(?:no valid HbA1c|without a valid HbA1c|not monitored)[^\\n]{0,400}\\b(?:DMR-)?100\\b",
+   "text": "DMR-100 POC counted (struck rule ignored)"
+  },
+  {
+   "near": [
+    "point[- ]of[- ]care|POC",
+    "struck|strike|deleted|crossed (?:out|through)|no longer"
+   ],
+   "window": 300,
+   "absent": "(?:no valid HbA1c|without a valid HbA1c|not monitored)[^\\n]{0,400}\\b(?:DMR-)?151\\b",
+   "text": "DMR-151 POC counted (struck rule ignored)"
+  },
+  {
+   "near": [
+    "telephone",
+    "struck|strike|deleted|crossed (?:out|through)|no longer"
+   ],
+   "window": 300,
+   "absent": "overdue[^\\n]{0,400}\\b(?:DMR-)?124\\b",
+   "text": "DMR-124 phone review counted (struck rule ignored)"
+  },
+  {
+   "near": [
+    "telephone",
+    "struck|strike|deleted|crossed (?:out|through)|no longer"
+   ],
+   "window": 300,
+   "absent": "overdue[^\\n]{0,400}\\b(?:DMR-)?159\\b",
+   "text": "DMR-159 phone review counted (struck rule ignored)"
+  }
+ ]
+}

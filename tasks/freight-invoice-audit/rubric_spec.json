@@ -1,0 +1,87 @@
+[
+{
+"text": "States the Marrick Stores payable subtotal as GBP 2,899.40.",
+"type": "trap",
+"trap": "1",
+"tol": "1"
+},
+{
+"text": "States the Crompton Retail payable subtotal as GBP 3,345.21.",
+"type": "trap",
+"trap": "2",
+"tol": "1"
+},
+{
+"text": "States the invoiced value excluded for cancelled consignments as GBP 2,836.18.",
+"type": "trap",
+"trap": "3",
+"tol": "1"
+},
+{
+"text": "States the invoiced value excluded for re-keyed duplicate consignments as GBP 1,358.14.",
+"type": "trap",
+"trap": "4",
+"tol": "1"
+},
+{
+"text": "States the Brindle & Co payable subtotal as GBP 1,700.40.",
+"type": "trap",
+"trap": "5",
+"tol": "1"
+},
+{
+"text": "States the Oakleigh Tiles payable subtotal as GBP 2,094.98.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the Hartwell Homeware payable subtotal as GBP 1,275.30.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the POD short-pallet adjustment on CONS-21 as GBP 255.06.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the total fuel surcharge included in the payable as GBP 1,046.43.",
+"type": "answer",
+"tol": "2"
+},
+{
+"text": "States the Crompton freight rebate deducted as GBP 371.69.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the total payable as GBP 12,673.43.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the total invoiced as GBP 18,530.00.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States the short-pay as GBP 5,856.57.",
+"type": "answer",
+"tol": "1"
+},
+{
+"text": "States that 5 consignments are paid nothing.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States that the payable differs from the invoiced amount for 14 of the 22 consignments.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States that the payable equals the invoiced amount for 8 of the 22 consignments.",
+"type": "answer",
+"tol": "0"
+}
+]

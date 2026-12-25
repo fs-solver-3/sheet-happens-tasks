@@ -1,0 +1,18 @@
+{
+ "title": "Brannock Rigg wind farm \u2013 checking Halvard's 2026 availability LDs",
+ "domain": "energy",
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System-Of-Record",
+  "Kind of task": "Structured-Report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A strikethrough or other formatting",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.9,
+ "aiuse": "The scenario itself (the owner reading the availability statement and LDs of a turbine maintainer) and the prompt itself have been created by me. I utilized an AI assistant (Claude) to do the research related to real availability-warranty cases and terms of contracts in order to craft traps and to create the workbook, the golden answer, the rubric, the trap answer and the step notes based on one script. I used the assistant to solve the problem locally using an AI model in order to see how difficult it was and to tweak the traps several times."
+}

@@ -1,0 +1,1 @@
+I chose the scenario and decided on the traps. I used Claude to research how real year-end stock counts and ERP costing work, and to build the workbook, golden answer, rubric, trap list and step notes from one script. I ran several local test runs with an AI model to check the difficulty, and changed the traps based on the results.

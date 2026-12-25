@@ -1,0 +1,16 @@
+{
+ "combos": {
+  "Category": "Model and project",
+  "Workbook type": "Model",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "The formula itself",
+   "A number format that hides or rescales"
+  ]
+ },
+ "time": 4,
+ "aiuse": "I worked with an AI assistant to create the workbook and supporting materials. I designed and tested the three traps, guided the task structure, and reviewed the figures, rubric, and reference answer for accuracy."
+}

@@ -1,0 +1,1 @@
+I was responsible for directing the assignment and approving the scenario and traps, which I developed with Claude AI. I also leveraged Claude AI to generate the supporting materials, including the workbook data, golden solution, rubric and trap list, and to help in the testing process.

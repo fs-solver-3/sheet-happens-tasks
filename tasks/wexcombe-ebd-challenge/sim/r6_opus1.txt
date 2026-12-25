@@ -1,0 +1,25 @@
+| HRG | Validated excess bed days | Validated amount |
+|---|---|---|
+| EA14Z | 5 | £2,025.00 |
+| FF31B | 7 | £2,072.00 |
+| HC04B | 6 | £2,010.00 |
+| HN12A | 11 | £3,498.00 |
+| HN13B | 3 | £888.00 |
+| HN14C | 7 | £2,016.00 |
+| HN22B | 5 | £1,510.00 |
+| HN24C | 3 | £822.00 |
+| LB40C | 4 | £1,084.00 |
+| MA08B | 3 | £786.00 |
+
+Total validated EBD amount: £16,711.00
+Challenge amount: £16,291.20 (invoiced £33,002.20 for 101 excess days, less £16,711.00 for 54 validated days)
+
+Method (per spell, then summed by spell HRG):
+- Eligibility (5.1): excess days only for patients registered with an H&T practice on the ICB practice list. The schedule says "15X - H&T ICB" on every row, but WX2605543 (HN24C) and WX2605787 (EA14Z) are at North Avonmere practices (K31274, K32092), so they're nil.
+- Length of stay (5.2): calendar days from admission to discharge, less adult critical care days. I matched ACP periods by NHS number and dates inside the spell, not by spell ID alone, because the ACP extract has keying errors. WX2604446 and WX2605719 are transposed IDs for WX2604464 and WX2605791 (2 CC days each deducted). The periods keyed to WX2604190 and WX2605714 carry other patients' NHS numbers (WX2604139 and WX2605221), so I didn't deduct them. Other deductions: WX2605330 (2), WX2605379 (4), WX2606057 (2).
+- Data challenge outcome (5.6): the trust/ICB agreed outcome dated 14/10/2026 (picture on the Challenges tab) ends LoS at the MFFD date for WX2604859 (FF31B, 04/09), WX2605848 (HN22B, 21/09) and WX2606064 (MA08B, 26/09).
+- Trim point (5.3): the elective trim point for the spell HRG, with a minimum of 5 days. The schedule used the raw trim point, e.g. 3 for LB40C and 4 for HN14C.
+- HRG: I used the spell HRG rather than the FCE HRG the trust priced on for the three two-episode spells. WX2604182 is HN12A not HN22B, WX2605402 is HN14C not HN13B, and WX2605731 is HN13B not HN14C.
+- Price (5.4/5.5): Tariff EBD unit price with MFF. LV-2025-02 (115% uplift on chapter HN) is struck through in the contract notes, and CV-07 varied local prices for discharges from 1 September 2026. So I didn't apply the 1.15 local price factor still on the Tariff tab. HN HRGs are paid at 100%.
+- No schedule spells were non-elective, already paid in month 5, discharged outside September, or duplicated.
+- Judgement call: if the two ACP periods keyed to WX2604190 and WX2605714 were taken on spell ID, those spells would go to nil. That would take a further £524.00 (MA08B) and £810.00 (EA14Z) off the validated amount.

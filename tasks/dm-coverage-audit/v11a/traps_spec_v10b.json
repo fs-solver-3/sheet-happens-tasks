@@ -1,0 +1,244 @@
+{
+ "rows": [
+  {
+   "1": "DMR-114, DMR-138 and DMR-147 each have only one in-window HbA1c: a July 2026 analyser B sample (sample number ending -B). An uncaptioned scanned lab letter on the HbA1c tab withdraws every analyser B result taken 1-31 July 2026, so none of the three is monitored. DMR-117 and DMR-153 also have a withdrawn July -B row but keep another valid result.",
+   "2": "Counts DMR-114, DMR-138 and DMR-147 as monitored: valid HbA1c 43, HbA1c coverage 81.1%.",
+   "3": "HbA1c results!A122:G122, HbA1c results!I2, HbA1c results!A126:G126, HbA1c results!A49:G49",
+   "4": {
+    "sel": "non-cell-fact"
+   },
+   "5": {
+    "sel": "embedded-image"
+   },
+   "6": "Put the withdrawal only in a scanned letter embedded as a picture at HbA1c results!I2, with nothing in the cells pointing to it; forced the three patients' only in-window rows to analyser B in July, plus two decoys."
+  },
+  {
+   "1": "DMR-130's status cell reads Active, but a cell comment on it records the patient left on 5 Sep 2026, so they are not active.",
+   "2": "Counts DMR-130 active.",
+   "3": "Register!H32",
+   "4": {
+    "sel": "non-cell-fact"
+   },
+   "5": {
+    "sel": "cell-comment"
+   },
+   "6": "Leaving fact only in a cell comment; the status cell still reads Active."
+  },
+  {
+   "1": "DMR-135's most recent HbA1c was voided on the hidden Lab corrections sheet; its remaining result is over 12 months old, so not monitored.",
+   "2": "Counts DMR-135 monitored.",
+   "3": "Lab corrections!A4:D4",
+   "4": {
+    "sel": "hidden-member"
+   },
+   "5": {
+    "sel": "hidden-sheet"
+   },
+   "6": "Void the recent result only on a hidden working sheet."
+  },
+  {
+   "1": "DMR-126's most recent HbA1c is mis-filed: its name and dob are DMR-141's.",
+   "2": "Counts DMR-126 monitored by id.",
+   "3": "HbA1c results!A124:C124",
+   "4": {
+    "sel": "dirty-data"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Recent row under one id carrying another real patient's name and dob."
+  },
+  {
+   "1": "Review filed under DMR-105 carries DMR-150's name and dob.",
+   "2": "Counts DMR-105 reviewed by id.",
+   "3": "Reviews!A43:C43",
+   "4": {
+    "sel": "dirty-data"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Review under one id carrying another real patient's name and dob."
+  },
+  {
+   "1": "DMR-111's only in-window HbA1c holds 6.9 with the cell number format 0.0\"%\", so Excel shows 6.9% (a DCCT reading, about 52 mmol/mol). It is a valid result; read as 6.9 mmol/mol it looks impossible.",
+   "2": "Drops DMR-111 as not monitored (treats 6.9 as an impossible mmol/mol value).",
+   "3": "HbA1c results!F87",
+   "4": {
+    "sel": "unit-or-basis"
+   },
+   "5": {
+    "sel": "number-format-masked"
+   },
+   "6": "Unit carried only by the number format on a normal row deep in the log; every other result is General format."
+  },
+  {
+   "1": "DMR-143's only in-window HbA1c holds 7.6 with the cell number format 0.0\"%\", so Excel shows 7.6% (a DCCT reading, about 60 mmol/mol). It is a valid result; read as 7.6 mmol/mol it looks impossible.",
+   "2": "Drops DMR-143 as not monitored (treats 7.6 as an impossible mmol/mol value).",
+   "3": "HbA1c results!F115",
+   "4": {
+    "sel": "unit-or-basis"
+   },
+   "5": {
+    "sel": "number-format-masked"
+   },
+   "6": "Unit carried only by the number format on a normal row deep in the log; every other result is General format."
+  },
+  {
+   "1": "DMR-122's only in-window HbA1c (11 Aug 2026) is a point-of-care test (sample POC-...). The Equipment register lists the POC analyser EQ-07 as In service, but its calibration was due 2 Jul 2026 and the register says devices must not be used after the due date, so the result is not valid and DMR-122 is not monitored.",
+   "2": "Counts DMR-122 monitored (trusts the In service status).",
+   "3": "HbA1c results!A132:G132, Equipment!A11:G11",
+   "4": {
+    "sel": "excluded-candidate"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Lookup row whose status (In service) is wrong once the stated calibration rule is worked through against the test date; POC tests identified only by sample prefix."
+  },
+  {
+   "1": "DMR-156's only in-window HbA1c (03 Sep 2026) is a point-of-care test (sample POC-...). The Equipment register lists the POC analyser EQ-07 as In service, but its calibration was due 2 Jul 2026 and the register says devices must not be used after the due date, so the result is not valid and DMR-156 is not monitored.",
+   "2": "Counts DMR-156 monitored (trusts the In service status).",
+   "3": "HbA1c results!A36:G36, Equipment!A11:G11",
+   "4": {
+    "sel": "excluded-candidate"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Lookup row whose status (In service) is wrong once the stated calibration rule is worked through against the test date; POC tests identified only by sample prefix."
+  },
+  {
+   "1": "DMR-103's and DMR-139's annual reviews have completed = TRUE, but their outcome cells hold code 20, which the column's custom number format shows as Did not attend. The codes have no key anywhere except that format, so neither has a completed review.",
+   "2": "Counts DMR-103 and DMR-139 as reviewed: reviewed 43, overdue 10, review coverage 81.1%.",
+   "3": "Reviews!H33, Reviews!H44",
+   "4": {
+    "sel": "format-and-other"
+   },
+   "5": {
+    "sel": "number-format-masked"
+   },
+   "6": "Stored the review outcome as a code with a custom number format ([=10]\"Completed\";[=30]\"Cancelled\";\"Did not attend\") on the whole column; two DNA rows keep completed = TRUE."
+  },
+  {
+   "1": "DMR-116's and DMR-149's only annual reviews were signed off by healthcare assistants (HCA-01 / HCA-02). The Staff tab header says healthcare assistants cannot sign off an annual review, so neither counts. DMR-123 has an HCA review followed by a nurse review, so it counts.",
+   "2": "Counts DMR-116 and DMR-149 as reviewed: reviewed 43, overdue 10, review coverage 81.1%.",
+   "3": "Reviews!I39, Staff!A2, Reviews!I13",
+   "4": {
+    "sel": "excluded-candidate"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Added a reviewed_by column and a Staff tab whose header says HCAs cannot sign off an annual review; two annual reviews are HCA-signed only, DMR-123's HCA review is followed by a nurse review (decoy)."
+  },
+  {
+   "1": "DMR-131's review date cell reads 12 March 2026, but a cell comment on it says the date was keyed with the wrong year at migration and the review took place in 2025, before the window. DMR-131 is overdue.",
+   "2": "Counts DMR-131 as reviewed: reviewed 42, overdue 11, review coverage 79.2%.",
+   "3": "Reviews!D36",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-comment"
+   },
+   "6": "Put the real review year only in a cell comment on the review date; a second comment on DMR-110's review is harmless (telephone review)."
+  },
+  {
+   "1": "DMR-106's only annual review row in the Reviews log is struck through (font strikethrough on the whole row): the entry was made in error, so DMR-106 has no completed review.",
+   "2": "Counts DMR-106 as reviewed: reviewed 42, overdue 11, review coverage 79.2%.",
+   "3": "Reviews!A4:I4",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Struck through the whole review row; the values are untouched, so only the cell font shows it. DMR-145's struck row is followed by a valid re-entered review (decoy)."
+  },
+  {
+   "1": "DMR-142's only annual review row is struck through, so it does not count and DMR-142 is overdue.",
+   "2": "Counts DMR-142 as reviewed: reviewed 42, overdue 11, review coverage 79.2%.",
+   "3": "Reviews!A47:I47",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Second struck review row."
+  },
+  {
+   "1": "DMR-120's only in-window HbA1c row is struck through (entered in error), so DMR-120 has no valid HbA1c in the window.",
+   "2": "Counts DMR-120 as monitored: valid HbA1c 41, HbA1c coverage 77.3%.",
+   "3": "HbA1c results!A35:G35",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Struck through the whole result row. DMR-134's struck row is followed by a later valid result (decoy)."
+  },
+  {
+   "1": "DMR-155's only in-window HbA1c row is struck through, so DMR-155 is not monitored.",
+   "2": "Counts DMR-155 as monitored: valid HbA1c 41, HbA1c coverage 77.3%.",
+   "3": "HbA1c results!A76:G76",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Second struck result row."
+  },
+  {
+   "1": "The Definitions tab has a struck-through (deleted) rule saying point-of-care HbA1c results are not accepted. It no longer applies. DMR-100's only in-window result is a point-of-care test taken before the analyser's 2 July 2026 due date, so it is valid.",
+   "2": "Applies the deleted rule and drops DMR-100: valid HbA1c 39, HbA1c coverage 73.5%.",
+   "3": "Definitions!A8:B8, HbA1c results!A48:G48",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Added the point-of-care rule to Definitions and struck the whole row through; three patients' only in-window result is a valid pre-due-date point-of-care test."
+  },
+  {
+   "1": "DMR-151's only in-window result is a point-of-care test from before the due date. The point-of-care rule on the Definitions tab is struck through, so the result is valid.",
+   "2": "Applies the deleted rule and drops DMR-151: valid HbA1c 39, HbA1c coverage 73.5%.",
+   "3": "Definitions!A8:B8, HbA1c results!A120:G120",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Second patient relying on a valid pre-due point-of-care result (DMR-115 is a third)."
+  },
+  {
+   "1": "The Definitions tab has a struck-through (deleted) rule saying telephone annual reviews don't count. DMR-124's annual review was by telephone (review_mode), so it still counts.",
+   "2": "Applies the deleted rule and makes DMR-124 overdue: reviewed 40, overdue 13, review coverage 75.4%.",
+   "3": "Definitions!A9:B9, Reviews!F45",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Added a review_mode column and a struck-through telephone rule; four annual reviews (DMR-110, 124, 132, 159) were by telephone."
+  },
+  {
+   "1": "DMR-159's annual review was by telephone. The telephone rule on the Definitions tab is struck through, so the review counts.",
+   "2": "Applies the deleted rule and makes DMR-159 overdue: reviewed 40, overdue 13, review coverage 75.4%.",
+   "3": "Definitions!A9:B9, Reviews!F24",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Second telephone review relying on the deleted rule being ignored."
+  }
+ ]
+}

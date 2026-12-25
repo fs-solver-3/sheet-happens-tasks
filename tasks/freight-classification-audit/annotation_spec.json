@@ -1,0 +1,34 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Agreement!A5:F33",
+"4": "Rates, discount by pickup date, USD 88 minimum, fuel by month (21.5% for September and October), certified reweigh replaces weight, tariff as applied."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Paid bills!G10:H10",
+"4": "Paid bills just under a break were charged at the next break's minimum weight."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Reweighs!A5:F8",
+"4": "481121 is really 481112 and 481131 is really 481113."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Shipping log!A5:G37",
+"4": "Pieces, ZIP and ship dates for each PRO."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "Statement!F40",
+"4": "Re-rate all 33. Total USD 11,812.12; overcharge USD 12,368.60 - USD 11,812.12 = USD 556.48."
+}
+]
+}

@@ -1,0 +1,25 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 16 |
+| 120 ENT | 120 | 26 |
+| 130 Ophthalmology | 148 | 16 |
+| 101 Urology | 94 | 12 |
+| 330 Dermatology | 109 | 13 |
+| 320 Cardiology | 84 | 12 |
+| 502 Gynaecology | 98 | 15 |
+| 100 General Surgery | 114 | 9 |
+
+Total incomplete pathways: 935
+Total 52+ week waiters: 119
+Waiting under 18 weeks: 56.8%
+
+Method
+- Started from the 948 open pathways on the PTL extract at 30/09/2026. Waits are completed weeks from clock start to the census (policy 5.2).
+- Clock stops (policy 5.3): applied outcomes 30/34/35/36 dated on or before 30/09. After the July PAS migration, 7 stopping outcomes were still keyed under old Lorenzo IDs (L-…). I matched those to the new pathway by NHS number and treatment function and closed them. Four other L- outcomes match a patient on a different treatment function, so I left those alone. One code 30 on P468548 is dated 03/10, after the census, so that pathway stays open.
+- Independent sector treatment (policy 5.4): the week-39 validation sign-off (the picture on the Validation tab, signed by the RTT Validation Lead) closes P690656, P589176 and P739688. Their insourced treatment dates fall before the census, but the PAS outcomes haven't been keyed yet.
+- Duplicates (policy 6.5): 3 patients have two pathways with the same treatment function and clock start (Gill/Urology, Kaur/ENT, Quinn/Cardiology). I counted each once and dropped the user-created copy.
+- First-appointment DNAs (policy 6.3): for the 14 PTL pathways in the rebooking log, I restarted the clock on the date the patient contacted us to rebook.
+- Patient choice: policy 7.2 is struck through, so it no longer applies. The 8 PC-flagged pathways waiting 52+ weeks are included in the 52-week figures. The draft Board summary had excluded them.
+- Net change from the raw PTL: 13 pathways removed (948 to 935). The 52+ week count is 119, against 125 on the draft Board summary's basis (which excluded PC).

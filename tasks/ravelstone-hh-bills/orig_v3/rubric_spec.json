@@ -1,0 +1,92 @@
+[
+ {
+  "text": "The answer table shows Crawley Metered kWh as 413,970.4 kWh and no other figure for it.",
+  "type": "answer",
+  "trap": null,
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Ashford Metered kWh as 374,961.9 kWh and no other figure for it.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Ashford Chargeable kVArh as 1,830.6 kVArh and no other figure for it.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Ashford Maximum demand kVA as 885.6 kVA and no other figure for it.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Ashford Exceeded capacity kVA as 25.6 kVA and no other figure for it.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Ashford DUoS charge as GBP 8,702.26 and no other figure for it.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.02"
+ },
+ {
+  "text": "The answer table shows Sittingbourne Metered kWh as 287,628.1 kWh and no other figure for it.",
+  "type": "trap",
+  "trap": "2",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Hastings Chargeable kVArh as 4,441.6 kVArh and no other figure for it.",
+  "type": "trap",
+  "trap": "3",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Hastings DUoS charge as GBP 8,011.93 and no other figure for it.",
+  "type": "trap",
+  "trap": "3",
+  "tol": "0.02"
+ },
+ {
+  "text": "The answer table shows Crawley Maximum demand kVA as 1,040.0 kVA and no other figure for it.",
+  "type": "trap",
+  "trap": "4",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Maidstone Chargeable capacity kVA as 1,250.0 kVA and no other figure for it.",
+  "type": "trap",
+  "trap": "5",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Maidstone Exceeded capacity kVA as 0.0 kVA and no other figure for it.",
+  "type": "trap",
+  "trap": "5",
+  "tol": "0.1"
+ },
+ {
+  "text": "The answer table shows Maidstone DUoS charge as GBP 9,766.83 and no other figure for it.",
+  "type": "trap",
+  "trap": "5",
+  "tol": "0.02"
+ },
+ {
+  "text": "The Sites above MIC line names Ashford and Crawley and no other site.",
+  "type": "answer",
+  "trap": null,
+  "tol": ""
+ },
+ {
+  "text": "The closing line gives Total DUoS as GBP 43,294.32 and no other figure for it.",
+  "type": "answer",
+  "trap": null,
+  "tol": "0.02"
+ }
+]

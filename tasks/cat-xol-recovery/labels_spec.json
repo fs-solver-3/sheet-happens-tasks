@@ -1,0 +1,16 @@
+{
+"combos": {
+"Category": "Extract with rules",
+"Workbook type": "Workflow spreadsheet",
+"Kind of task": "Decision with rule",
+"Main ask": "Compute"
+},
+"multi": {
+"Where the decisive fact lives": [
+"A cell value",
+"A hidden sheet"
+]
+},
+"time": 5,
+"aiuse": "I built this task with an AI assistant: it helped generate the workbook, draft the instruction and rubric, and compute the reference answer. I set the scenario and the traps (event-aggregation rule, adjuster revision, 72-hour exclusion, hidden prior recoveries) and checked every figure and rubric line against the workbook myself."
+}

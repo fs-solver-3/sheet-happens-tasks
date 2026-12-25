@@ -1,0 +1,26 @@
+Wexcombe month 6 (September 2026 discharges): elective excess bed day validation
+
+| HRG   | Validated excess bed days | Validated amount |
+|-------|---------------------------|------------------|
+| EA14Z | 5                         | £2,025.00        |
+| FF31B | 7                         | £2,072.00        |
+| HC04B | 6                         | £2,010.00        |
+| HN12A | 10                        | £3,180.00        |
+| HN13B | 5                         | £1,480.00        |
+| HN14C | 5                         | £1,440.00        |
+| HN22B | 10                        | £3,020.00        |
+| HN24C | 5                         | £1,370.00        |
+| LB40C | 5                         | £1,355.00        |
+| MA08B | 3                         | £786.00          |
+
+Total validated EBD amount: £18,738.00
+Challenge amount: £13,993.20 (invoiced £32,731.20 for 100 excess days, less £18,738.00 validated for 61 days)
+
+Method
+I recalculated every spell on the trust's EBD schedule using the contract rules on the Contract notes tab. The trust's schedule only applies the tariff trim point and price, so these are the differences:
+1. Local price uplift removed. Clause 5.5 (LV-2025-02, the 115% factor on HRG chapter HN) is struck through. CV-07 changed local prices for discharges from 1 September 2026, so HN HRGs are paid at the base EBD price (factor 1.00). The Tariff tab still shows 1.15, and the trust applied it.
+2. Minimum trim point of 5 days (clause 5.3). This applies to LB40C (tariff trim point 3) and HN14C (tariff trim point 4). The trust used the lower tariff trim points.
+3. Critical care days deducted from length of stay (clause 5.2), using the ACP extract: WX2605330 (2 days), WX2605379 (4 days) and WX2606057 (2 days).
+4. Agreed data challenge outcome (clause 5.6). This is the trust's letter of 14/10/2026, ref WHT/CON/DC/2026-06, which is the picture on the Challenges tab. For WX2604859, WX2605848 and WX2606064, length of stay ends on the medically fit for discharge date, and days after that date can't be charged.
+5. Eligible patients only (clause 5.1). WX2605543 (practice K31274) and WX2605787 (practice K32092) are North Avonmere ICB practices on the ICB practice list, so their excess days aren't payable to us. The trust had coded both spells to 15X.
+All spells are elective admissions (methods 11, 12 and 13) and were discharged in September. Validated amount = validated excess days x EBD unit price from the Tariff tab (trust MFF already applied).

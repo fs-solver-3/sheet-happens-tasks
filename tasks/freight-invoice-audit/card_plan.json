@@ -1,0 +1,9 @@
+{
+ "domain": "logistics",
+ "category": "review-a-draft",
+ "workbook_type": "workflow-spreadsheet",
+ "task_archetype": "structured-report",
+ "primary_ask_type": "compute",
+ "primary_answer_channel": "cell-comment",
+ "notes_nonCell": "negotiated rate in a cell comment (Contract!B9); volume rebate on a hidden sheet (Rebates)"
+}

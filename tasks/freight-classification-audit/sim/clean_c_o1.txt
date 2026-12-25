@@ -1,0 +1,34 @@
+The invoice is overcharged. We should pay **GBP 10,217.62** of the **GBP 11,854.84** billed and short-pay **GBP 1,637.22**. I checked it against the haulage agreement, the proof-of-delivery export, the despatch log and the consignee master. I used the same method as the September check of HL-23711.
+
+**Where Harborne's charges are wrong**
+- **HL-6108 (Garrick Trade):** our despatch log shows this booking as cancelled, and there is no proof of delivery for it. Nothing is payable (they billed 6 pallets).
+- **HL-6109 (Fenwick Supply):** they billed 15 pallets, but only 13 were signed for. Clause 4.2 says we pay on pallets signed for.
+- **Marrick Stores (HL-6102):** they charged the zone rate of GBP 95. Schedule 2 gives Marrick an account rate of GBP 70.
+- **Hartwell Homeware (HL-6103, 6106, 6111):** they charged the zone rate of GBP 78. Schedule 2 gives Hartwell an account rate of GBP 66 for the Rugby depot, which is where these deliveries went (CV21 1QN).
+- **Brindle & Co (HL-6105):** they billed it as zone C (GBP 95). Our master puts Coventry CV6 5RS in zone B (GBP 78).
+- **Volume rebate missing:** the invoice leaves out the 5% rebate on consignments of 10 or more signed pallets (clause 4.3). That applies to HL-6101, 6103, 6104, 6107, 6109 and 6111. Fuel surcharge (9%) is then charged on freight after the rebate, rounded per consignment.
+
+**Things to know before approving**
+- **Kilnworth Tiles (HL-6114):** the account code C-1127 isn't in our consignee master. The "Zone per our master" lookup on the Invoice tab is set to approximate match, so it quietly returns Lincoln's zone (B) for this row. The postcode is SA6 (Swansea), and every Swansea account in our master is zone C, so I've accepted zone C at GBP 95. The account should be added to the master.
+- **Amendment No. 1:** the Contract tab records an amendment signed 22/09/2026 that applies to collections from 1 October 2026, but it doesn't say what it changes. My figures use the original rates and clauses. Please check the signed amendment before approving.
+- **Brindle's zone:** Harborne's own zone map isn't in the file. If they have notified a zone change for Brindle in writing (clause 3.1), they would be right to charge zone C.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 642.01 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 66.00 | 820.12 |
+| HL-6104 | 95.00 | 1,377.22 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 66.00 | 503.58 |
+| HL-6107 | 95.00 | 1,082.10 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,050.00 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 66.00 | 683.43 |
+| HL-6112 | 95.00 | 517.75 |
+| HL-6113 | 62.00 | 405.48 |
+| HL-6114 | 95.00 | 931.95 |
+
+Total payable: GBP 10,217.62
+Short-pay: GBP 1,637.22

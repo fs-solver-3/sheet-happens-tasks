@@ -1,0 +1,10 @@
+{
+  "domain": "manufacturing",
+  "category": "extract-with-rules",
+  "task_archetype": "structured-report",
+  "primary_ask_type": "compute",
+  "hours_spent": 5,
+  "ai_use": "Claude the AI helped me in creating this assignment. The scenario and the traps were created in collaboration with AI and it generated data for the workbook, index correction notice image, golden solution, rubric, and traps based on the scenario. I have done my own calculations with respect to the workbook. Some of the traps were changed after running the test: more shipments with no cost were added, the wording of Clause 7.5 was improved, the Returns sheet was saved with the filter, and two shipments with cancellations were added in the form of cell comments. Later, the deleted 6% limit clause was changed to struck-through text inside the cell, the last condition of Clause 7.5 about credit memos was struck through, and the blank weights of two parts were entered in kilograms, shown only by the cell number format.",
+  "workbook_type": "system-of-record",
+  "primary_answer_channel": "embedded-image"
+}

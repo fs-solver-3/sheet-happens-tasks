@@ -1,0 +1,33 @@
+Hi,
+
+I've checked HL-24117 against the agreement, the POD export, the despatch log and Harborne's zone-change letter of 19 October (the scan on the Consignees tab). You're right that it's high. Invoiced total is GBP 10,922.89 (freight 10,021.00 + fuel 901.89).
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 78.00 | 1,020.24
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 78.00 | 595.14
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 828.40
+HL-6111 | 78.00 | 850.20
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+
+What's changed and why:
+- HL-6102 Marrick Stores: Schedule 2 account rate of GBP 70 applies (clause 3.2), not the zone C rate of 95.
+- HL-6104 and HL-6112 Dartmoor Kilns (TQ13) and HL-6107 Exe Valley Tiles (EX2): Harborne's own letter moved EX and TQ postcodes from zone C to zone B for collections from 2 November, so these are 78, not 95. Our Consignees tab still says C, so it needs updating. Plymouth (PL) stays in C, so HL-6110 is correct at 95.
+- HL-6105 Brindle & Co: Coventry CV6 is zone B, but they've billed it at zone C. Should be 78.
+- HL-6108 Garrick Trade: the booking was cancelled in the despatch log and there's no POD, so nothing is payable.
+- HL-6109 Fenwick Supply: billed for 15 pallets but the POD shows 13 signed. We pay on signed pallets (clause 4.2).
+- Hartwell Homeware (HL-6103, 6106, 6111): billed at zone B 78, and that's correct. The GBP 66 trial rate is struck out of Schedule 2 under Amendment No. 1, which covers collections from 1 October.
+- No volume rebate is deducted. Clause 4.3 was also removed by Amendment No. 1, so the Sep check method doesn't apply to this invoice.
+- Fuel surcharge is 9% of freight (clause 4.1), included in each line above. Payable freight is GBP 8,630.00, plus fuel of GBP 776.70.
+
+Under clause 5.3 we can hold back the disputed amount and pay the balance by the due date of 23/12/2026.
+
+Total payable: GBP 9,406.70
+Short-pay: GBP 1,516.19

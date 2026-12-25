@@ -1,0 +1,14 @@
+step,kind,location,detail
+1,lookup,'Contract terms'!B4,"Availability per WTG = (8,760 - Contractor Hours - Excused Hours) / (8,760 - Excused Hours); Contract Availability = mean of the ten (4.7); guarantee 97.0%, LD rate GBP 55.00/MWh (4.8-4.10)."
+2,lookup,'Annex A codes'!A39,"Annex A as revised by Variation No. 2: the C601 row is struck through (deleted), so C601 is unlisted and Contractor under 4.2."
+3,calculation,'Stop log 2026'!G5,"Classify every 2026 stop by Annex A (not the Allocation column, which still includes the struck row) and sum hours per WTG."
+4,lookup,'Grid operator log'!A2,Grid log times are UK local time (BST from 29 March to 25 October); convert to UTC before comparing with the stop log.
+5,lookup,'Stop log 2026'!E131,"Three G101 stops are out of event-ID order: WTG09's dated 4 September sits among the 9 April stops, WTG10's dated 6 February among the 2 June stops and WTG05's dated 7 March among the 3 July stops. Day and month are swapped; corrected, they match the 9 April, 2 June and 3 July dips and are Excused."
+6,lookup,'Grid operator log'!B5,"Check each grid-coded stop against Brannock Rigg notifications (4.4): WTG03 7 August and WTG09 11 November have none, and their work orders show converter failures, so they are Contractor Hours. WTG01's 30 June, 19 August and 18 September stops match once converted."
+7,lookup,'Stop log 2025'!F316,WTG07's F520 stop from 18 December 2025 runs to 6 January 2026: 130.25 h fall in the Contract Year (4.6).
+8,calculation,'Stop log 2026'!E99,"WTG05: the converter fault overlaps the 14 March loss of mains; the 8.50 h overlap counts once, as Excused (4.5)."
+9,lookup,'Work orders'!F75,"WTG11's main bearing exchange (WO-26-1208), 13/10 07:40 to 17/10 16:25, has no stop-log row; clause 4.2 counts it: 104.75 Contractor hours."
+10,lookup,'Owner requests'!A5,The hidden 'Owner requests' sheet holds the written requests behind O301 stops (4.3(c)). WTG06's O301 stop runs 11-14 August but request OR-26-011 covers 11 August 07:00-17:00 only; the rest is Contractor Hours.
+11,calculation,'Contract terms'!B6,"Scheduled service is Excused up to 40 h per WTG: WTG04 47.42 h and WTG06 36.50 h are over by 7.42 and -3.50 h, which become Contractor Hours."
+12,calculation,'Revenue meter'!F5,"Annual Net Output 2026 = latest settlement run per month (the three re-posted runs replace their months) = 98,573.652 MWh."
+13,calculation,'Contract terms'!B12,"Contract Availability 96.40%; LDs = (97% - CA) x 55.00 x 98,573.652 / CA = GBP 33,997.62 (below the 25% cap)."

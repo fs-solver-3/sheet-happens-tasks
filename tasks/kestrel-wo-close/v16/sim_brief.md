@@ -1,0 +1,3 @@
+LOCAL TEST BRIEF ONLY - not the task prompt (the user writes prompt.md in their own words).
+
+Can you work out the actual material cost for the eight works orders we closed in October 2026? I want our own numbers from the records before the variance report goes to the plant manager. Actual cost means the material issued to each order, plus material burden, plus the outside finishing charged to it. Put it here in your reply as a table, one row per order: Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance (actual minus standard for the good frames, adverse or favourable). Dollars to the cent. Then two lines: "Total actual material cost: $X" and "Total variance: $X adverse/favourable".

@@ -1,0 +1,32 @@
+I worked out what we should pay on HL-24117: **GBP 8,752.93**. Harborne have invoiced GBP 10,922.89, so we would short-pay **GBP 2,169.96**. There is one thing to confirm before you approve it, set out at the end.
+
+**What's wrong with the invoice**
+1. **HL-6108 (Garrick Trade): the booking was cancelled.** The despatch log marks it Cancelled and Harborne's own proof-of-delivery (POD) export has no record of it, so we pay nothing for it.
+2. **HL-6109 (Fenwick Supply): wrong pallet count.** We were charged for 15 pallets but only 13 were signed for. Clause 4.2 says we pay on the pallets signed for, so it's 13.
+3. **Dartmoor Kilns (HL-6104, HL-6112) and Exe Valley Tiles (HL-6107): wrong zone.** These were charged at zone C (£95). Harborne's letter of 19 October 2026 (ref HL/AM/2610-07, pasted as an image on the Consignees tab) moved EX and TQ postcodes to zone B from 2 November. These collections were 17–20 November, so the rate is £78.
+4. **Brindle & Co (HL-6105): wrong zone.** They're in Coventry (CV6), which is zone B in our consignee list, and the letter didn't change CV. Harborne charged zone C.
+5. **Marrick Stores and Hartwell Homeware: account rates not used.** Schedule 2 gives Marrick £70 and Hartwell £66 per pallet, but the invoice charged their zone rates.
+6. **No volume rebate taken.** Clause 4.3 gives us 5% off freight on any consignment of 10 or more pallets signed for. The 9% fuel surcharge then goes on the reduced freight. I rounded in the same way as the approved September check.
+
+**To check before approving:** Contract clause 9.1 says Amendment No. 1 (signed 22 September 2026) changes clause 4 and Schedule 2 from 1 October. The workbook doesn't contain the wording of that amendment. The Read me says the amendment was "entered" on the Contract tab, so I used that tab as it stands. Please check it against the signed amendment, particularly whether the Hartwell trial rate still applies and whether the rebate and fuel terms have changed. Clause 5.3 lets us hold back the disputed amount and pay the rest by the due date of 23/12/2026.
+
+The rate shown for HL-6108 is the contract rate. Nothing is payable on it.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 642.01 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 66.00 | 820.12 |
+| HL-6104 | 78.00 | 1,130.77 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 66.00 | 503.58 |
+| HL-6107 | 78.00 | 888.46 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,050.00 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 66.00 | 683.43 |
+| HL-6112 | 78.00 | 425.10 |
+| HL-6113 | 62.00 | 405.48 |
+
+Total payable: GBP 8,752.93
+Short-pay: GBP 2,169.96

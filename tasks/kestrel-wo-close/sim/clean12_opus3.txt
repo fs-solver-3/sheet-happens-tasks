@@ -1,0 +1,38 @@
+I costed the eight orders from the issue, receipt and invoice records. Material came to $236,084.08 in total, $5,212.98 adverse against standard. Most of that is the two KF-600 orders (WO-26411 and WO-26429). The workbook's own formulas and some ERP records were wrong, so I made the corrections below. Please look at them before the report goes to the plant manager.
+
+**How I costed it**
+- **Material issued:** I took the order, lot and quantity issued from the pick lists rather than the issue register, because they disagree in five places:
+  - MI-88283 has no pick and repeats MI-88279, so I left it out of WO-26402. Including it would overdraw lot L-5283 by exactly 479.4 m.
+  - MI-88460 (P-3010, 120 m) belongs to WO-26417, not WO-26471.
+  - MI-88586 (P-3010, 60 m) belongs to WO-26411, not WO-26441.
+  - MI-88519 (GB-12, 239.4 m) belongs to WO-26423, not WO-26432.
+  - MI-88530 is 603.5 m per the pick, not 630.5 m. MI-88414 is lot L-5381 per the pick, not L-5350.
+- **Price per metre:** profile is bought by the kg and issued in metres. The weight table gives P-3020 as 0.613 kg/m, but its 5.928 kg bar over 6.5 m is 0.912 kg/m, so I used 0.912. The other three profiles agree with their bar weights.
+- **Rheintal profile:** this supplier is German, so I took its prices as euros. I converted them at the month-average rate for the month received: September 1.1745, October 1.1612.
+- **Die excluded:** the extrusion die TL-4490 ($2,400) was issued to WO-26411. It's a one-off tooling charge, not material, so I left it out.
+- **Material burden:** I used the class rates (profile 4% domestic / 6.5% imported, thermal break & seals 2.5%, hardware 5%) on the US-dollar cost. Finishing carries no burden.
+- **Outside finishing:**
+  - Invoice BPC-24117 is entered twice. The second line ($2,553 on WO-26423, "480 frames") is the invoice total re-keyed, and AP paid only $2,553, so I left it out.
+  - The BPC-24112 line for "KF-720 x 81 frames" ($494.10) is coded to WO-26411, which makes KF-600. It belongs to a different order, so I left it out.
+  - I included the $85 delivery/collection charges on WO-26408 and WO-26444, because they're on the finishing invoices charged to those orders.
+- **Good frames** (finished-goods receipts, with three corrections):
+  - **WO-26408:** I removed receipt FGR-31437, which is 24 KF-300 frames booked to this KF-450 order and would take it over its quantity of 320.
+  - **WO-26429:** I removed 6 frames that were pulled back from stock and received again without the first receipt being reversed.
+  - **WO-26436:** I removed 12 frames that were scrapped, because the reversal in the ERP hasn't been raised yet.
+- **Rework:** frames that were reworked and then passed count as good.
+
+The ERP still needs these corrections: the mis-keyed issues, the WO-26408 and WO-26436 receipts, and the duplicate BPC-24117 line.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,369.09 | 231 | $127.14 | $129.60 | $568.51 favourable |
+| WO-26408 | $33,814.74 | 305 | $110.87 | $113.20 | $711.26 favourable |
+| WO-26411 | $32,054.01 | 141 | $227.33 | $203.90 | $3,304.11 adverse |
+| WO-26417 | $34,326.76 | 268 | $128.08 | $129.60 | $406.04 favourable |
+| WO-26423 | $19,354.86 | 173 | $111.88 | $112.40 | $90.34 favourable |
+| WO-26429 | $33,509.24 | 152 | $220.46 | $203.90 | $2,516.44 adverse |
+| WO-26436 | $31,534.46 | 276 | $114.26 | $113.20 | $291.26 adverse |
+| WO-26444 | $22,120.92 | 189 | $117.04 | $112.40 | $877.32 adverse |
+
+Total actual material cost: $236,084.08
+Total variance: $5,212.98 adverse

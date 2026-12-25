@@ -1,0 +1,34 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Contract!A3:B9",
+"4": "Zone rates A 62 B 78 C 95; fuel 9%; pay on pallets signed; read the comment on Marrick's rate (70.00)."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Contract!B9 (comment) + hidden Rebates",
+"4": "Marrick 70.00/pallet (comment); Crompton 10% freight rebate (hidden Rebates sheet)."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Despatch log + POD + Carrier invoice",
+"4": "Cancelled consignments have no POD; two re-keyed duplicates share a consignment note with an earlier line; CONS-21 POD signs 13 of 16 pallets."
+},
+{
+"1": "4",
+"2": "calculation",
+"3": "per consignment",
+"4": "Payable = pallets signed x rate x 1.09; Marrick 70.00, Crompton freight x 0.90; cancelled and duplicates = 0."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "subtotals + reconciliation",
+"4": "Consignee subtotals Marrick 2,899.40, Crompton 3,345.21, Brindle 1,700.40; fuel in payable 1,046.43; cancelled excluded 2,836.18; duplicates excluded 1,358.14; total payable 12,673.43; invoiced 18,530.00; short-pay 5,856.57; 5 paid nothing; 14 of 22 billed incorrectly."
+}
+]
+}

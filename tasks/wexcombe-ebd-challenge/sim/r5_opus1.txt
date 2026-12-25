@@ -1,0 +1,26 @@
+Wexcombe month 6 (September 2026), validation of elective excess bed days (invoice WHT-INV-26-06-114, line 5)
+
+| HRG   | Validated excess bed days | Validated amount |
+|-------|---------------------------|------------------|
+| EA14Z | 5                         | £2,025.00        |
+| FF31B | 7                         | £2,072.00        |
+| HC04B | 6                         | £2,010.00        |
+| HN12A | 11                        | £3,498.00        |
+| HN13B | 3                         | £888.00          |
+| HN14C | 7                         | £2,016.00        |
+| HN22B | 5                         | £1,510.00        |
+| HN24C | 5                         | £1,370.00        |
+| LB40C | 6                         | £1,626.00        |
+| MA08B | 3                         | £786.00          |
+
+Total validated EBD amount: £17,801.00
+Challenge amount: £15,201.20 (invoiced £33,002.20 for 101 EBDs, less £17,801.00 validated for 58 EBDs)
+
+Method
+I re-ran every spell on the EBD schedule against the contract rules on the Contract notes tab:
+- 5.1, eligibility: I only paid spells whose GP practice is a Harrowfield & Tensbury practice on the Practices tab. The commissioner column says "15X" on every row, so I didn't rely on it. WX2605543 (HN24C, 4 days) and WX2605787 (EA14Z, 4 days) are registered with North Avonmere practices, so I disallowed them.
+- 5.2, length of stay: I counted calendar-day changes and took off adult critical care days from the ACP extract. I only took days off where the spell ID and the NHS number both match. That applied to WX2605330, WX2605379 and WX2606057; the trust hadn't deducted any critical care days. Two ACP rows (WX2604190 and WX2605714) carry a different NHS number from the schedule, so I didn't deduct anything for them. They're worth querying with the trust.
+- Agreed data challenge outcome (letter ref WHT/CON/DC/2026-06, the picture on the Challenges tab, dated 14/10/2026): length of stay ends at the medically fit for discharge date for WX2604859 (MFFD 04/09), WX2605848 (21/09) and WX2606064 (26/09). Clause 5.6 says this applies to the month 6 invoice.
+- 5.3, trim point: I used the elective trim point for the spell HRG (not the first-episode HRG), with a minimum of 5 days. This rebases three spells: WX2604182 is HN22B to HN12A, WX2605402 is HN13B to HN14C, and WX2605731 is HN14C to HN13B. It also catches WX2604709 (HN14C), where the trust used a 4-day trim point.
+- 5.4/5.5, price: I paid at the EBD unit price with MFF already applied. The 115% orthopaedic factor (LV-2025-02, clause 5.5) is struck through in the contract notes, in line with CV-07, which varies local prices for discharges from 1 September 2026. So HN-chapter days are paid at 100%, even though the Tariff tab still shows 1.15. The trust applied 1.15.
+- The trust's figure is the schedule total of £33,002.20 for 101 days. On the Invoice tab, the activity and amount references for line 5 point at the wrong total cells (Q298 and O298), but they pick up the right values.

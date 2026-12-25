@@ -1,0 +1,146 @@
+{
+ "register_dmr130": "Register!H32",
+ "lab_corrections": "Lab corrections!A4:D4",
+ "picture": "HbA1c lab export!I2",
+ "withdrawn_rows": {
+  "DMR-114": [
+   121
+  ],
+  "DMR-138": [
+   125
+  ],
+  "DMR-147": [
+   49
+  ]
+ },
+ "decoy_rows": {
+  "DMR-117": [
+   20
+  ],
+  "DMR-153": [
+   128
+  ]
+ },
+ "dmr126_misfiled": [
+  123
+ ],
+ "dmr105_review": [
+  43
+ ],
+ "dmr104_future": [],
+ "dmr112": [
+  77
+ ],
+ "dmr125": [
+  17
+ ],
+ "pct_rows": {
+  "DMR-111": [
+   86
+  ],
+  "DMR-143": [
+   114
+  ],
+  "DMR-107": [
+   33
+  ],
+  "DMR-148": [
+   129
+  ]
+ },
+ "poc_late": {
+  "DMR-122": [
+   131
+  ],
+  "DMR-156": [
+   36
+  ]
+ },
+ "equipment_poc": "Equipment!A11:G11",
+ "dmr137": [
+  50
+ ],
+ "dmr109": [
+  11
+ ],
+ "dna_rows": {
+  "DMR-139": [
+   44
+  ],
+  "DMR-103": [
+   33
+  ]
+ },
+ "hca_rows": {
+  "DMR-116": [
+   39
+  ],
+  "DMR-149": [
+   13
+  ]
+ },
+ "hca_decoy": [
+  9,
+  61
+ ],
+ "wrong_year": {
+  "DMR-131": [
+   36
+  ]
+ },
+ "decoy_note": {
+  "DMR-110": [
+   18
+  ]
+ },
+ "staff_rule": "Staff!A2",
+ "staff_rows": "Staff!A5:C12",
+ "defn_struck": "Definitions!A8:B9",
+ "poc_only": {
+  "DMR-100": [
+   48
+  ],
+  "DMR-115": [
+   39
+  ],
+  "DMR-151": [
+   119
+  ]
+ },
+ "phone_rows": {
+  "DMR-110": [
+   18
+  ],
+  "DMR-124": [
+   45
+  ],
+  "DMR-132": [
+   28
+  ],
+  "DMR-159": [
+   24
+  ]
+ },
+ "struck_hb": {
+  "DMR-120": [
+   35
+  ],
+  "DMR-155": [
+   76
+  ],
+  "DMR-134": [
+   115
+  ]
+ },
+ "struck_rv": {
+  "DMR-106": [
+   4
+  ],
+  "DMR-142": [
+   47
+  ],
+  "DMR-145": [
+   40
+  ]
+ }
+}

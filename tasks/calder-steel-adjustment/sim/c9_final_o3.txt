@@ -1,0 +1,27 @@
+I worked out the Q3 2026 steel adjustment at **$78,622.14**. After deducting the interim memo DM-6619, **$41,863.70** is left to bill.
+
+**How the figures were built:**
+- **Index:** shipments in Q3 use the Q2 2026 average (clause 7.3). The 13 weekly readings from 3 Apr to 26 Jun average $1,038.6154. The base index is $844.15, which matches the Q4 2025 data.
+- **Rate per piece:** (index − base) ÷ 2,000 × blank weight, rounded to 4 places. It is capped at 6% of the Appendix B piece price (clause 7.4). The cap applies to NS-44120, NS-44121, NS-45310 and NS-46602, but not to NS-47015 or NS-48230. This is the same method as the filed Q2 claim, which I recalculated and matched to the cent ($47,504.40).
+- **Pieces:** shipments to ship-to 4410 dated 1 Jul to 30 Sep, by ASN ship date, with these corrections:
+  - **Left out two cancelled ASNs.** ASN-58945 (700 × NS-44121) and ASN-59184 (950 × NS-48230) were rejected by Norvane's EDI and re-sent. Cell comments on those rows say nothing shipped on them, so counting them would double the pieces.
+  - **Left out four lines invoiced at $0.00.** ASN-58838, 58969, 59087 and 59129 (1,450 pieces) weren't billed at the Appendix B price, which clause 7.5 requires.
+  - **Corrected two mistyped part numbers.** NS-48320 became NS-48230 and NS-47051 became NS-47015. Their Calder part numbers and prices match those parts.
+  - **Took out returns against Q3 ASNs.** RMA-3316 (450 pieces) and RMA-3318 (200) are already credited. RMA-3325 (350) and RMA-3326 (180) are received with credit pending, and they sit in **hidden rows** on the Returns tab. RMA-3313 is against a June shipment, so I didn't use it.
+
+**Before this goes out:**
+- **The interim memo was overbilled.** I can reproduce DM-6619's $36,758.44 exactly, but only with the 6% cap left off: it used the right July pieces and the right index. With the cap, July comes to $27,587.79, so the interim was about $9,170.65 too high. The total above uses the cap, and deducting the full interim amount absorbs the difference. Expect Norvane's buyer to raise the change of method.
+- **The text of Amendment No. 2 isn't in the workbook.** It amended Schedule 7 for shipments from 1 July 2026, but the workbook doesn't give its wording. The Contract terms tab says it includes the amendments and still shows the 6% cap. If Amendment No. 2 actually raised or removed the cap, the total goes up and these figures need to be redone. Please check the signed amendment before issuing.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $41,863.70

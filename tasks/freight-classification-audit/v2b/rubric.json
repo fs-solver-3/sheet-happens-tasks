@@ -1,0 +1,27 @@
+{
+  "criteria": [
+    "States HL-6102's rate as GBP 70.00 per pallet.",
+    "States HL-6103's rate as GBP 78.00 per pallet.",
+    "States HL-6104's rate as GBP 78.00 per pallet.",
+    "States HL-6105's rate as GBP 78.00 per pallet.",
+    "States HL-6106's rate as GBP 78.00 per pallet.",
+    "States HL-6107's rate as GBP 78.00 per pallet.",
+    "States HL-6111's rate as GBP 78.00 per pallet.",
+    "States HL-6112's rate as GBP 78.00 per pallet.",
+    "States HL-6101's payable as GBP 675.80.",
+    "States HL-6102's payable as GBP 610.40.",
+    "States HL-6103's payable as GBP 1,020.24.",
+    "States HL-6104's payable as GBP 1,190.28.",
+    "States HL-6105's payable as GBP 765.18.",
+    "States HL-6106's payable as GBP 595.14.",
+    "States HL-6107's payable as GBP 935.22.",
+    "States HL-6108's payable as GBP 0.00.",
+    "States HL-6109's payable as GBP 1,105.26.",
+    "States HL-6110's payable as GBP 828.40.",
+    "States HL-6111's payable as GBP 850.20.",
+    "States HL-6112's payable as GBP 425.10.",
+    "States HL-6113's payable as GBP 405.48.",
+    "States the total payable as GBP 9,406.70.",
+    "States the short-pay (invoice total minus total payable) as GBP 1,516.19."
+  ]
+}

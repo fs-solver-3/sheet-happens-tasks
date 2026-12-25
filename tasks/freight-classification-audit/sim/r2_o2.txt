@@ -1,0 +1,32 @@
+Hi,
+
+You're right, HL-24117 is overcharged. Harborne have billed GBP 10,922.89 (GBP 10,021.00 freight plus 9% fuel). I make it GBP 9,406.70. Here's what we should pay:
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 78.00 | 1,020.24
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 78.00 | 595.14
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 828.40
+HL-6111 | 78.00 | 850.20
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+
+What I changed:
+- HL-6102 Marrick Stores: Marrick's account rate of GBP 70 (Schedule 2, clause 3.2) is still in force, but they charged the zone C rate of GBP 95.
+- HL-6104 and HL-6112 Dartmoor Kilns (TQ13) and HL-6107 Exe Valley Tiles (EX2): Harborne's own letter of 19 October (ref HL/AM/2610-07, the scan on the Consignees tab) moved EX and TQ postcodes from zone C to zone B for collections from 2 November. That makes these GBP 78, not GBP 95. Plymouth (PL) stays in zone C, so HL-6110 is right at GBP 95.
+- HL-6105 Brindle & Co: they're in Coventry (CV6), which is zone B on our consignee master, so GBP 78, not the zone C rate.
+- HL-6108 Garrick Trade: the booking was cancelled in the despatch log and there's no POD for it, so we pay nothing.
+- HL-6109 Fenwick Supply: they billed 15 pallets but the POD shows 13 signed for. Clause 4.2 says we pay on signed pallets.
+- Hartwell Homeware (HL-6103, 6106, 6111): billed at the zone B rate of GBP 78, which is correct. The GBP 66 trial rate and the 5% volume rebate (clause 4.3) were both struck out by Amendment No. 1 for collections from 1 October. Neither applies now, even though the September check used them.
+- Fuel is 9% on the corrected freight of GBP 8,630.00, which comes to GBP 776.70.
+
+Under clause 5.3 we can hold back the disputed amount and pay the rest by the due date, which is 23/12/2026.
+
+Total payable: GBP 9,406.70
+Short-pay: GBP 1,516.19

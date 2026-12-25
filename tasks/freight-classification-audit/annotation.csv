@@ -1,0 +1,6 @@
+step,kind,location,detail
+1,lookup,Agreement!A5:F33,"Rates, discount by pickup date, USD 88 minimum, fuel by month (21.5% for September and October), certified reweigh replaces weight, tariff as applied."
+2,lookup,Paid bills!G10:H10,Paid bills just under a break were charged at the next break's minimum weight.
+3,lookup,Reweighs!A5:F8,481121 is really 481112 and 481131 is really 481113.
+4,lookup,Shipping log!A5:G37,"Pieces, ZIP and ship dates for each PRO."
+5,calculation,Statement!F40,"Re-rate all 33. Total USD 11,812.12; overcharge USD 12,368.60 - USD 11,812.12 = USD 556.48."

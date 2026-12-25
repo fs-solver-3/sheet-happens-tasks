@@ -1,0 +1,18 @@
+{
+ "Maidstone Metered kWh": 387037.4,
+ "Ashford Metered kWh": 435035.1,
+ "Ashford Maximum demand kVA": 1107.0,
+ "Ashford DUoS charge GBP": 10340.0,
+ "Sittingbourne Metered kWh": 287628.1,
+ "Hastings Metered kWh": 310256.6,
+ "Hastings Chargeable kVArh": 4442.4,
+ "Hastings DUoS charge GBP": 8011.99,
+ "Crawley Maximum demand kVA": 1040.0,
+ "Crawley DUoS charge GBP": 9704.49,
+ "Sittingbourne Chargeable capacity kVA": 950.0,
+ "Sittingbourne DUoS charge GBP": 7374.65,
+ "Maidstone Chargeable capacity kVA": 1250.0,
+ "Maidstone Exceeded capacity kVA": 0.0,
+ "Maidstone DUoS charge GBP": 9766.83,
+ "Total DUoS": 45197.96
+}

@@ -1,0 +1,26 @@
+{
+ "criteria": [
+  "The answer table has one row for each of BF-M10x40, FL-6630, GK-220, HB-2210, HC-5530, HV-3120, MB-610, P2-900, PV-4417, PV-4471 and SP-1045, and no other item.",
+  "The answer table shows HB-2210's adjustment quantity as -12 and no other figure for it.",
+  "The answer table shows HB-2210's adjustment as GBP -460.80 and no other figure for it.",
+  "The answer table shows SP-1045's adjustment as GBP -81.70 and no other figure for it.",
+  "The answer table shows FL-6630's adjustment as GBP -129.50 and no other figure for it.",
+  "The answer table shows HV-3120's adjustment quantity as -5 and no other figure for it.",
+  "The answer table shows HV-3120's adjustment as GBP -47.00 and no other figure for it.",
+  "The answer table shows BF-M10x40's adjustment quantity as -80 and no other figure for it.",
+  "The answer table shows BF-M10x40's adjustment as GBP -11.20 and no other figure for it.",
+  "The answer table shows HC-5530's adjustment quantity as -4 and no other figure for it.",
+  "The answer table shows HC-5530's adjustment as GBP -472.00 and no other figure for it.",
+  "The answer table shows PV-4417's adjustment quantity as -2 and no other figure for it.",
+  "The answer table shows PV-4471's adjustment quantity as -1 and no other figure for it.",
+  "The answer table shows PV-4417's adjustment as GBP -142.60 and no other figure for it.",
+  "The answer table shows GK-220's adjustment quantity as -6 and no other figure for it.",
+  "The answer table shows GK-220's adjustment as GBP -5.10 and no other figure for it.",
+  "The answer table shows P2-900's adjustment quantity as -3 and no other figure for it.",
+  "The answer table shows P2-900's adjustment as GBP -3,420.00 and no other figure for it.",
+  "The answer table shows MB-610's adjustment quantity as 6 and no other figure for it.",
+  "The answer table shows MB-610's adjustment as GBP 343.50 and no other figure for it.",
+  "The answer gives the net adjustment (gains minus losses) as GBP -4,505.30 and no other figure for it.",
+  "The answer's closing line says CFO sign-off is not needed (\"CFO sign-off needed: no\")."
+ ]
+}

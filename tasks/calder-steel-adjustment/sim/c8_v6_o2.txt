@@ -1,0 +1,30 @@
+I worked out the figures from the contract terms tab (clauses 7.1–7.7). Read me check C23 would give you different pieces, so don't use it. Here is how I built the numbers.
+
+**Index.** Q3 shipments are priced on the Q2 2026 index, which is the 13 weekly MetalsWire readings ending 1 Apr – 30 Jun. A MetalsWire correction notice (MW-2026-118) is pasted as an image on the Index tab. It corrects 15 May from 1,112 to 1,058 and 22 May from 1,107 to 1,053. The Index tab still shows the old values, and clause 7.6 says the corrected ones apply. With the corrections the quarter index is $1,030.3077, against a base of $844.15. The Q4 2025 data gives 844.1538, so the base checks out.
+
+**6% limit (7.4).** The limit applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602. NS-47015 and NS-48230 get the calculated amount.
+
+**Pieces.** I counted ship-to 4410 with ASN ship dates from 1 Jul to 30 Sep 2026, with these changes:
+- **Removed two cancelled ASNs:** ASN-58945 (700 × NS-44121) and ASN-59184 (950 × NS-48230). The cell comments say the EDI rejected them and they were re-sent as ASN-58953 and ASN-59190, so counting them would double the pieces.
+- **Removed four no-charge lines:** ASN-58838, 58969, 59087 and 59129 (1,450 pieces). They were invoiced at $0.00, not the Appendix B price, so clause 7.5 excludes them.
+- **Kept two lines with mistyped part numbers:** NS-48320 on ASN-58896 and NS-47051 on ASN-59031. Their Calder part numbers and prices match NS-48230 and NS-47015, so I counted them under those parts.
+- **Subtracted four returns against Q3 shipments:** RMA-3316 (450), 3318 (200), 3325 (350) and 3326 (180). Rows 14–21 of the Returns tab are hidden, and RMA-3325 and 3326 are among them; their credits are still pending. Clause 7.5 nets returned pieces whatever their credit status. RMA-3313 is against a June shipment, so I left it out.
+
+**Interim memo.** DM-6619 for $36,758.44 is deducted under clause 7.7.
+
+**Before you send it:**
+- **Amendment No. 2.** It was signed 14-Aug-26 and says it changes Schedule 7 for shipments from 1 July 2026. The workbook only notes the change to clause 4.1, so I've assumed clauses 7.1–7.7 as written already include it. Please check that against the signed amendment.
+- **Rounding.** I rounded only the per-piece adjustment, as clause 7.2 says, and not the quarter index.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $77,584.70
+Less interim memo: $36,758.44
+Balance to bill: $40,826.26

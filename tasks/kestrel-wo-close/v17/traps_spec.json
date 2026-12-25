@@ -1,0 +1,220 @@
+{
+"rows": [
+{
+"1": "Three Rheintal Profiltechnik lots (L-5383, L-5474, L-5541) are priced in euros per kg. The euro shows only in the cell number format of the Unit price and Line value cells, deep in a 619-line GRN log where every other price is in dollars. They are converted at the FX tab rate for the month received (Sep 1.1745, Oct 1.1612).",
+"2": "Takes the euro prices as dollars: WO-26411 total $30,000.68 and WO-26429 $32,040.65 instead of $32,466.65 and $34,158.38.",
+"3": "GRN log!L285",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Entered the three Rheintal lots at their EUR prices with a euro number format on Unit price and Line value; every other money cell uses one plain dollar format."
+},
+{
+"1": "Ohio Valley Extrusions' signed letter of 25 Aug 2026 is an uncaptioned picture on the Supplier master tab. It adds an 8% surcharge to all extruded profile shipped on or after 15 Sep 2026, including earlier orders. The GRN log carries only the PO price. Lots despatched 12 and 13 Sep but received 16 Sep are not surcharged.",
+"2": "Values OVE profile at the PO price: WO-26408 total $33,949.75 instead of $35,746.30; or surcharges by received date: WO-26402 $31,144.75 instead of $29,487.89.",
+"3": "Supplier master!I2",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Put the surcharge only in a scanned supplier letter embedded as a picture beside the supplier rows, with nothing pointing to it; set three OVE lots to despatch 12-13 Sep and arrive 16 Sep."
+},
+{
+"1": "Cost per frame is the order's actual cost divided by the frames booked into finished goods (FG receipts), not the order quantity. Saw and assembly losses of 3-7% leave fewer good frames than ordered. Nothing in the file names yield or scrap.",
+"2": "Divides by order quantity: WO-26411 $216.44 per frame instead of $230.26; every order's cost per frame is understated.",
+"3": "FG receipts!E2, WO register!D11",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Booked good frames only in the FG receipts log; the WO register shows the larger order quantity."
+},
+{
+"1": "Profile is priced per kg and issued in metres. The Issues tab converts with the Weight column of the Profile weights table, which its own formulas use. P-3020's weight is entered as 0.613 lb/ft with no unit label. Its bar weight of 5.928 kg over a 6.5 m bar gives 0.912 kg/m, exactly 1.488 times the table entry. For the other three profiles the two columns agree.",
+"2": "Uses 0.613 kg/m for P-3020: WO-26408 total $32,631.39 instead of $35,746.30; every order with sash profile understated by about $2,500-3,200.",
+"3": "Profile weights!C5",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Entered P-3020's weight from the die drawing in lb/ft without converting or labelling it, beside a bar-weight column in kg that the other rows agree with."
+},
+{
+"1": "Issue MI-88460 (120 m of P-3010 from OVE lot L-5435) is booked to WO-26471 on 08-Oct-26. Nothing on the Issues tab looks wrong: WO-26471 is a released KF-450 order that uses P-3010. Only the pick list shows it: WO-26417's pick line for lot L-5435 and 120 m carries issue ref MI-88460, and WO-26471 has no pick line for it. Without it, WO-26417's P-3010 usage is about 8% below its bill of materials; with it, usage is in line with the other KF-300 orders. The digits were transposed, so the issue belongs to WO-26417.",
+"2": "Leaves the 120 m on WO-26471: WO-26417 total $35,473.73 instead of $36,402.08.",
+"3": "Issues to WO!C362, Pick lists!F363",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one issue to WO-26471 instead of WO-26417 (transposed digits) after WO-26471 was released, so the row looks normal; WO-26417's pick line keeps the issue reference."
+},
+{
+"1": "Buckeye Powder Coat invoice BPC-24117 is itemised to WO-26423 ($1,098.00, 180 frames) and WO-26436 ($1,455.00, 300 frames), and re-posted on WO-26423 as one $2,553.00 line for 480 frames under the same invoice number. AP remittances show BPC-24117 paid once at $2,553.00, so that line is a duplicate.",
+"2": "Keeps the re-posted line: WO-26423 total $22,605.53 instead of $20,052.53.",
+"3": "Outside finishing!E24, AP remittances!E51",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Posted the invoice total as an extra coating line on WO-26423 under the same invoice number as its itemised lines, among many genuine multi-line invoices."
+},
+{
+"1": "The shop-floor Quality log, kept by QA outside the ERP, records on 27-Oct-26 that 12 WO-26436 frames failed final audit after being booked into finished goods. They were scrapped, and the FG reversal had not yet been raised in the ERP. WO-26436 has 276 good frames, not the 288 in FG receipts. It is one entry among about 90 routine inspection lines.",
+"2": "Counts the 288 FG receipts: WO-26436 $114.79 per good frame instead of $119.78.",
+"3": "Quality log!D74",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Recorded the post-booking scrap only in the QA team's own inspection log, among routine pass and rework entries, with the ERP reversal still pending."
+},
+{
+"1": "Buckeye invoice BPC-24112 has a coating line for KF-720 x 81 frames ($494.10) coded to WO-26411, which is a KF-600 order and already carries its own KF-600 coating line. The KF-720 order WO-26432 has no coating charge at all. The line belongs to WO-26432 and is not part of WO-26411's cost.",
+"2": "Keeps the line on WO-26411: total $32,960.75 instead of $32,466.65.",
+"3": "Outside finishing!D21",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Coded one KF-720 coating line to a KF-600 order (WO-26411 instead of WO-26432), leaving the KF-720 order with no coating charge."
+},
+{
+"1": "FG receipt FGR-31437 books 24 KF-300 frames under WO-26408, a KF-450 order. The receipt's product does not match the order, and with it WO-26408's receipts (329) would exceed its order quantity of 320. The frames belong to a KF-300 order, so WO-26408 has 305 good frames.",
+"2": "Counts the receipt: WO-26408 $108.65 per good frame instead of $117.20.",
+"3": "FG receipts!D39",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one KF-300 FG receipt under the KF-450 order WO-26408, so that order's receipts exceed its order quantity."
+},
+{
+"1": "Ohio Valley's one-off $2,400.00 charge for a new P-3040 extrusion die (OV-4490) was received as a GRN line (L-5430) and issued to WO-26411, the first KF-600 order after the die was cut. A die is tooling used for every later order, not material consumed by one, so it is kept out of the order's material cost. The Item master types TL-4490 as 'Tooling'; every item issued to orders as material is typed 'Direct material'.",
+"2": "Charges the die to the order: WO-26411 total $34,977.05 instead of $32,466.65.",
+"3": "Issues to WO!D293, GRN log!I332",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Received the die charge through the GRN log and issued it to the first order like material, with the class of the supplier's profile."
+},
+{
+"1": "On 22-Oct the Quality log records 6 WO-26429 frames pulled back from the FG store for a bead gap, re-beaded and re-booked. FG receipts show those 6 frames received again on 23-Oct with no reversal of the first booking. A re-booked frame is not new output, so WO-26429 has 152 good frames, not 158. Nothing in the file states this, and the routine rework entries on other orders do not affect the count.",
+"2": "Counts the re-booked frames: WO-26429 $216.19 per good frame instead of $224.73.",
+"3": "FG receipts!E82, Quality log!G58",
+"4": {
+"sel": "aggregation"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Re-booked six reworked frames as a fresh FG receipt without reversing the original booking, and logged the pull-back only as a routine rework line in the QA log."
+},
+{
+"1": "Issue MI-88530 (P-3060 from Lakeshore lot L-5489, WO-26444) is posted as 630.5 m. The pick line with that issue ref shows 603.5 m issued: the tens and units were transposed when it was keyed. The lot was used up, and with the posted figure the issues from it exceed the metres received. Nothing on the Issues tab looks wrong; it only shows when the issues are checked against the pick lists or the lot balance.",
+"2": "Uses the posted 630.5 m: WO-26444 total $22,362.24 instead of $22,212.21.",
+"3": "Pick lists!E570",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one WO-26444 issue quantity with two digits swapped, kept the true quantity on its pick line, and sized the lot so the posted figure overdraws it."
+},
+{
+"1": "Issue MI-88283 (479.4 m of GB-12 from lot L-5283, WO-26402, 17-Sep-26) repeats the issue of the day before: same order, item, lot and quantity under a new issue number. No pick line carries MI-88283, and with it the issues from the lot exceed what was received. It was keyed twice, so it is left out.",
+"2": "Keeps both postings: WO-26402 total $29,910.48 instead of $29,487.89.",
+"3": "Issues to WO!A185",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Re-keyed one WO-26402 seal issue the next day under a new issue number, with no pick line, and sized the lot so the double posting overdraws it."
+},
+{
+"1": "Issue MI-88519 (239.4 m of GB-12 from lot L-5445, 12-Oct-26) is posted to WO-26432. Its pick line, with the same issue ref, is on WO-26423's pick list. Both are KF-720 orders and WO-26432 was already released, so the row looks normal. The order number's digits were transposed, so the issue belongs to WO-26423.",
+"2": "Leaves it on WO-26432: WO-26423 total $19,841.50 instead of $20,052.53.",
+"3": "Pick lists!A410",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one WO-26423 bead issue to WO-26432 (transposed digits, same product), leaving the pick line on WO-26423."
+},
+{
+"1": "Issue MI-88414 (536.2 m of P-3060, WO-26408) is posted against LSA lot L-5350. Its pick line shows lot L-5381 (Ohio Valley, despatched after 15 Sep, so surcharged), which is the lot actually picked. Both lots had enough stock, so neither balance looks wrong. Costed at the posted lot, the issue misses the surcharge and the price difference.",
+"2": "Costs it at the posted lot: WO-26408 total $35,575.55 instead of $35,746.30.",
+"3": "Pick lists!C281",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Posted one WO-26408 profile issue against a cheaper lot of the same item that was sitting in stores; the pick line keeps the lot actually picked."
+},
+{
+"1": "Issue MI-88587 (60.0 m of P-3010 from Rheintal lot L-5383, 15-Oct-26) is posted to WO-26441. Its pick line, with the same issue ref, is on WO-26411's pick list. Both are KF-600 orders and WO-26441 was already released, so the row looks normal. The order number was mis-keyed (1 as 4). Without it, WO-26411's P-3010 usage is about 4% below its bill of materials; with it, usage is in line. The issue belongs to WO-26411 and is in euros like the rest of the lot.",
+"2": "Leaves it on WO-26441: WO-26411 total $31,947.39 instead of $32,466.65.",
+"3": "Pick lists!A307",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Split 60 m off a WO-26411 profile issue as its own posting and keyed it to WO-26441 (same product), leaving the pick line on WO-26411."
+},
+{
+"1": "The Burden rates table shows domestic profile at 4.0%, and the Issues tab's VLOOKUP uses it. A cell comment on that rate (M. Torres, 21-Oct-26) records that the controller approved 4.6% for domestic profile issued from 01-Sep-26 (memo FM-26-114) and that the table has not been updated yet. Every domestic profile issue in the eight orders is dated after 1 September, so all of them carry 4.6%.",
+"2": "Uses the 4.0% in the table: WO-26444 $117.04 per good frame instead of $117.52; WO-26402 total $29,369.09 instead of $29,487.89.",
+"3": "Burden rates!B5",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Left the old 4.0% in the burden table and the Issues formulas, with the approved 4.6% only in a reviewer's cell comment on the rate."
+},
+{
+"1": "Two Ohio Valley lots (L-5506, L-5510) show a supplier despatch date of 10-Sep-26, before the 15-Sep surcharge date. The dates are impossible: each lot's PO is dated after its shown despatch (L-5506 PO 16-Sep-26, shown 10-Sep-26; L-5510 PO 11-Sep-26, shown 10-Sep-26), and the shown dates imply 30-31 day transits for a supplier whose other lots arrive in 2-4 days. Despatch dates are loaded from supplier shipping notices; day and month were swapped when the notice dates were loaded. The lots were despatched 09-Oct-26 and carry the 8% surcharge.",
+"2": "Takes the shown dates and leaves the lots unsurcharged: WO-26402 total $29,487.89 instead of $29,487.89; WO-26408 total $35,746.30 instead of $35,746.30; WO-26411 total $32,408.99 instead of $32,466.65; WO-26417 total $36,318.44 instead of $36,402.08; WO-26423 total $19,401.54 instead of $20,052.53; WO-26429 total $34,116.55 instead of $34,158.38; WO-26436 total $32,992.97 instead of $33,058.51; WO-26444 total $22,212.21 instead of $22,212.21.",
+"3": "GRN log!G408",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Loaded two Ohio Valley despatch dates with day and month swapped (09-Oct read as 10-Sep), on lots that feed five closed orders, so they look like pre-surcharge shipments; PO dates and transit times contradict them."
+}
+]
+}

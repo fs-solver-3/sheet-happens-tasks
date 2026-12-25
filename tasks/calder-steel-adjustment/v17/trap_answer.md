@@ -1,0 +1,13 @@
+Applied the 6% limit in clause 7.4, took the Q2 average from the Index tab's own block (feed dates April-June), and every Norvane line shipped and invoiced in Q3, net of Q3 returns.
+
+Customer part | Pieces | Adjustment per piece | Adjustment amount
+NS-44120 | 43,850 | $0.4452 | $19,522.02
+NS-44121 | 42,250 | $0.4452 | $18,809.70
+NS-45310 | 40,400 | $0.3576 | $14,447.04
+NS-46602 | 16,350 | $0.7110 | $11,624.85
+NS-47015 | 66,250 | $0.3421 | $22,664.13
+NS-48230 | 22,000 | $0.2320 | $5,104.00
+
+Total Q3 2026 steel adjustment: $92,171.74
+Less interim memo DM-6619: $36,758.44
+Balance to bill: $55,413.30

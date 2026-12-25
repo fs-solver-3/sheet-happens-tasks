@@ -1,0 +1,25 @@
+{
+ "criteria": [
+  "The turbine table shows WTG02's Contractor hours as 281.13 and no other figure for it.",
+  "The turbine table shows WTG02's Availability (%) as 96.75 and no other figure for it.",
+  "The turbine table shows WTG08's Contractor hours as 273.20 and no other figure for it.",
+  "The turbine table shows WTG08's Availability (%) as 96.84 and no other figure for it.",
+  "The turbine table shows WTG03's Contractor hours as 356.03 and no other figure for it.",
+  "The turbine table shows WTG03's Excused hours as 115.13 and no other figure for it.",
+  "The turbine table shows WTG03's Availability (%) as 95.88 and no other figure for it.",
+  "The turbine table shows WTG09's Contractor hours as 355.75 and no other figure for it.",
+  "The turbine table shows WTG09's Availability (%) as 95.89 and no other figure for it.",
+  "The turbine table shows WTG07's Contractor hours as 237.03 and no other figure for it.",
+  "The turbine table shows WTG07's Availability (%) as 97.25 and no other figure for it.",
+  "The turbine table shows WTG05's Contractor hours as 349.72 and no other figure for it.",
+  "The turbine table shows WTG05's Availability (%) as 95.96 and no other figure for it.",
+  "The turbine table shows WTG04's Contractor hours as 299.12 and no other figure for it.",
+  "The turbine table shows WTG04's Excused hours as 124.15 and no other figure for it.",
+  "The turbine table shows WTG04's Availability (%) as 96.54 and no other figure for it.",
+  "The turbine table shows WTG06's Contractor hours as 317.85 and no other figure for it.",
+  "The turbine table shows WTG06's Availability (%) as 96.30 and no other figure for it.",
+  "The turbine table shows WTG01's Availability (%) as 96.37 and no other figure for it.",
+  "The turbine table shows WTG10's Availability (%) as 96.45 and no other figure for it.",
+  "The final line shows availability LDs for the availability shortfall as GBP 27,424.66 and no other figure for them."
+ ]
+}

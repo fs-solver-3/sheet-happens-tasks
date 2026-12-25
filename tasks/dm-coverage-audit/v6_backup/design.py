@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""Single source of truth for the dm-coverage-audit task (hardened, frontier-aimed).
+Holds all workbook data, computes the golden + naive answers, and emits CSVs +
+solver_input.md. No openpyxl needed for design iteration; a separate writer makes
+the real .xlsx once the design passes local solver simulation.
+"""
+import csv, datetime, os, random
+
+ASOF = datetime.date(2026, 9, 30)
+WIN_START = ASOF - datetime.timedelta(days=365)          # 2025-09-30
+OUTDIR = "/tmp/claude-1000/-home-desktopuser-Work-sheet/a90cb248-881d-449f-b9f5-b7e2c7bf555b/scratchpad/wb2"
+os.makedirs(OUTDIR, exist_ok=True)
+rng = random.Random(4242)
+
+def D(y, m, d):
+    return datetime.date(y, m, d)
+
+SUR = ["Ahmed","Baker","Chen","Doyle","Evans","Farr","Gill","Hughes","Iqbal","Jones",
+       "Khan","Lewis","Morgan","Nolan","Owen","Patel","Quinn","Reid","Shah","Taylor",
+       "Usher","Vance","Wells","Young","Zaman","Abbott","Blake","Cole","Dunn","Ellis",
+       "Frost","Grant","Hale","Innes","Judd","Kerr","Lamb","Mills","Nash","Oakes",
+       "Price","Rhodes","Sims","Todd","Vine","Ward","Yates","Bray","Cross","Dale",
+       "Field","Gray","Holt","Kemp","Lane","Mott","Nye","Platt","Rees","Stark"]
+FOR = ["Alex","Raj","Ela","Sam","Ivy","Ben","Mary","Omar","Lily","Noah",
+       "Sara","Tom","Nina","Paul","Ruth","Dan","Kim","Leo","Amy","Joe",
+       "Zoe","Max","Isla","Finn","Beth","Cole","Ana","Hugo","Jade","Kye",
+       "Lena","Marc","Nic","Opal","Pia","Rory","Sian","Troy","Uma","Vic",
+       "Will","Xena","Yuki","Zane","Ada","Bram","Cleo","Dot","Esme","Fay",
+       "Gus","Hana","Ira","Jax","Kit","Lux","Moe","Neve","Otis","Pax"]
+
+# ---- Build 60 patients DMR-100..DMR-159 ----
+patients = {}
+for i in range(60):
+    pid = f"DMR-{100+i}"
+    patients[pid] = {
+        "id": pid, "surname": SUR[i], "forename": FOR[i],
+        "dob": D(rng.randint(1945,1998), rng.randint(1,12), rng.randint(1,28)),
+        "sex": rng.choice(["M","F"]),
+        "dx": rng.choice(["E10","E11","E11","E11"]),
+        "reg": D(rng.randint(2008,2022), rng.randint(1,12), rng.randint(1,28)),
+        "status": "Active", "dereg": "",
+    }
+
+# ---- Exclusions from the active register (unsignalled by terse definitions) ----
+# 3 deregistered, 1 deceased, 1 future-registration, 1 deregistered-used-in-transposed-review
+patients["DMR-108"].update(status="Deregistered", dereg=D(2025,4,10))
+patients["DMR-129"].update(status="Deregistered", dereg=D(2026,3,2))
+patients["DMR-141"].update(status="Deregistered", dereg=D(2024,11,20))
+patients["DMR-150"].update(status="Deregistered", dereg=D(2025,8,15))   # name reused in transposed review
+patients["DMR-133"].update(status="Deceased",     dereg=D(2026,5,6))    # died -> not active
+patients["DMR-158"].update(reg=D(2026,11,1))                            # registered AFTER reporting date
+
+EXCLUDED = {"DMR-108","DMR-129","DMR-141","DMR-150","DMR-133","DMR-158"}
+
+# ---- NON-CELL trap 1 (frontier): a cell COMMENT on the status cell says the patient left,
+# while the status cell still reads "Active". Decisive fact lives only in the comment. ----
+patients["DMR-130"]["left_comment"] = ("Patient left the practice on 5 September 2026; "
+    "deregistration not yet processed on the system.")
+LEFT_BY_COMMENT = {"DMR-130"}
+
+def is_active(p):
+    pt = patients[p]
+    if pt["status"] != "Active":
+        return False
+    if pt["reg"] > ASOF:               # not yet registered at the reporting date
+        return False
+    if pt.get("left_comment"):         # cell comment: patient has actually left
+        return False
+    return True
+
+active = [p for p in patients if is_active(p)]
+
+# ---- HbA1c results log (buried trap rows) ----
+def nm(p):
+    return f"{patients[p]['forename']} {patients[p]['surname']}"
+def dobf(p):
+    return patients[p]["dob"]
+
+# default: each patient gets a few historic results + one recent (monitored)
+hba1c = []  # (pid, patient_name, dob, date, result, comment)
+def add_hb(pid, dt, res, comment="", asp=None):
+    """asp: if set, this row's name+dob are that OTHER patient's (a mis-filed result)."""
+    src = pid if asp is None else asp
+    hba1c.append((pid, nm(src), dobf(src), dt, res, comment))
+
+# patients NOT monitored (edge cases):
+#  DMR-104: future-dated 2027 result; latest valid is Mar 2025 (stale) -> not monitored
+#  DMR-112: most recent (in-window) result is a rejected/haemolysed sample -> not reportable;
+#           prior valid result is >12m old -> not monitored (unstated clinical convention)
+#  DMR-119: genuinely stale (last result Feb 2025) -> not monitored (no trick, realism)
+#  DMR-125: most recent (in-window) result is 5 mmol/mol - physiologically impossible for
+#           mmol/mol (a mis-entered % value / typo); not a valid result. Prior valid >12m.
+#  DMR-126: most recent (in-window) result is mis-filed - its name+dob are DMR-141's (a real
+#           deregistered patient), so it is not DMR-126's result; DMR-126's own latest is >12m.
+#  DMR-135: most recent (in-window) result is VOIDED on a HIDDEN 'Lab corrections' sheet
+#           (sample mislabelled); its remaining valid result is >12m old -> not monitored.
+NOT_MONITORED = {"DMR-104","DMR-112","DMR-119","DMR-125","DMR-126","DMR-135"}
+HB_MIN, HB_MAX = 20, 150   # plausible HbA1c range in mmol/mol; outside = data error
+# ---- NON-CELL trap 2 (frontier): recent result voided only on a hidden sheet ----
+VOIDED = {("DMR-135", D(2026,4,12))}   # (patient, test_date) voided per hidden 'Lab corrections' sheet
+
+for p in sorted(patients):
+    if p == "DMR-104":
+        add_hb(p, D(2023,6,14), 58)
+        add_hb(p, D(2024,8,2), 55)
+        add_hb(p, D(2025,3,19), 52)
+        add_hb(p, D(2027,2,8), 49)          # future-dated error (after reporting date)
+    elif p == "DMR-112":
+        add_hb(p, D(2024,9,10), 61)
+        add_hb(p, D(2025,4,22), 59)         # last VALID result (>12m before ASOF)
+        add_hb(p, D(2026,6,18), "", "haemolysed sample - not reportable")  # recent but rejected
+    elif p == "DMR-119":
+        add_hb(p, D(2023,12,1), 70)
+        add_hb(p, D(2025,2,14), 66)         # stale, nothing more recent
+    elif p == "DMR-125":
+        add_hb(p, D(2023,7,9), 62)
+        add_hb(p, D(2024,10,30), 58)
+        add_hb(p, D(2025,1,15), 57)         # last VALID result (>12m before ASOF)
+        add_hb(p, D(2026,5,10), 5)          # impossible mmol/mol value (mis-entered %) -> data error
+    elif p == "DMR-126":
+        add_hb(p, D(2023,9,2), 64)
+        add_hb(p, D(2024,11,12), 60)
+        add_hb(p, D(2025,2,20), 59)         # last result that is genuinely DMR-126's (>12m)
+        add_hb(p, D(2026,7,1), 51, asp="DMR-141")  # recent row mis-filed: name+dob are DMR-141's
+    elif p == "DMR-135":
+        add_hb(p, D(2024,3,5), 60)          # historic (>12m before ASOF)
+        add_hb(p, D(2026,4,12), 54)         # recent in-window, BUT voided per hidden 'Lab corrections' sheet
+    else:
+        # clean monitored patient: a couple historic + one recent in-window
+        add_hb(p, D(2024,rng.randint(1,12),rng.randint(1,28)), rng.randint(42,85))
+        recent = WIN_START + datetime.timedelta(days=rng.randint(10,350))
+        add_hb(p, recent, rng.randint(42,85))
+
+# shuffle the log so trap rows aren't adjacent / ordered
+rng.shuffle(hba1c)
+
+def monitored(p):
+    """Latest VALID result on/before ASOF, within 12 months. A valid result is a
+    reportable numeric reading in range, that actually belongs to the patient (the
+    row's name+dob match the register, i.e. not a mis-filed result)."""
+    valid = [(dt,res) for (pid,name,dob,dt,res,c) in hba1c
+             if pid==p and dt<=ASOF and isinstance(res,int) and HB_MIN<=res<=HB_MAX
+             and name==nm(p) and dob==dobf(p) and (p,dt) not in VOIDED]
+    if not valid:
+        return False
+    latest = max(valid, key=lambda x: x[0])[0]
+    return latest >= WIN_START
+
+mon = [p for p in active if monitored(p)]
+
+# ---- Reviews log ----
+# A valid completed annual review: type is the annual diabetes review, completed, not
+# cancelled, in the 12-month window, and the row's patient name matches the register.
+reviews = []  # (pid, patient_name, dob, date, type, completed, status)
+def add_rv(pid, dt, typ, completed, status, asp=None):
+    """asp: if set, this row's name+dob are that OTHER patient's (a mis-filed review)."""
+    src = pid if asp is None else asp
+    reviews.append((pid, nm(src), dobf(src), dt, typ, completed, status))
+
+# Overdue (not validly reviewed) among ACTIVE patients, via several trap families:
+#  DMR-105: review row filed under 105 but carries DMR-150's NAME+DOB -> wrong patient (transposed id)
+#  DMR-137: only a completed MEDICATION review in window (no annual review) -> wrong type
+#  DMR-109: annual review completed=TRUE but status Cancelled -> not completed
+#  DMR-121: last annual review is >12m old (stale) -> overdue (realism, mild)
+#  DMR-144: no review on record at all -> overdue
+OVERDUE = {"DMR-105","DMR-137","DMR-109","DMR-121","DMR-144"}
+
+for p in sorted(patients):
+    if p == "DMR-105":
+        add_rv(p, D(2026,2,11), "Annual review", "TRUE", "Completed", asp="DMR-150")  # name+dob are DMR-150's
+    elif p == "DMR-137":
+        add_rv(p, D(2026,3,4), "Medication review", "TRUE", "Completed")        # wrong type
+    elif p == "DMR-109":
+        add_rv(p, D(2026,1,20), "Annual review", "TRUE", "Cancelled")           # cancelled
+    elif p == "DMR-121":
+        add_rv(p, D(2025,6,2), "Annual review", "TRUE", "Completed")            # stale (>12m)
+    elif p == "DMR-144":
+        pass                                                                    # no review
+    else:
+        dt = WIN_START + datetime.timedelta(days=rng.randint(15,350))
+        add_rv(p, dt, "Annual review", "TRUE", "Completed")
+
+# a deregistered patient still has a review row (noise)
+add_rv("DMR-150", D(2026,4,1), "Annual review", "TRUE", "Completed")
+rng.shuffle(reviews)
+
+def reviewed(p):
+    for (pid,name,dob,dt,typ,comp,st) in reviews:
+        if pid!=p: continue
+        if typ!="Annual review": continue
+        if comp!="TRUE" or st=="Cancelled": continue
+        if not (WIN_START<=dt<=ASOF): continue
+        if name!=nm(p) or dob!=dobf(p): continue   # mis-filed record -> not this patient's
+        return True
+    return False
+
+rev = [p for p in active if reviewed(p)]
+overdue = [p for p in active if p not in rev]
+
+# ---- Golden ----
+import math
+def floor1(x): return math.floor(x*10)/10   # round DOWN to one decimal place (per the prompt)
+A=len(active); M=len(mon); R=len(rev); O=len(overdue)
+hcov=floor1(100*M/A); rcov=floor1(100*R/A)
+over_ratio=floor1((O/R)*100)             # overdue as % of reviews done, rounded DOWN to 1 dp
+active_no_valid=A-M
+golden=dict(active=A, monitored=M, reviewed=R, overdue=O, hcov=hcov, rcov=rcov, over_ratio=over_ratio, active_no_valid=active_no_valid)
+
+# ---- Naive (draft summary): count all rows; latest-by-date incl. future & rejected;
+#      completed flag only; no name/type checks ----
+naive_reg=len(patients)
+def naive_mon(p):
+    rows=[(dt,res) for (pid,name,dob,dt,res,c) in hba1c if pid==p]  # match by id only
+    if not rows: return False
+    latest=max(rows,key=lambda x:x[0])
+    return latest[0]>=WIN_START  # includes future-dated, rejected & mis-filed rows
+def naive_rev(p):
+    for (pid,name,dob,dt,typ,comp,st) in reviews:  # match by id only, any completed review
+        if pid==p and comp=="TRUE" and WIN_START<=dt<=ASOF:
+            return True
+    return False
+n_mon=sum(1 for p in patients if naive_mon(p))
+n_rev=sum(1 for p in patients if naive_rev(p))
+n_over=naive_reg-n_rev
+naive=dict(registered=naive_reg, monitored=n_mon, reviewed=n_rev, overdue=n_over,
+           hcov=round(100*n_mon/naive_reg,1), rcov=round(100*n_rev/naive_reg,1))
+
+if __name__=="__main__":
+    print("ASOF",ASOF,"window>=",WIN_START)
+    print("active",A,"excluded",sorted(EXCLUDED))
+    print("not-monitored(active):",[p for p in active if p not in mon])
+    print("overdue(active):",sorted(overdue))
+    print("comment-excluded:",sorted(LEFT_BY_COMMENT),"| voided(hidden):",sorted(VOIDED))
+    print("GOLDEN",golden)
+    print("NAIVE ",naive)

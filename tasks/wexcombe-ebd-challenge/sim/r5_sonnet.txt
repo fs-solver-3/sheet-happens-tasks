@@ -1,0 +1,22 @@
+HRG | Validated excess bed days | Validated amount
+EA14Z | 5 | £2,025.00
+FF31B | 7 | £2,072.00
+HC04B | 6 | £2,010.00
+HN12A | 11 | £4,022.70
+HN13B | 3 | £1,021.20
+HN14C | 7 | £2,318.40
+HN22B | 5 | £1,736.50
+HN24C | 3 | £945.30
+LB40C | 4 | £1,084.00
+MA08B | 3 | £786.00
+
+Total validated EBD amount: £18,021.10
+Challenge amount: £14,981.10
+
+Method: Trust invoiced £33,002.20 (101 excess days) on the EBD schedule. I rebuilt each spell under contract clauses 5.1-5.5:
+- Eligibility (5.1): used the ICB practice list, not the schedule's Commissioner column. 2 spells with excess days (WX2605543, WX2605787) are registered to North Avonmere ICB practices, so removed.
+- Length of stay (5.2): changes of calendar day less adult critical care days, matched from the ACP extract. I matched on NHS number because 4 ACP rows carry the wrong spell ID (e.g. WX2604190 / WX2605714 point at different patients from their NHS numbers; WX2604446 and WX2605719 aren't on the schedule). If you matched on spell ID instead, WX2604190 and WX2605714 would lose 2 excess days each and the total would be lower - please confirm with the trust's ACP team.
+- Trim point (5.3): spell HRG (not the HRG column - 3 spells differ: WX2604182, WX2605402, WX2605731), with minimum 5 days (trust used the raw tariff trim point, which is lower for several HRGs).
+- Price (5.4/5.5): tariff EBD price x local price factor (1.15 for HN chapter).
+- Medically fit for discharge letter dated 14/10/2026 (picture on Challenges sheet, agreed outcome to apply to this invoice, clause 5.6): LoS ends at MFFD for WX2604859 (04/09), WX2605848 (21/09), WX2606064 (26/09).
+- Caveat: CV-07 (27/08/2026) varies Schedule 3 local prices for discharges from 1 Sept 2026, but its terms are not in the workbook, so I applied the Tariff tab prices; check CV-07 doesn't change them.

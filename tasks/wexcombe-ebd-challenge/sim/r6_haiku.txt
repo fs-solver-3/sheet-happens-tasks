@@ -1,0 +1,30 @@
+Wexcombe month 6 (September 2026) elective EBD validation - contract HTICB-WHT-2627
+
+HRG    | Validated excess bed days | Validated amount
+EA14Z  | 5                         | £2,025.00
+FF31B  | 7                         | £2,072.00
+HC04B  | 6                         | £2,010.00
+HN12A  | 11                        | £4,022.70
+HN13B  | 3                         | £1,021.20
+HN14C  | 7                         | £2,318.40
+HN22B  | 5                         | £1,736.50
+HN24C  | 3                         | £945.30
+LB40C  | 4                         | £1,084.00
+MA08B  | 3                         | £786.00
+Total  | 54                        | £18,021.10
+
+Total validated EBD amount: £18,021.10
+Challenge amount: £14,981.10 (invoiced EBDs £33,002.20 less validated £18,021.10)
+
+Method:
+- Starting point: the trust's EBD schedule (295 spells) reproduces the invoiced £33,002.20 and 101 excess days when trims and LoS are taken as the trust has them.
+- Eligibility (5.1): 7 spells with practices in North Avonmere ICB are excluded (trust billed 8 days / £2,880.40 on them, so they are part of the challenge).
+- Length of stay (5.2): changes of calendar day from admission to discharge, less adult critical care days from the ACP extract. ACP periods are matched on NHS number, clipped to the spell dates. Four ACP rows carry a spell ID that belongs to a different patient's NHS number (WX2604190, WX2605714) or a spell ID not on the schedule (WX2604446, WX2605719). Matching on NHS number credits the days to WX2604139, WX2605221, WX2604464 and WX2605791 instead. If the trust instead intends spell-ID matching, validated becomes £17,859.30.
+- Discharge date overridden by the agreed data challenge outcome WHT/CON/DC/2026-06 (contract 5.6) for WX2604859, WX2605848 and WX2606064 (medically fit for discharge dates 04/09, 21/09 and 26/09).
+- Trim point (5.3): the tariff trim for the spell HRG, subject to a minimum of 5 days. The trust's schedule uses the raw trim, so several HRGs (e.g. EA14Z, HN14C, HN13B, HN24C, MA08B, LB40C) are lifted to 5 days.
+- HRG (5.3, 5.4, 5.5): the spell HRG is used, not the schedule's "HRG" column, for three HN spells where they differ (WX2604182, WX2605402, WX2605731). This is a re-grouping, not a coding change; no coding query changed any HRG. Note WX2605402 validates at £1,656.00 against £1,021.20 invoiced on that spell, so it is an under-claim by the trust; decide whether to pay above the invoice or ask for a corrected line.
+- Price (5.4, 5.5): tariff EBD unit price x local price factor (1.15 for HN chapter, 1.00 otherwise), amounts rounded to the penny.
+
+Points to check before signing off:
+- CV-07 (signed 27/08/2026) varies Schedule 3 local prices for discharges from 01/09/2026. The variation text is not in the workbook. I used the Tariff tab factors, which match how the month 5 EBDs were paid (1.15 on HN). Please confirm against CV-07.
+- Not part of this invoice: the month 5 schedule paid 21 spells with excess days where the trim used was below the 5-day minimum (contract 5.3). Worth a separate check.

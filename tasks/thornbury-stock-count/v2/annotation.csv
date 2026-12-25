@@ -1,0 +1,13 @@
+step,kind,location,detail
+1,lookup,Variance report!A5:A16,"The report lists 12 items; tag totals come from Count tags by SUMIFS, costs from Standard costs by VLOOKUP."
+2,lookup,"Goods-in dock log!B38, GRN postings!F41","HV-3120: 400 received 15:52 after freeze, posted 1 Dec; put through the receipt, difference 915 - 920 = -5."
+3,lookup,"VMI!B4, VMI!C12","BF-M10x40: 2,500 in VMI-02/03 are Kellan's; own 4,120 - 4,200 = -80."
+4,reasoning,"Count tags!A191, Count tags!A268","HC-5530: tags 2212 and 2297 are the same pallet (R14-03, lot L26-1184); 136 - 140 = -4."
+5,reasoning,"Count tags!D102, Bin master!D108","Tag 2112 is PV-4471 (bin and lot): PV-4417 -2, PV-4471 -1."
+6,lookup,"Count tags!I247, Item master!E90",GK-220: 15 boxes x 50 + 24 = 774; 774 - 780 = -6.
+7,reasoning,"Gatehouse log!F36, Plant 1 goods-in!E21",P2-900: 24 left on DN-P2-30417 at 17:20 and were received at Plant 1; book 88 - 24 = 64; 61 - 64 = -3.
+8,lookup,Tag control!I4,RC-07 recount of tag 2337: 108 replaces 120; 108 - 102 = +6.
+9,reasoning,"Count tags!F120, Gatehouse log!G21",P2-620: tag 2131 is 2 customer pumps in for repair (RMA-2611-04); own 29 - 30 = -1.
+10,lookup,Standard costs!C122; Standard costs!C319; Standard costs!C79,"Value HB-2210, SP-1045, FL-6630 at the live FY26 standards (38.40, 2.15, 64.75), not the struck re-cost rows."
+11,calculation,Standard costs!C5,"Adjustment GBP = quantity x standard cost per item, to the penny; net = -5,480.30."
+12,lookup,Approval policy!B4,"Write-off 5,480.30 is under GBP 15,000 and no item exceeds GBP 5,000: CFO sign-off not needed."

@@ -1,0 +1,19 @@
+# sign-in secrets
+token
+auth
+auth-old*
+auth.json
+auth_inject.json
+idtoken.txt
+.auth_backup_*/
+*.token
+.env*
+# browser profile / local tool state
+LocalState
+.claude/
+# caches and scratch
+__pycache__/
+*.pyc
+*.bak*
+*.tmp
+node_modules/

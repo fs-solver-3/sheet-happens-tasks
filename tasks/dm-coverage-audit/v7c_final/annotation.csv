@@ -1,0 +1,11 @@
+step,kind,location,detail
+1,lookup,Definitions!A3:B7,"Reporting date 30 Sep 2026; 12-month window 1 Oct 2025 to 30 Sep 2026; coverage denominator = active patients, rounded down to 1 dp per the request."
+2,calculation,Register!G2:I61,"Active = status Active and registered on/before 30 Sep 2026. Excludes 4 deregistered, 1 deceased and DMR-158 (registered 1 Nov 2026)."
+3,lookup,Register!H32,"Cell comment on DMR-130's status: left the practice 5 Sep 2026, so not active. Active = 53."
+4,lookup,HbA1c results!I2,"Scanned lab letter (picture) beside the log: analyser B results (sample number ending -B) for samples taken 1-31 Jul 2026 are withdrawn."
+5,lookup,Lab corrections!A4:D4,"Hidden sheet voids DMR-135's 12 Apr 2026 result."
+6,calculation,HbA1c results!A2:G136,"Latest valid result per active patient in the window: numeric, in range, reportable, name+dob match the register, not voided, not a withdrawn July -B sample, not a point-of-care (POC-) test taken after the analyser's 2 Jul 2026 calibration due date (Equipment!A11:G11, still marked In service). Two results show as percent via the cell number format (DMR-111 6.9%, DMR-143 7.6%): valid DCCT readings, so those patients are monitored. Not monitored: DMR-104, 112, 114, 119, 122, 125, 126, 135, 138, 147, 156. Monitored = 42."
+7,lookup,Reviews!A2:G61,"Completed annual review in the window, not cancelled, right type, name+dob match. Not reviewed: DMR-105 (DMR-150's demographics), 109, 121, 137, 144. Reviewed = 48; overdue = 5."
+8,calculation,coverage,"HbA1c 42/53 = 79.2%; review 48/53 = 90.5%; gap 11.3 pts; no valid HbA1c 11 > 5 overdue; 6 more needed to match."
+9,calculation,overlap,"Both 37; HbA1c only 5; review only 11; neither 0."
+10,lookup,Draft summary!A3:B9,"Draft figures are a naive count of every row; not used."

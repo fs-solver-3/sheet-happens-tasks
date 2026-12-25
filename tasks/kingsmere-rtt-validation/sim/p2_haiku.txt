@@ -1,0 +1,27 @@
+Validated RTT position, census 30/09/2026 (Kingsmere)
+
+Treatment function | Incomplete pathways | 52+ week waiters
+Trauma & Orthopaedics (110) | 168 | 15
+ENT (120) | 120 | 25
+Ophthalmology (130) | 149 | 16
+Urology (101) | 94 | 11
+Dermatology (330) | 109 | 12
+Cardiology (320) | 84 | 11
+Gynaecology (502) | 99 | 15
+General Surgery (100) | 115 | 8
+
+Total incomplete pathways: 938
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.6%
+
+Method:
+- Start from the PTL (948 rows), applying Access Policy 5.1-5.3, 6.3, 6.5, 7.2.
+- Removed 3 duplicate pathways (same patient, treatment function and clock start, one USER and one MIGRATION record): P538228, P986588, P600222.
+- Closed 7 pathways with a clock-stop outcome (30/34/35/36) dated on or before census. The outcome extract uses legacy L- IDs for these, so they were matched on NHS number plus treatment function, not pathway ID. Four further L- outcomes share an NHS number with a PTL pathway but a different treatment function; treated as different referrals and not applied. One outcome (P468548, code 30) is dated 03/10/2026, after census, so that pathway stays open.
+- Reset the clock to the rebooking-contact date for 14 pathways with a first-appointment DNA (policy 6.3), which moves them out of the 52-week band where applicable.
+- Waiting weeks = completed weeks from clock start to 30/09/2026.
+- 52+ excludes 8 patient-choice (PC) pathways, per 7.2; those 8 are IDs P405960, P662060, P728808, P495808, P476053, P987134, P384034, P977364 and should be shown in the separate PC note. PC pathways stay in the incomplete and under-18 counts.
+
+Open point before Board: the rebooking log has 35 patients contacted to rebook on or before census whose NHS number is not on the PTL and who have no outcome record. Under 6.3 they should have a running clock. If they are genuinely open, the position becomes 973 incomplete, 114 52+ week waiters and 55.9% under 18 weeks (one of them, contacted 01/10/2025, reaches 52 weeks exactly). The figures above exclude them because they cannot be verified against the open-pathway extract. Please check with the booking centre.
+
+For reference, the raw PTL count is 948 incomplete pathways, and the draft Board summary tab counts 948 without the corrections above.

@@ -1,0 +1,58 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Terms!B4:B10",
+"4": "PPA 4.2: reset price is the one the offtaker notifies; EUR->GBP 0.85; CFADS excludes non-cash items; covenant minimum 1.20x."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Tariff!B4:B15",
+"4": "Strike 52.00 Jan-Jun; table shows 53.04 Jul-Dec, which the Meter log VLOOKUPs."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Tariff!D2",
+"4": "Picture beside the table: offtaker's signed notice of 9 June 2026 sets 54.36/MWh from 1 July 2026; per PPA 4.2 it overrides the table."
+},
+{
+"1": "4",
+"2": "calculation",
+"3": "Meter log!C2:C366",
+"4": "Generation 109,109 MWh; revenue H1 2,774,200 at 52.00, H2 3,031,059 at 54.36 (Dec 717,715); total 5,805,259."
+},
+{
+"1": "5",
+"2": "lookup",
+"3": "Operating costs ledger!G228",
+"4": "G228 is the first of seven euro-formatted lines (G228, G257, G286, G405, G412, G489, G517), totalling EUR 67,250.00; translate at 0.85 (Terms!B6) to GBP 57,162.50."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Operating costs ledger!B54:G54",
+"4": "Non-cash JNL: insurance prepayment release GBP 12,600.00 (cash paid Dec 2025); exclude under Terms 9.1."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Operating costs ledger!B623:G624",
+"4": "Non-cash JNLs: spares write-down GBP 6,380.00 and T11 blade provision GBP 18,500.00; exclude. Bank-charge and card-spend JNLs are cash and stay."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "Operating costs ledger!F2:G624",
+"4": "By category: O&M 1,100,016, insurance 85,157, spares 639,069, administration 393,434; total 2,531,707 (summary tab shows 2,579,274)."
+},
+{
+"1": "9",
+"2": "calculation",
+"3": "Debt service!B2:B5",
+"4": "CFADS 3,273,553; debt service 2,714,550; DSCR 1.21x; covenant pass; headroom 0.01x."
+}
+]
+}

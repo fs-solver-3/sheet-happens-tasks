@@ -1,0 +1,41 @@
+{
+ "_comment": "v7: 30 lines. T8 three swapped grid stops (WTG05/09/10), 7 own lines + 2 shared; T1 strike 9; T10 3; T6 3; T9 2; easy 1 each (T2 shares WTG09 E/A with T8); LDs derived. catch_prob from v4-v6 runs.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 9,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 1,
+  "T4-overlap": 1,
+  "T5-service-allowance": 1,
+  "T6-local-time": 3,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 7,
+  "T9-wo-only-stop": 2,
+  "all": 1,
+  "T10-hidden-owner-requests": 3
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.03,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.35,
+  "T9-wo-only-stop": 0.5,
+  "T10-hidden-owner-requests": 0.95
+ }
+}

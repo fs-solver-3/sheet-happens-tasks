@@ -1,0 +1,58 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Contract notes!C8:C13",
+"4": "EBD rules: ICB practices only; LoS less critical care days; excess = LoS - trim (5-day minimum trim); EBD unit price; data challenge outcomes apply."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Contract notes!A12:C12, Contract notes!C16",
+"4": "Clause 5.5 (HN at 115%) is struck through; CV-07 varied local prices from 1 Sep 2026. The 1.15 factor on the Tariff tab no longer applies; HN paid at 100%."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "EBD schedule!A2:Q296",
+"4": "27 spells carry excess days across 10 HRGs; invoiced \u00a333,002.20 (Q298)."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Practices!A2:D47",
+"4": "Two charged spells' practices belong to North Avonmere ICB: WX2605543, WX2605787 - not payable."
+},
+{
+"1": "5",
+"2": "lookup",
+"3": "Critical care!A2:G124",
+"4": "Match periods to spells by NHS number and dates: WX2605330 2, WX2605379 4, WX2606057 2, WX2604464 2, WX2605791 2 days; rows keyed WX2605714, WX2604190 are other patients'."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Challenges!J4",
+"4": "Picture: agreed MFFD dates for WX2604859, WX2605848, WX2606064; LoS ends at MFFD."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "EBD schedule!J2:K296, Tariff!C4:E27",
+"4": "Trim points and EBD prices; HN14C (4) and LB40C (3) lifted to the 5-day minimum."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "EBD schedule!G2:J296",
+"4": "Per spell: LoS = calendar days from admission date to MFFD or discharge date (the cells hold date-times; count dates, as the trust's INT formula does), less critical care days; excess = max(0, LoS - trim)."
+},
+{
+"1": "9",
+"2": "calculation",
+"3": "Tariff!D4:D27",
+"4": "Validated amount per HRG = excess days x EBD price; total \u00a315,573.00; challenge \u00a333,002.20 - \u00a315,573.00 = \u00a317,429.20."
+}
+]
+}

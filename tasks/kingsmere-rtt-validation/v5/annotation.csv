@@ -1,0 +1,9 @@
+step,kind,location,detail
+1,lookup,Access policy!C5:C15,Counting rules: completed weeks to census; stop codes 30/32/34/35/36; ISP treatment stops the clock; DNA rebook restarts it; duplicates once.
+2,lookup,Access policy!A14:C14,Policy 7.2 (PC exclusion) is struck through - PC-flagged pathways count in the 52-week figure (9.1 explains struck text; 7.1 follows the national return).
+3,lookup,PTL!A2:J949,948 open pathways at census; Created by shows USER/MIGRATION; three migration duplicates.
+4,lookup,Outcomes!A2:H638,"Clock stops on or before census, matched on NHS number + treatment function (legacy L- IDs after the 1 July migration); four have swapped NHS digits and match on patient, function and clock start."
+5,lookup,"Outcomes!E468, Outcomes!E256",Comments: two legacy treatment outcomes keyed in error - pathways stay open.
+6,lookup,Validation!E2,Picture: signed sign-off - three pathways treated at Harlow Vale before census; clocks stopped.
+7,lookup,Rebooking log!A2:E56,"First-appointment DNAs: new clock start = rebooking contact date (matched on NHS number + treatment function); three had already attended (outcome 10), so 6.4 applies and the clock is unchanged."
+8,calculation,PTL!G2:H949,Per treatment function: incomplete pathways and 52+ week waiters; totals 933 and 121; under 18 weeks 531 / 933 = 56.9%.

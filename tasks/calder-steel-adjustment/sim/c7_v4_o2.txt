@@ -1,0 +1,31 @@
+I worked the claim from the workbook. The Q3 2026 total comes to **$77,737.62**. After taking off the interim memo, the balance to bill is **$40,979.18**.
+
+**How I got there**
+
+- **Quarter index: $1,030.3077 per ton.** Clause 7.3 uses the average of the Q2 2026 weekly prices. The workbook's feed still has the uncorrected prices for two May weeks. A MetalsWire correction notice is pasted as a picture on the Index tab: week ending 15 May goes from 1,112 to 1,058, and 22 May from 1,107 to 1,053. Clause 7.6 says to use the corrected figures. With the uncorrected figures the average would be about 1,038.62.
+- **Base and rounding:** the base is $844.15 (clause 7.1). Each part's adjustment is (index − base) / 2,000 × blank weight, rounded to four decimals.
+- **6% cap (clause 7.4):** the cap applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602. Their adjustment is limited to 6% of the piece price.
+- **Pieces counted (clause 7.5):** shipments to ship-to 4410 dated 1 July to 30 September, invoiced at the Appendix B price.
+  - I left out four shipments invoiced at $0.00, so not at the Appendix B price: ASN-58838, ASN-58968, ASN-59086 and ASN-59128 (1,450 pieces).
+  - Two shipments carry mistyped customer part numbers. ASN-58896 shows NS-48320 and ASN-59030 shows NS-47051. Their Calder part numbers and prices identify them as NS-48230 and NS-47015, so I counted them under those parts. The buyer will see the mistyped numbers on their own documents.
+- **Returns:** I deducted two returns against Q3 shipments: RMA-3316 (450 × NS-45310) and RMA-3318 (200 × NS-46602).
+  - RMA-3313 returns a June shipment, so it doesn't count against Q3.
+  - RMA-3321 returns an October shipment, so it also doesn't count.
+
+**Two things to check before the memo goes out**
+
+- **Amendment No. 2 (signed 14 Aug 2026) changes Schedule 7 for Q3 shipments, but its wording isn't in the workbook.** I used the clauses on the Contract terms tab, which says it was transcribed from the signed agreement and its amendments. Someone should check those clauses against the signed amendment.
+- **The interim memo doesn't match.** DM-6619 billed $36,758.44 for July shipments. Using my figures, July alone comes to $27,223.57. Clause 7.7 says to deduct whatever interim memo was actually issued, so I took off the full $36,758.44. Expect the buyer to ask why the interim was higher.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 57,150 | $0.3239 | $18,510.89 |
+| NS-48230 | 22,000 | $0.2197 | $4,833.40 |
+
+Total Q3 2026 steel adjustment: $77,737.62
+Less interim memo: $36,758.44
+Balance to bill: $40,979.18

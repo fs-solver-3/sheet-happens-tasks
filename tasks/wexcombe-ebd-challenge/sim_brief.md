@@ -1,0 +1,3 @@
+LOCAL TEST BRIEF ONLY - not the task prompt (the user writes prompt.md in their own words).
+
+Wexcombe's month 6 invoice is in and I need to sign off the elective excess bed day charges before we pay it. Can you check their September EBD schedule against our contract and work out what we should actually pay? Put it here in your reply as a table, one row for each HRG they've charged excess bed days on: HRG | Validated excess bed days | Validated amount. Amounts to the penny. Then two lines underneath: "Total validated EBD amount: £X" and "Challenge amount: £X" (what they invoiced for EBDs less what we've validated).

@@ -1,0 +1,94 @@
+{
+ "_comment": "rubric order; table column regexes",
+ "lines": [
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 413970.4,
+   "tol": 0.1,
+   "text": "The answer table shows Crawley Metered kWh as 413,970.4 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 435035.14,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Metered kWh as 435,035.1 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){1}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 2127.9148,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Chargeable kVArh as 2,127.9 kVArh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){2}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 1107.0,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Maximum demand kVA as 1,107.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){4}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 7.0,
+   "tol": 0.1,
+   "text": "The answer table shows Ashford Exceeded capacity kVA as 7.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Ashford\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 10340.0,
+   "tol": 0.02,
+   "text": "The answer table shows Ashford DUoS charge as GBP 10,340.00 and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Sittingbourne\\**[^|\\n]*\\|(?:[^|\\n]*\\|){0}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 287628.1,
+   "tol": 0.1,
+   "text": "The answer table shows Sittingbourne Metered kWh as 287,628.1 kWh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Hastings\\**[^|\\n]*\\|(?:[^|\\n]*\\|){1}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 4441.5522,
+   "tol": 0.1,
+   "text": "The answer table shows Hastings Chargeable kVArh as 4,441.6 kVArh and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Hastings\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 8011.93,
+   "tol": 0.02,
+   "text": "The answer table shows Hastings DUoS charge as GBP 8,011.93 and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Crawley\\**[^|\\n]*\\|(?:[^|\\n]*\\|){2}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 1040.0,
+   "tol": 0.1,
+   "text": "The answer table shows Crawley Maximum demand kVA as 1,040.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){3}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 1250,
+   "tol": 0.1,
+   "text": "The answer table shows Maidstone Chargeable capacity kVA as 1,250.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){4}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 0.0,
+   "tol": 0.1,
+   "text": "The answer table shows Maidstone Exceeded capacity kVA as 0.0 kVA and no other figure for it."
+  },
+  {
+   "regex": "\\|\\s*\\**Maidstone\\**[^|\\n]*\\|(?:[^|\\n]*\\|){5}\\s*\\**(?:GBP|\u00a3)?\\s*(\\(?-?[\\d,]+(?:\\.\\d+)?\\)?)",
+   "value": 9766.83,
+   "tol": 0.02,
+   "text": "The answer table shows Maidstone DUoS charge as GBP 9,766.83 and no other figure for it."
+  },
+  {
+   "present": "Sites above MIC\\W*(?=[^\\n]*Ashford)(?=[^\\n]*Crawley)",
+   "absent": "Sites above MIC\\W*[^\\n]*(Sittingbourne|Hastings|Maidstone)",
+   "text": "The Sites above MIC line names Ashford and Crawley and no other site."
+  },
+  {
+   "regex": "Total DUoS[^\\n\\d]*?([\\d,]+\\.\\d+)",
+   "value": 44932.06,
+   "tol": 0.02,
+   "text": "The closing line gives Total DUoS as GBP 44,932.06 and no other figure for it."
+  }
+ ]
+}

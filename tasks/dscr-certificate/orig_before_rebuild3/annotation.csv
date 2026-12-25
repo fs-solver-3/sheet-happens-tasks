@@ -1,0 +1,6 @@
+step,kind,location,detail
+1,lookup,Terms!A4:B9,Strike 52 GBP/MWh; EUR->GBP 0.85; DSCR covenant min 1.20x; lock-up below 1.15x.
+2,calculation,Meter log!C2:C366,"Total revenue = sum of all 365 daily revenue rows = GBP 5,673,668; the Total cell C367 =SUM(C2:C320) omits the last 46 days (December revenue 686,556)."
+3,lookup,Operating costs ledger!D77,"One O&M invoice is in euros (euro format): EUR 600,000 -> GBP 510,000; the summary SUMIFs it raw as GBP."
+4,calculation,Operating costs summary,"Total operating costs = GBP 1,439,344 after converting the euro invoice (not the 1,529,344 the summary shows); O&M category 653,149."
+5,calculation,Debt service,"CFADS = 5,673,668 - 1,439,344 = 4,234,324; debt service 3,250,000; DSCR 1.30x; covenant pass; lock-up no; headroom 0.10x / GBP 334,324."

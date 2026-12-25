@@ -1,0 +1,77 @@
+{
+ "task": "Fellgate DSCR certificate v18",
+ "lines": [
+  {
+   "label": "Total generation",
+   "value": 109048,
+   "tol": 0
+  },
+  {
+   "label": "Revenue July to December",
+   "value": 3035243,
+   "tol": 2
+  },
+  {
+   "label": "Revenue October to December",
+   "value": 2144761,
+   "tol": 2
+  },
+  {
+   "label": "December revenue",
+   "value": 717696,
+   "tol": 2
+  },
+  {
+   "label": "Total revenue",
+   "value": 5802265,
+   "tol": 2
+  },
+  {
+   "label": "O&M costs",
+   "value": 1233591,
+   "tol": 2
+  },
+  {
+   "label": "Insurance costs",
+   "value": 77575,
+   "tol": 2
+  },
+  {
+   "label": "Spares costs",
+   "value": 635873,
+   "tol": 2
+  },
+  {
+   "label": "Administration costs",
+   "value": 595142,
+   "tol": 2
+  },
+  {
+   "label": "Total operating costs",
+   "value": 2856212,
+   "tol": 2
+  },
+  {
+   "label": "CFADS",
+   "value": 2946053,
+   "tol": 2
+  },
+  {
+   "label": "Total debt service",
+   "value": 2432950,
+   "tol": 0
+  },
+  {
+   "regex": "DSCR:\\s*([\\d.]+)",
+   "equals": "1.21"
+  },
+  {
+   "regex": "covenant:\\s*\\**\\s*(\\w+)",
+   "equals": "pass"
+  },
+  {
+   "regex": "headroom:\\s*\\**\\s*(-?[\\d.]+)",
+   "equals": "0.01"
+  }
+ ]
+}

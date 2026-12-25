@@ -1,0 +1,52 @@
+{
+"rows": [
+{
+"1": "The retention applies once to losses that form one event, and the event test is on a separate Event clause tab. Per loss, no Storm Fenn claim beats the 600,000 retention, so a per-loss reading recovers nil.",
+"2": "Applies 600,000 to each loss, so recovery is 0 and limit remaining is 2,500,000.",
+"3": "Event clause!B4",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Split the retention rule across two tabs: the retention amount on Treaty, the one-event-per-72-hours test on the Event clause tab, with only dates and a cause on the claims."
+},
+{
+"1": "CL-3304 was revised up to 365,000 by the loss adjuster after the register was frozen; the revision is only in pasted correspondence.",
+"2": "Keeps CL-3304 at the register's 300,000, so gross loss is 1,650,000.",
+"3": "Correspondence!B3",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "pasted-email"
+},
+"6": "Paste the adjuster's email as text on its own tab and leave the register unchanged; a note says the adjuster's figure governs."
+},
+{
+"1": "CL-3306 is the same storm but on 8 March, outside the 72-hour window, so it is a separate event below its own retention and is excluded.",
+"2": "Includes CL-3306's 200,000 in the event, so gross loss is 1,915,000.",
+"3": "Claims!D7",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Give one same-storm claim a loss date more than 72 hours after the others so it forms a separate event."
+},
+{
+"1": "Prior recoveries this treaty year (300,000) sit on a hidden Recoveries sheet and reduce the limit remaining.",
+"2": "Ignores prior recoveries, so limit remaining is 1,385,000.",
+"3": "Recoveries!C4",
+"4": {
+"sel": "withheld-figure"
+},
+"5": {
+"sel": "hidden-sheet"
+},
+"6": "Keep the year's prior recoveries only on a hidden working sheet that the limit-remaining line depends on."
+}
+]
+}

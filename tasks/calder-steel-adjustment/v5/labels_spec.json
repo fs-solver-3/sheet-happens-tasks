@@ -1,0 +1,18 @@
+{
+ "combos": {
+  "Category": "Extract with Rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Format",
+   "Embedded-Image",
+   "Filtered-Row",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.0,
+ "aiuse": "DRAFT for you to edit: I designed the task, scenario and traps with an AI assistant, which generated the workbook data, the correction-notice image, the golden answer and the rubric from that design. I checked the figures against the workbook. After test runs I changed some traps (more zero-price sample lines, clearer wording in clause 7.5, and a saved filter on the Returns tab)."
+}

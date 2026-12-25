@@ -1,0 +1,96 @@
+[
+ {
+  "text": "States UK EBITDA as 2,029.1.",
+  "type": "trap",
+  "trap": "3",
+  "tol": "0.2"
+ },
+ {
+  "text": "States DE EBITDA (translated) as 1,132.6.",
+  "type": "trap",
+  "trap": "2",
+  "tol": "0.6"
+ },
+ {
+  "text": "States Unadjusted EBITDA as 3,161.7.",
+  "type": "answer",
+  "tol": "0.6"
+ },
+ {
+  "text": "States Buyer Group Contract exclusions as -452.5.",
+  "type": "trap",
+  "trap": "4",
+  "tol": "0.3"
+ },
+ {
+  "text": "Lists Corvane Sensors s.r.o. as excluded for Oct-25 to Feb-26 only.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "6"
+ },
+ {
+  "text": "States Corvane Sensors s.r.o.'s excluded amount as 82.8.",
+  "type": "trap",
+  "tol": "0.1",
+  "trap": "6"
+ },
+ {
+  "text": "Lists Norrland Fluidics AB as excluded for May-26 to Sep-26 only.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "6"
+ },
+ {
+  "text": "States Norrland Fluidics AB's excluded amount as 125.2.",
+  "type": "trap",
+  "trap": "1",
+  "tol": "0.1"
+ },
+ {
+  "text": "States the Weissach Automotive Test GmbH excluded amount as 244.5.",
+  "type": "trap",
+  "tol": "0.3",
+  "trap": "9"
+ },
+ {
+  "text": "States Restructuring Costs as 150.0.",
+  "type": "trap",
+  "tol": "0.1",
+  "trap": "7"
+ },
+ {
+  "text": "States Buyer Group Charges as 150.0.",
+  "type": "trap",
+  "tol": "0.1",
+  "trap": "8"
+ },
+ {
+  "text": "States Earn-out EBITDA as 3,031.6.",
+  "type": "trap",
+  "trap": "3",
+  "tol": "1.0"
+ },
+ {
+  "text": "States the Earn-out Payment as 157.9.",
+  "type": "answer",
+  "tol": "5.0"
+ },
+ {
+  "text": "States Total Permitted Adjustments as 322.4.",
+  "type": "trap",
+  "tol": "0.1",
+  "trap": "7"
+ },
+ {
+  "text": "States the Management Bonus as 15.8.",
+  "type": "trap",
+  "trap": "3",
+  "tol": "0.5"
+ },
+ {
+  "text": "Lists Weissach Automotive Test GmbH as excluded for all twelve months, Oct-25 to Sep-26.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "5"
+ }
+]

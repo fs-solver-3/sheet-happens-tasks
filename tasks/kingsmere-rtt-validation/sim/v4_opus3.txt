@@ -1,0 +1,24 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 16 |
+| 120 ENT | 120 | 26 |
+| 130 Ophthalmology | 149 | 17 |
+| 101 Urology | 94 | 12 |
+| 330 Dermatology | 110 | 14 |
+| 320 Cardiology | 84 | 12 |
+| 502 Gynaecology | 98 | 15 |
+| 100 General Surgery | 114 | 9 |
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 121
+Waiting under 18 weeks: 56.8%
+
+Method (starting from the raw PTL of 948 pathways, 133 of them at 52+ weeks):
+- Patient-choice pathways are included. Rule 7.2 in the Access policy tab, which excluded PC-flagged pathways, has been struck through, so the 10 PC pathways count like any other. The current Board summary formulas still exclude them.
+- Clock stops from the Outcomes extract: I used outcomes 30/32/34/35/36 dated on or before 30/09/2026. Outcomes under old Lorenzo IDs (L-…) were matched to the new Nova pathways on NHS number + treatment function, because the PAS migration in July re-issued the pathway IDs. That closes 5 pathways (P372356, P198368, P533370, P130057, P119412). I did not apply two outcome-30 rows (Outcomes E253 and E449, for P102214 and P865105). Jo Pemberton's cell comments say these were keyed in error: the patients cancelled on the day, so their clocks are still running. Outcomes for the same NHS number under a different treatment function are separate referrals, so I didn't apply them. P555335 was treated on 03/10/2026, after the census, so it stays open.
+- Insourcing: the signed week-39 validation sign-off (the image on the Validation tab, ref KUH/EAT/VAL/2026-39) closes P690656, P589176 and P739688. All three were treated at Harlow Vale before the census (policy 5.4).
+- Duplicates (policy 6.5): 3 patients each had two identical pathways (same NHS number, treatment function and clock start). I removed the second copy of each (P538228, P986588, P600222).
+- First-appointment DNAs (policy 6.3): for 13 PTL pathways in the Rebooking log, I moved the clock start to the date the patient contacted the trust to rebook.
+- Waiting time = completed weeks from clock start to 30/09/2026, i.e. INT(days/7). 52+ means 52 or more completed weeks, and "under 18" means fewer than 18 completed weeks (532 of 937 pathways).

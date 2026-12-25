@@ -1,0 +1,41 @@
+I've costed all eight orders, but the workbook's own formulas would have given wrong numbers. These are the corrections I made, all taken from the records in the file:
+
+**Material issued**
+- **Pick lists override the issue log where they disagree.** Each case below shows up as an over-issued lot or an order number with two digits swapped:
+  - MI-88283 (WO-26402, glazing bead, 479.4 m) is a second posting of the same issue. It isn't on any pick list and it pushes its lot above the quantity received, so I removed it.
+  - MI-88460 was booked to WO-26471 and should be WO-26417. MI-88519 was booked to WO-26432 and should be WO-26423. MI-88586 was booked to WO-26441 and should be WO-26411.
+  - MI-88530 was keyed as 630.5 m; the pick list says 603.5 m.
+  - MI-88414 was booked to lot L-5350 at $7.14/kg; the pick list says lot L-5381 at $6.99/kg.
+- **Profile bought by the kg is now converted to metres for every profile item.** The issue formula's lookup range skips the frame profile (P-3010), so it was costed as if its price were per metre. The weight table also lists the sash profile (P-3020) at 0.613 kg/m. Its bar weight works out to 0.912 kg/m (5.928 kg ÷ 6.5 m), and lot usage confirms 0.912.
+- **The three Rheintal lots (Germany) are converted from euros to dollars.** I used the treasury average rate for the month each lot was received.
+- **The $2,400 extrusion die issued to WO-26411 is excluded.** It's a one-off tooling charge, not frame material.
+
+**Burden**
+- **Rates follow the burden table's own notes.** The rate lookup was pointing at the wrong rows. Domestic profile is charged at 4.6%, the rate the controller approved for issues from 01-Sep-26 according to the cell comment (it hasn't been keyed into the table yet). The other rates are 6.5% imported profile, 2.5% thermal break and seals, 5% hardware, and 3% for anything else. Burden is charged on the dollar cost, and finishing carries none.
+
+**Outside finishing**
+- **Two invoice lines are excluded:**
+  - BPC-24117's line for WO-26423 (480 frames, $2,553) is the invoice total keyed as an extra line. The remittance paid $2,553 for the whole invoice.
+  - BPC-24112's $494.10 line for 81 KF-720 frames was charged to WO-26411, which makes KF-600 frames. It belongs to a KF-720 order that I can't identify from the records.
+- **Delivery charges on the finishing invoices are included,** since those invoices charge them to the order.
+
+**Good frames**
+- **WO-26408:** I excluded a 24-frame receipt booked as KF-300 (this order makes KF-450).
+- **WO-26429:** six frames were pulled back from the finished-goods store and then booked in again without the first booking being reversed, so I counted them once.
+- **WO-26436:** I deducted the 12 frames that QA scrapped. The finished-goods reversal for them hasn't been raised in the ERP yet.
+
+**Still to do in the records:** the 24 KF-300 frames and the $494.10 finishing line still need to be assigned to the right orders. The ERP also still needs the WO-26436 scrap reversal and the 4.6% domestic burden rate keyed in.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $33,949.75 | 305 | $111.31 | $113.20 | $576.25 favourable |
+| WO-26411 | $32,090.65 | 141 | $227.59 | $203.90 | $3,340.75 adverse |
+| WO-26417 | $34,465.60 | 268 | $128.60 | $129.60 | $267.20 favourable |
+| WO-26423 | $19,401.54 | 173 | $112.15 | $112.40 | $43.66 favourable |
+| WO-26429 | $33,562.35 | 152 | $220.80 | $203.90 | $2,569.55 adverse |
+| WO-26436 | $31,636.43 | 276 | $114.62 | $113.20 | $393.23 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $236,806.42
+Total variance: $5,935.32 adverse

@@ -1,0 +1,15 @@
+Treatment function | Incomplete pathways | 52+ week waiters
+Trauma & Orthopaedics (110) | 168 | 15
+ENT (120) | 120 | 25
+Ophthalmology (130) | 149 | 16
+Urology (101) | 94 | 11
+Dermatology (330) | 109 | 12
+Cardiology (320) | 84 | 11
+Gynaecology (502) | 99 | 15
+General Surgery (100) | 115 | 8
+
+Total incomplete pathways: 938
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.6%
+
+Method: Started from 948 PTL pathways at 30/09/2026. Removed 3 duplicate pathways (same NHS number, treatment function and clock start; policy 6.5). Closed 7 pathways with a clock-stop outcome (30/34/35/36) dated on or before census. Outcomes were matched on NHS number plus treatment function, because pathway IDs were re-issued at the PAS change (legacy L- IDs). Outcomes 20/21/32/90 were ignored. One outcome 30 dated 3 Oct is after census, so that pathway stays open. Four legacy outcomes share an NHS number with a PTL pathway in a different treatment function, so I treated them as different referrals and did not close them. For 14 first-appointment DNAs in the rebooking log, I restarted the clock at the rebooking contact date (policy 6.3). Waits are completed weeks to census. The 52+ figure excludes 8 PC-flagged long waiters (policy 7.2), which are reported separately. The Board summary tab's PTL counts do not apply any of the validation steps above.

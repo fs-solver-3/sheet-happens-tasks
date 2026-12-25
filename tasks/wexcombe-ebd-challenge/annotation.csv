@@ -1,0 +1,10 @@
+step,kind,location,detail
+1,lookup,Contract notes!C8:C13,EBD rules: ICB practices only; LoS less critical care days; excess = LoS - trim (5-day minimum trim); EBD unit price; data challenge outcomes apply.
+2,lookup,"Contract notes!A12:C12, Contract notes!C16",Clause 5.5 (HN at 115%) is struck through; CV-07 varied local prices from 1 Sep 2026. The 1.15 factor on the Tariff tab no longer applies; HN paid at 100%.
+3,lookup,EBD schedule!A2:Q296,"27 spells carry excess days across 10 HRGs; invoiced £33,002.20 (Q298)."
+4,lookup,Practices!A2:D47,"Two charged spells' practices belong to North Avonmere ICB: WX2605543, WX2605787 - not payable."
+5,lookup,Critical care!A2:G124,"Match periods to spells by NHS number and dates: WX2605330 2, WX2605379 4, WX2606057 2, WX2604464 2, WX2605791 2 days; rows keyed WX2605714, WX2604190 are other patients'."
+6,lookup,Challenges!J4,"Picture: agreed MFFD dates for WX2604859, WX2605848, WX2606064; LoS ends at MFFD."
+7,lookup,"EBD schedule!J2:K296, Tariff!C4:E27",Trim points and EBD prices; HN14C (4) and LB40C (3) lifted to the 5-day minimum.
+8,calculation,EBD schedule!G2:J296,"Per spell: LoS = calendar days from admission date to MFFD or discharge date (the cells hold date-times; count dates, as the trust's INT formula does), less critical care days; excess = max(0, LoS - trim)."
+9,calculation,Tariff!D4:D27,"Validated amount per HRG = excess days x EBD price; total £15,573.00; challenge £33,002.20 - £15,573.00 = £17,429.20."

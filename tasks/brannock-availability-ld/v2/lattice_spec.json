@@ -1,0 +1,32 @@
+{
+ "_comment": "v2: 22 lines. T6 lines (WTG01/WTG10 Contractor hours) are met by tries that skip the grid-log check or convert the time zone; modelled as a trap. T7 = annual net output line. 1 derived line (LDs).",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 4,
+  "T2-grid-no-event": 5,
+  "T3-carry-in": 2,
+  "T4-overlap": 2,
+  "T5-service-allowance": 5,
+  "T6-local-time": 2,
+  "T7-settlement-run": 1,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.5,
+  "T2-grid-no-event": 0.8,
+  "T3-carry-in": 0.8,
+  "T4-overlap": 0.9,
+  "T5-service-allowance": 0.9,
+  "T6-local-time": 0.5,
+  "T7-settlement-run": 0.5
+ }
+}

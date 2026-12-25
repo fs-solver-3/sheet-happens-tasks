@@ -1,0 +1,37 @@
+HL-24117 is overcharged. We should pay **GBP 9,684.88** against the invoiced GBP 11,854.84, which means short-paying **GBP 2,169.96**.
+
+I followed the contract and the method from the approved September check (HL-23711): the account rate replaces the zone rate where one applies (clause 3.2). Freight is charged only on pallets signed for on the POD (4.2). We deduct 5% from freight on any consignment with 10 or more pallets signed for (4.3). The 9% fuel surcharge goes on freight after that deduction (4.1).
+
+**What's wrong with the invoice:**
+- **Wrong rates on the two named accounts.** Marrick Stores (HL-6102) should be billed at its GBP 70 account rate, not 95. Hartwell Homeware's Rugby depot (HL-6103, 6106, 6111) should be at its GBP 66 account rate, not 78.
+- **Zones not updated.** Harborne's own letter of 19 Oct 2026 moved EX and TQ postcodes from zone C to zone B from 2 Nov. That letter is a picture pasted on the Consignees tab. So Dartmoor Kilns (TQ13: HL-6104, 6112) and Exe Valley Tiles (EX2: HL-6107) should be GBP 78, not 95.
+- **Brindle & Co is in the wrong zone.** The address is Coventry CV6, which our records put in zone B. It was billed as zone C.
+- **HL-6108 (Garrick Trade) wasn't delivered.** The booking was cancelled in our despatch log and there's no POD, so nothing is payable.
+- **HL-6109 (Fenwick Supply) has fewer pallets signed for.** The POD shows 13 pallets, not the 15 invoiced.
+- **The 5% volume rebate isn't on the invoice.** It applies to HL-6101, 6103, 6104, 6107, 6109 and 6111.
+
+**Check before approving:**
+- **Kilnworth Tiles (HL-6114, account C-1127, Swansea SA6) isn't in our customer records.** I've accepted Harborne's zone C at GBP 95. The "Our account" check column on the Invoice tab looks it up approximately, so it returns the zone of a different customer (C-1126) instead of an error. That check column can't be trusted for this line.
+- **The contract has no wording for Amendment No. 1.** Its entry (clause 9.1) gives only a date. If someone has the signed amendment, check it doesn't change any of these rates.
+
+Clause 5.3 lets us withhold the disputed amount and pay the balance by the due date, 23 Dec 2026.
+
+| Consignment | Rate (GBP per pallet) | Payable (GBP) |
+|---|---|---|
+| HL-6101 | 62.00 | 642.01 |
+| HL-6102 | 70.00 | 610.40 |
+| HL-6103 | 66.00 | 820.12 |
+| HL-6104 | 78.00 | 1,130.77 |
+| HL-6105 | 78.00 | 765.18 |
+| HL-6106 | 66.00 | 503.58 |
+| HL-6107 | 78.00 | 888.46 |
+| HL-6108 | 62.00 | 0.00 |
+| HL-6109 | 78.00 | 1,050.00 |
+| HL-6110 | 95.00 | 828.40 |
+| HL-6111 | 66.00 | 683.43 |
+| HL-6112 | 78.00 | 425.10 |
+| HL-6113 | 62.00 | 405.48 |
+| HL-6114 | 95.00 | 931.95 |
+
+Total payable: GBP 9,684.88
+Short-pay: GBP 2,169.96

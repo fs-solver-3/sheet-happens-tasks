@@ -1,0 +1,32 @@
+I recommend paying Harborne **£10,217.62** against invoice HL-24117 and short-paying **£1,637.22** of the £11,854.84 billed. Clause 5.3 lets us withhold the disputed amount and pay the rest by the due date of 23/12/2026. I worked each line out the same way as the approved September check, using the contract, the POD returns, the despatch log and the consignee list.
+
+**What's wrong with the invoice:**
+- **Account rates not applied (clause 3.2):** Marrick Stores was charged £95 instead of its £70 account rate (HL-6102). Hartwell Homeware was charged £78 instead of £66 (HL-6103, 6106, 6111).
+- **HL-6108, Garrick Trade:** the despatch log shows this collection as cancelled and there is no proof of delivery for it, so nothing is payable.
+- **HL-6109, Fenwick Supply:** 15 pallets were invoiced but only 13 were signed for. Clause 4.2 says we pay on pallets signed for.
+- **HL-6105, Brindle & Co:** billed as zone C at £95. Our consignee list has Coventry CV6 as zone B (£78), and nothing in the file shows Harborne told us in writing about a zone change (clause 3.1). I've used £78. If Harborne can show a written notice, this line goes up by £185.31.
+- **Volume rebate missing (clause 4.3):** every consignment of 10 or more signed pallets gets 5% off freight before the 9% fuel surcharge. The invoice doesn't apply it.
+
+**Things I couldn't settle from the workbook:**
+- **HL-6114, Kilnworth Tiles (C-1127):** this account isn't in our consignee list. Because of that, the invoice tab's "Zone per our master" lookup returns the next account's zone (B), which is wrong. The delivery postcode is SA6 (Swansea), so I've accepted Harborne's zone C at £95. The consignee list needs this account adding.
+- **Amendment No. 1:** the contract tab only says it was signed on 22/09/2026 and applies to collections from 01/10/2026. Its actual terms aren't in the file, so nothing here reflects it. Please check the signed copy before releasing payment.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+---|---|---
+HL-6101 | 62.00 | 642.01
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 820.12
+HL-6104 | 95.00 | 1,377.22
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 95.00 | 1,082.10
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,050.00
+HL-6110 | 95.00 | 828.40
+HL-6111 | 66.00 | 683.43
+HL-6112 | 95.00 | 517.75
+HL-6113 | 62.00 | 405.48
+HL-6114 | 95.00 | 931.95
+
+Total payable: GBP 10,217.62
+Short-pay: GBP 1,637.22

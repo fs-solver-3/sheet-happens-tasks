@@ -1,0 +1,47 @@
+{
+ "_comment": "Thornbury v12: struck 22 (constant miss), pictures 9 qty lines (RC-07 x6, Calvert x3), roll-up 2 lines + sign-off; T10/T11/T13 ungraded.",
+ "traps": [
+  "dock-receipt",
+  "vmi-consigned",
+  "dup-tag",
+  "transposed-part",
+  "uom-case",
+  "out-transfer",
+  "picture-recount",
+  "struck-std",
+  "customer-repair",
+  "price-unit",
+  "premature-transfer",
+  "rollup-tag"
+ ],
+ "lines": {
+  "free": 0,
+  "dock-receipt": 1,
+  "vmi-consigned": 1,
+  "dup-tag": 1,
+  "transposed-part": 1,
+  "uom-case": 1,
+  "out-transfer": 2,
+  "picture-recount": 6,
+  "struck-std": 22,
+  "customer-repair": 3,
+  "price-unit": 1,
+  "premature-transfer": 1,
+  "all": 1,
+  "rollup-tag": 2
+ },
+ "catch_prob": {
+  "dock-receipt": 0.95,
+  "vmi-consigned": 0.95,
+  "dup-tag": 0.95,
+  "transposed-part": 0.95,
+  "uom-case": 0.95,
+  "out-transfer": 0.9,
+  "picture-recount": 0.83,
+  "struck-std": 0.05,
+  "customer-repair": 0.83,
+  "price-unit": 0.95,
+  "premature-transfer": 0.6,
+  "rollup-tag": 0.95
+ }
+}

@@ -1,0 +1,22 @@
+Q3 2026 steel adjustment for Norvane Lansing (ship-to 4410): the balance to bill is $42,393.37. That is $79,151.81 less the interim memo of $36,758.44.
+
+**How the figures were built**
+- **Quarter index:** The index is the Q2 2026 average of 13 weekly HRC assessments, $1,038.6154 per short ton (clause 7.3). The base is $844.15 (clause 7.1).
+- **6% cap:** The cap (clause 7.4) limits every part except NS-47015 and NS-48230. For those two, the calculated adjustment is lower than the cap, so the calculated figure applies.
+- **Zero-price lines excluded:** Four ASNs on ship-to 4410 were shipped at a $0.00 price: ASN-58838, ASN-58969, ASN-59087 and ASN-59129. They total 1,450 pieces and weren't invoiced at the Appendix B price (clause 7.5), so they are out.
+- **Part-number typos included:** Two ASNs have transposed part numbers, but the Calder part number and price match Appendix B. ASN-58896 (NS-48320) is counted as NS-48230. ASN-59031 (NS-47051) is counted as NS-47015.
+- **Returns:** Four RMAs against Q3 shipments are netted out: RMA-3316, RMA-3318, RMA-3325 and RMA-3326. RMA-3325 and RMA-3326 are still pending credit, but the parts were received back, so I netted them. RMA-3313 (against a June shipment) and RMA-3321 (against an October shipment) are excluded.
+- **Similar ASNs kept:** ASN-58944 and ASN-58945 are identical lines (NS-44121, 700 pieces, 7 Aug). They have separate ASN and invoice numbers, so I kept both. The buyer may ask about them.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---|---|---|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,950 | $0.4452 | $14,224.14 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 22,770 | $0.2295 | $5,225.72 |
+
+Total Q3 2026 steel adjustment: $79,151.81
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $42,393.37

@@ -1,0 +1,64 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Terms!A4:C15",
+"4": "Latest statement per month; strike price plus shape adjustment in force, else strike price alone; availability fee 1.60/MWh; CFADS excludes non-cash items; debt service is what falls due; minimum 1.20x."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Tariff!D7:E7",
+"4": "Q4 shape adjustment row is struck through (withdrawn), so none applies in October to December."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Meter statements!A8:E8",
+"4": "May replacement: dated before the statement it replaces and before its correction note, so the date is wrong and it is the latest."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Meter statements!A16:E16",
+"4": "November replacement: same two proofs."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "Meter statements!D2:D17",
+"4": "Generation 109,109 MWh; revenue H2 3,022,050, Q4 2,140,588, Dec 717,715; total 5,821,420."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Remittances!G3",
+"4": "Picture: OAR premium 38,940.00 replaces 41,280.00."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Operating costs ledger!B615:G616",
+"4": "Two non-cash journals; exclude."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "Operating costs ledger!F2:G616",
+"4": "O&M 1,233,688, insurance 75,235, spares 635,873, administration 387,951; total 2,646,778."
+},
+{
+"1": "9",
+"2": "lookup",
+"3": "Debt service!C4",
+"4": "Interest of 02 Jan 2026 fell due 31 Dec 2025; exclude."
+},
+{
+"1": "10",
+"2": "calculation",
+"3": "Debt service!C5:C8",
+"4": "CFADS 3,174,641; debt service 2,621,950; DSCR 1.21x; pass; headroom 0.01x."
+}
+]
+}

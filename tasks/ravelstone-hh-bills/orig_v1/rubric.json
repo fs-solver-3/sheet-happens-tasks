@@ -1,0 +1,23 @@
+{
+ "criteria": [
+  "The answer table shows Crawley Metered kWh as 413,970.4 kWh and no other figure for it.",
+  "The answer table shows Ashford Metered kWh as 374,916.2 kWh and no other figure for it.",
+  "The answer table shows Ashford Chargeable kVArh as 1,832.4 kVArh and no other figure for it.",
+  "The answer table shows Ashford Maximum demand kVA as 861.8 kVA and no other figure for it.",
+  "The answer table shows Ashford DUoS charge as GBP 9,006.01 and no other figure for it.",
+  "The answer table shows Sittingbourne Metered kWh as 287,628.1 kWh and no other figure for it.",
+  "The answer table shows Sittingbourne Chargeable kVArh as 20,095.4 kVArh and no other figure for it.",
+  "The answer table shows Sittingbourne DUoS charge as GBP 7,108.98 and no other figure for it.",
+  "The answer table shows Hastings Chargeable kVArh as 4,441.6 kVArh and no other figure for it.",
+  "The answer table shows Hastings Maximum demand kVA as 764.1 kVA and no other figure for it.",
+  "The answer table shows Hastings DUoS charge as GBP 8,011.93 and no other figure for it.",
+  "The answer table shows Crawley Maximum demand kVA as 1,040.0 kVA and no other figure for it.",
+  "The answer table shows Crawley Exceeded capacity kVA as 40.0 kVA and no other figure for it.",
+  "The answer table shows Crawley DUoS charge as GBP 9,704.32 and no other figure for it.",
+  "The answer table shows Maidstone Chargeable capacity kVA as 1,250.0 kVA and no other figure for it.",
+  "The answer table shows Maidstone Exceeded capacity kVA as 0.0 kVA and no other figure for it.",
+  "The answer table shows Maidstone DUoS charge as GBP 9,766.45 and no other figure for it.",
+  "The Sites above MIC line names Crawley and no other site.",
+  "The closing line gives Total DUoS as GBP 43,597.69 and no other figure for it."
+ ]
+}

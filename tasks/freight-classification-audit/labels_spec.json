@@ -1,0 +1,17 @@
+{
+ "title": "Tarrant Valley LTL statement check",
+ "domain": "logistics",
+ "combos": {
+  "Category": "Review a Draft",
+  "Workbook type": "System-Of-Record",
+  "Kind of task": "Structured-Report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Cell-Value"
+  ]
+ },
+ "time": 4.3,
+ "aiuse": "DRAFT for you to edit: I used an AI assistant to research the idea, design the traps, and generate the workbook, the golden answer and the rubric. The task was rebuilt several times after AI test runs."
+}

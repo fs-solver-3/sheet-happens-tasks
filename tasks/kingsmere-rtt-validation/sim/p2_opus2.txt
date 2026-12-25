@@ -1,0 +1,25 @@
+Validated RTT position at the 30 September 2026 census
+
+Treatment function | Incomplete pathways | 52+ week waiters
+110 Trauma & Orthopaedics | 168 | 16
+120 ENT | 120 | 26
+130 Ophthalmology | 148 | 16
+101 Urology | 94 | 12
+330 Dermatology | 109 | 13
+320 Cardiology | 84 | 12
+502 Gynaecology | 98 | 15
+100 General Surgery | 114 | 9
+
+Total incomplete pathways: 935
+Total 52+ week waiters: 119
+Waiting under 18 weeks: 56.8%
+
+How I got there:
+I started from the 948 pathways on the PTL and made five corrections before counting weeks to 30/09/2026 (completed weeks, as in policy 5.2):
+1. Duplicates (policy 6.5): 3 patients have two pathways for the same referral (same NHS number, treatment function and clock start), one created by USER and one by MIGRATION. I dropped the migration copy (-3: Urology, ENT, Cardiology).
+2. Clock stops keyed against old Lorenzo pathway IDs: the Nova go-live on 1 July re-issued pathway IDs, so 121 outcomes still carry "L-" IDs and don't match the PTL by ID. Matching on NHS number + treatment function finds 7 pathways with a clock-stopping outcome (30/34/35/36) before the census. I removed them (-7). Four more L- outcomes match a patient's NHS number but a different treatment function, so they belong to a different referral and I left those pathways open. The only P-ID clock stop still on the PTL (P468548, treated 03/10/2026) is after the census, so it stays.
+3. Insourced treatment (policy 5.4): the signed week-39 validation sheet (the image on the Validation tab, signed by J. Pemberton and Dr A. Osei) closes P690656 (Ophthalmology, 12/09), P589176 (General Surgery, 18/09) and P739688 (Gynaecology, 24/08). All three were treated at Harlow Vale before the census but the PAS outcome hasn't been keyed yet (-3).
+4. First-appointment DNAs (policy 6.3): 14 PTL pathways match the rebooking log on NHS number + treatment function and still show the original clock start. I restarted each clock on the date the patient contacted us to rebook. This changes waiting times but not the pathway count.
+5. Patient choice: the PC exclusion (policy 7.2) is struck through on the Access policy tab, so it's no longer in force. The 8 PC-flagged pathways at 52+ weeks (one in each treatment function) are included in the 52-week figures, not reported separately.
+
+For comparison, the raw PTL method on the Board summary tab gives 948 pathways, 125 at 52+ weeks (excluding PC) and 56.0% under 18 weeks.

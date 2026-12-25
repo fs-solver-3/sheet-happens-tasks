@@ -1,0 +1,25 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 15 |
+| 120 ENT | 120 | 25 |
+| 130 Ophthalmology | 149 | 16 |
+| 101 Urology | 94 | 11 |
+| 330 Dermatology | 110 | 13 |
+| 320 Cardiology | 84 | 11 |
+| 502 Gynaecology | 98 | 14 |
+| 100 General Surgery | 114 | 8 |
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.7%
+
+Method (starting point: the 948 pathways on the raw PTL):
+- Clock stops after the Nova migration. Outcomes keyed under old Lorenzo IDs (L-...) don't match PTL pathway IDs, so I matched them on NHS number + treatment function. Five PTL pathways had a stopping outcome (30/34/35/36) before census and were removed: P372356 (110), P130057 (110), P198368 (101), P533370 (502), P119412 (320).
+- Keyed-in-error outcomes. The cell comments on Outcomes E251 and E456 (Jo Pemberton, 29/09) say those two "treated" outcomes were keyed in error and the clocks are still running, so P102214 (330) and P865105 (130) stay open.
+- Insourced treatment. The week 39 validation sign-off (the picture on the Validation tab, signed 01/10/2026) closes P690656 (130, treated 12/09), P589176 (100, 18/09) and P739688 (502, 24/08) under policy 5.4. Their PAS outcomes haven't been keyed yet. All three were removed.
+- Post-census outcome. P468548 (101) was treated on 03/10/2026, after census, so it stays open.
+- Duplicates (policy 6.5). Three patients appear twice for the same referral (same NHS number, treatment function and clock start): Gill 101, Kaur 120 and Quinn 320. I counted each once and dropped the MIGRATION-created copy.
+- First-appointment DNAs (policy 6.3). For the 14 PTL pathways on the rebooking log, the clock restarts on the date the patient contacted us to rebook. Waits are worked out from that date, not the original referral.
+- Waiting time is completed weeks from clock start to 30/09/2026. 52+ is 52 weeks or more and under 18 is 17 weeks or fewer. Following policy 7.2, the 8 PC-flagged pathways waiting 52+ weeks are left out of the 52+ figure (they still count as incomplete) and should be shown in a separate note. The under-18-week percentage is 531 / 937.

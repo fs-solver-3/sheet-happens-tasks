@@ -1,0 +1,16 @@
+{
+ "combos": {
+  "Category": "Review a draft",
+  "Workbook type": "Model",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A cell comment",
+   "The formula itself"
+  ]
+ },
+ "time": 4,
+ "aiuse": "The task was created by me; I formulated the task itself, the terms of the SPA, traps 1 to 8, and the initial golden solution. Then, at my behest, AI created the workbook, traps 9 to 12, the answer to the test trap, and revised the golden solution."
+}

@@ -1,0 +1,41 @@
+{
+ "_comment": "Thornbury v3. v1/v2 single tries caught every cell-proof value trap; strike always missed; picture 1 of 2.",
+ "traps": [
+  "dock-receipt",
+  "vmi-consigned",
+  "dup-tag",
+  "transposed-part",
+  "uom-case",
+  "out-transfer",
+  "picture-recount",
+  "struck-std",
+  "customer-repair",
+  "backdated-grn"
+ ],
+ "lines": {
+  "free": 2,
+  "dock-receipt": 1,
+  "vmi-consigned": 1,
+  "dup-tag": 1,
+  "transposed-part": 1,
+  "uom-case": 1,
+  "out-transfer": 3,
+  "picture-recount": 2,
+  "struck-std": 5,
+  "customer-repair": 2,
+  "backdated-grn": 2,
+  "all": 1
+ },
+ "catch_prob": {
+  "dock-receipt": 0.95,
+  "vmi-consigned": 0.95,
+  "dup-tag": 0.95,
+  "transposed-part": 0.95,
+  "uom-case": 0.95,
+  "out-transfer": 0.8,
+  "picture-recount": 0.5,
+  "struck-std": 0.05,
+  "customer-repair": 0.8,
+  "backdated-grn": 0.5
+ }
+}

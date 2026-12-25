@@ -1,0 +1,2 @@
+[[ WRITE THIS YOURSELF — see prompt_questions.md. Placeholder so the linter runs. ]]
+As at 30 September 2026, from the attached diabetes register workbook, report registered patients, high-risk patients, overdue on the standard interval, overdue on the high-risk interval, overdue never reviewed, and total overdue, as a table headed Metric | Count in that order, as whole numbers, and close with one line giving how many patients require recall. Apply the recall policy tab.

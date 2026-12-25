@@ -1,0 +1,41 @@
+{
+ "_comment": "v9: 27 lines (rubric only; workbook = v8). T1 13 of 27 incl WTG07 C/A + LD; T8 9; T6 and T10 one line each.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 11,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 1,
+  "T4-overlap": 1,
+  "T5-service-allowance": 1,
+  "T6-local-time": 1,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 7,
+  "T9-wo-only-stop": 1,
+  "T10-hidden-owner-requests": 1,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.03,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.35,
+  "T9-wo-only-stop": 0.5,
+  "T10-hidden-owner-requests": 0.95
+ }
+}

@@ -1,0 +1,31 @@
+Hi, I've checked HL-24117 against the agreement, the proof-of-delivery export and our consignee master. The invoice (GBP 11,854.84 including fuel) is overstated. Here is what we should pay:
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 675.80
+HL-6102 | 70.00 | 610.40
+HL-6103 | 78.00 | 1,020.24
+HL-6104 | 78.00 | 1,190.28
+HL-6105 | 78.00 | 765.18
+HL-6106 | 78.00 | 595.14
+HL-6107 | 78.00 | 935.22
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1,105.26
+HL-6110 | 95.00 | 828.40
+HL-6111 | 78.00 | 850.20
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+HL-6114 | 95.00 | 931.95
+
+Total payable: GBP 10,338.65
+Short-pay: GBP 1,516.19
+
+Why it differs from the invoice:
+- Zone change: Harborne's letter of 19 Oct (the picture on the Consignees tab) moved Exeter (EX) and Torquay (TQ) postcodes from zone C to zone B for collections from 2 Nov. Dartmoor Kilns (TQ13) HL-6104 and HL-6112 and Exe Valley Tiles (EX2) HL-6107 should be 78, not 95. Plymouth stays C.
+- Brindle & Co (HL-6105): our master has them in zone B (CV6, Coventry), so 78, not 95.
+- Pallets signed: HL-6109 was signed for 13 pallets, not the 15 invoiced (clause 4.2).
+- HL-6108 (Garrick Trade): there is no proof of delivery in the portal export, so I have paid nothing on it for now. It becomes payable (6 pallets at 62 plus 9% = GBP 405.48) once Harborne send a signed POD. If you would rather release it, the total would be GBP 10,744.13 and the short-pay GBP 1,110.71.
+- Marrick Stores keeps the Schedule 2 account rate of 70. Hartwell Homeware's 66 trial rate is struck through in Schedule 2 and so is the 5% volume rebate in clause 4.3. Amendment No. 1 (clause 9.1, applies from 1 Oct) is why I have taken them as removed, so the September check approach (66 rate, rebate) no longer applies. Hartwell is at the 78 zone rate and there is no rebate. It would be worth confirming the amendment wording with whoever holds the signed copy, as the file only shows the heading.
+- Fuel surcharge of 9% is applied to each line's freight, rounded to the penny.
+- Kilnworth Tiles (HL-6114) is not on our consignee master, so I took zone C from its SA postcode (Swansea area is C for all our other accounts there). Please add it to the master.
+
+Note that the zone lookup on the Invoice tab (column H) uses approximate matching, so it silently returns a neighbouring account for Kilnworth. It should be changed to an exact match.

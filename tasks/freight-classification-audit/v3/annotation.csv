@@ -1,0 +1,8 @@
+step,kind,location,detail
+1,lookup,Contract!A5:C20,"Rates, account rate, fuel 9%, pay once per pallet signed, none on returns, region zone where no area entry is in force."
+2,lookup,"Zone map!A10:C10, Zone map!E5:F12","CV row is struck out, so CV takes the Midlands zone, A."
+3,lookup,Consignees (picture),Letter moves EX and TQ to zone B from 2 Nov 2026.
+4,lookup,POD returns!A18:G46,"Pallet labels show HL-6110 + HL-6111 repeat HL-6105, and HL-6118 + HL-6119 repeat HL-6114."
+5,lookup,Returns log!A5:D10,HL-6121 and HL-6131 returns belong to HL-6112 and HL-6113 (date and labels).
+6,lookup,Despatch log!I774,HL-6115 cancelled.
+7,calculation,Invoice!G41,"Payable = pallets x rate x 1.09. Total GBP 18,212.81; short-pay GBP 24,208.90 - GBP 18,212.81 = GBP 5,996.09."

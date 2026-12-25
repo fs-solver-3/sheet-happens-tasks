@@ -1,0 +1,29 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 15 |
+| 120 ENT | 120 | 25 |
+| 130 Ophthalmology | 149 | 16 |
+| 101 Urology | 94 | 11 |
+| 330 Dermatology | 110 | 13 |
+| 320 Cardiology | 84 | 11 |
+| 502 Gynaecology | 98 | 14 |
+| 100 General Surgery | 114 | 8 |
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 56.7%
+
+Separate note (policy 7.2): a further 8 pathways waiting 52+ weeks are flagged PC (patient-choice deferral), one in each treatment function. They are counted as incomplete pathways but left out of the 52+ figures above.
+
+Method
+I started from the 948 open pathways on the PTL (the raw count gives 948 / 125 / 56.0%) and applied the Access Policy rules:
+1. Clock stops (5.3). I removed pathways with an outcome of 30, 34, 35 or 36 dated on or before 30/09. Outcomes keyed under old Lorenzo IDs (L-xxxx) don't match the new Nova pathway IDs, so I matched those on NHS number and treatment function. That closed 5 pathways: P372356, P198368, P533370, P130057 and P119412.
+   - I did not close two treatment outcomes (Outcomes rows 251 and 456, for P102214 and P865105). The Validation Lead's cell comments say they were keyed in error: the patient cancelled on the day and the clock is still running.
+   - I kept P468548 open. Its treatment is dated 03/10/2026, after the census.
+   - I didn't apply four L- outcomes that share an NHS number with a PTL pathway in a different treatment function. They belong to separate referrals.
+2. Insourcing (5.4). The signed-off validation note (picture on the Validation tab, ref KUH/EAT/VAL/2026-39) closes P690656 (Ophthalmology), P589176 (General Surgery) and P739688 (Gynaecology). All three were treated at Harlow Vale before the census, but PAS doesn't show the outcomes yet.
+3. Duplicates (6.5). Three patients each have two PTL pathways for the same referral (same NHS number, treatment function and clock start), left over from the PAS migration: Urology 792 781 6772, ENT 128 433 3094 and Cardiology 771 335 0209. I counted each one once.
+4. First-appointment DNAs (6.3). For the 14 PTL pathways in the rebooking log where the DNA came after the clock start and the patient contacted us to rebook on or before the census, I restarted the clock on the rebook date.
+5. Waiting time is completed weeks from the clock start to 30/09/2026 (whole weeks, rounded down). 52+ means 52 or more completed weeks, excluding PC-flagged pathways. The under-18-weeks figure is pathways under 18 completed weeks (531) divided by total incomplete pathways (937).

@@ -1,0 +1,53 @@
+"""Independent re-derivation of the golden from workbook.xlsx only (+ the picture's two corrected weeks)."""
+import sys, os, re, datetime as dt
+sys.path.insert(0, os.path.expanduser("~/.local/lib/python3-extra"))
+import openpyxl
+p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "workbook.xlsx")
+wb = openpyxl.load_workbook(p)            # formats needed (strike)
+ct = wb["Contract terms"]
+live = {}
+for r in ct.iter_rows(min_row=4):
+    if r[0].value is None: continue
+    struck = all(c.font is not None and c.font.strike for c in r[:3])
+    live[r[0].value] = (r[2].value, struck)
+    if struck: print("struck clause:", r[0].value, "-", r[2].value[:70])
+base = float(re.search(r"\$([\d,]+\.\d\d)", live["7.1"][0]).group(1).replace(",", ""))
+cap_live = not live["7.4"][1]
+# picture facts (MetalsWire notice MW-2026-118)
+CORR = {dt.datetime(2026, 5, 15): 1058, dt.datetime(2026, 5, 22): 1053}
+ix = wb["Index"]
+vals = []
+for r in ix.iter_rows(min_row=2, max_col=2, values_only=True):
+    if not isinstance(r[0], dt.datetime): continue
+    if dt.datetime(2026, 4, 1) <= r[0] <= dt.datetime(2026, 6, 30):
+        vals.append(CORR.get(r[0], r[1]))
+q2 = sum(vals) / len(vals)
+print("base", base, "Q2 corrected avg", round(q2, 4), "weeks", len(vals), "cap live?", cap_live)
+apx = {r[0]: dict(price=r[3], blank=r[4]) for r in wb["Appendix B"].iter_rows(min_row=4, values_only=True) if r[0]}
+cal2cust = {r[1]: r[0] for r in wb["Appendix B"].iter_rows(min_row=4, values_only=True) if r[0]}
+ships = list(wb["Shipments"].iter_rows(min_row=2, values_only=True))
+q3 = lambda d: dt.datetime(2026, 7, 1) <= d <= dt.datetime(2026, 9, 30)
+q3asn = {s[0] for s in ships if q3(s[1])}
+pcs = {}
+for s in ships:
+    cp = cal2cust.get(s[5], s[4])
+    if cp != s[4]: print("customer part keyed", s[4], "for Calder part", s[5], "->", cp, s[0])
+    if s[3] == "4410" and q3(s[1]) and s[7] and s[7] > 0 and cp in apx:
+        pcs[cp] = pcs.get(cp, 0) + s[6]
+for r in wb["Returns"].iter_rows(min_row=2, values_only=True):
+    if r[5] in q3asn and r[3] in pcs and r[2] == "NVS-LAN":
+        pcs[r[3]] -= r[4]; print("netted", r[0], r[3], r[4])
+interim = [r[5] for r in wb["Steel memos"].iter_rows(min_row=2, values_only=True) if r[2] == "NVS-LAN" and r[3] == "Q3 2026"]
+tot = 0; out = {}
+for cp in sorted(pcs):
+    a = (q2 - base) / 2000 * apx[cp]["blank"]
+    if cap_live: a = max(-0.06 * apx[cp]["price"], min(0.06 * apx[cp]["price"], a))
+    a = round(a + 1e-12, 4); amt = round(pcs[cp] * a, 2); tot += amt
+    out[cp] = (pcs[cp], a, amt); print(cp, out[cp])
+tot = round(tot, 2); bal = round(tot - sum(interim), 2)
+print("TOTAL", tot, "interim", interim, "BAL", bal)
+import design as X
+for cp, (q, a, amt) in out.items():
+    g = X.golden[cp]; assert (q, a, amt) == (g["pieces"], g["adj"], g["amount"]), (cp, g, out[cp])
+assert set(out) == set(X.SHIPPING) and tot == X.G_TOTAL and bal == X.G_BAL
+print("MATCHES design golden")

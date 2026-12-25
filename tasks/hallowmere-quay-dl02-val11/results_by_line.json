@@ -1,0 +1,471 @@
+{
+ "status": "settled",
+ "rubricProvenance": {
+  "content": "current",
+  "wording": "bundle"
+ },
+ "tier": "Frontier",
+ "bar": true,
+ "criteria": [
+  {
+   "id": "c001",
+   "line": 1,
+   "text": "The table's Variations row reads 160,404.82 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c002",
+   "line": 2,
+   "text": "The table's Materials on site row reads 33,730.80 (GBP). Tolerance: within 1.00",
+   "source": "golden",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c003",
+   "line": 3,
+   "text": "The table's Gross valuation row reads 1,367,922.96 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c004",
+   "line": 4,
+   "text": "The table's Retention row reads -36,101.96 (GBP). Tolerance: within 1.00",
+   "source": "golden",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c005",
+   "line": 5,
+   "text": "The table's Contra-charges row reads -16,314.70 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c006",
+   "line": 6,
+   "text": "The table's Liquidated damages row reads -8,500.00 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c007",
+   "line": 7,
+   "text": "The table's Previously certified row reads -1,171,578.91 (GBP). Tolerance: within 1.00",
+   "source": "golden",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c008",
+   "line": 8,
+   "text": "The table's Net amount due row reads 135,427.39 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c009",
+   "line": 9,
+   "text": "The table's CIS labour element row reads 100,524.74 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c010",
+   "line": 10,
+   "text": "The table's CIS deduction row reads -20,104.95 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c011",
+   "line": 11,
+   "text": "The table's Payment to Pellow & Strand row reads 115,322.44 (GBP). Tolerance: within 1.00",
+   "source": "golden",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c012",
+   "line": 12,
+   "text": "The reply gives Reverse charge VAT as 27,085.48 (GBP). Tolerance: within 1.00",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c013",
+   "line": 13,
+   "text": "The reply lists VO-31 as a variation valued at nil.",
+   "source": "trap",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c014",
+   "line": 14,
+   "text": "The reply lists VO-42 as a variation valued at nil.",
+   "source": "trap",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c015",
+   "line": 15,
+   "text": "The reply lists four variations valued at nil.",
+   "source": "trap",
+   "passes": 1,
+   "tries": 11,
+   "flag": null
+  },
+  {
+   "id": "c016",
+   "line": 16,
+   "text": "The reply lists CN-104 as a contra-charge deducted, at 6,912.40 (GBP). Tolerance: within 0.01",
+   "source": "trap",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c017",
+   "line": 17,
+   "text": "The reply lists CN-078 as a contra-charge deducted, at 864.00 (GBP). Tolerance: within 0.01",
+   "source": "golden",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  },
+  {
+   "id": "c018",
+   "line": 18,
+   "text": "The reply lists six contra-charge notices deducted.",
+   "source": "trap",
+   "passes": 11,
+   "tries": 11,
+   "flag": "always"
+  }
+ ],
+ "models": [
+  {
+   "label": "Frontier model A",
+   "mean": 0.6,
+   "sampleStd": 0.22,
+   "attempts": [
+    {
+     "key": "6.0",
+     "attempt": 1,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "6.2",
+     "attempt": 2,
+     "score": 1,
+     "verdicts": [
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "8.0",
+     "attempt": 3,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "9.0",
+     "attempt": 4,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "9.1",
+     "attempt": 5,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Frontier model B",
+   "mean": 0.5,
+   "sampleStd": 0,
+   "attempts": [
+    {
+     "key": "4.0",
+     "attempt": 1,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "4.1",
+     "attempt": 2,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "4.2",
+     "attempt": 3,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    }
+   ]
+  },
+  {
+   "label": "Frontier model C",
+   "mean": 0.5,
+   "sampleStd": 0,
+   "attempts": [
+    {
+     "key": "4.3",
+     "attempt": 1,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "4.4",
+     "attempt": 2,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    },
+    {
+     "key": "4.5",
+     "attempt": 3,
+     "score": 0.5,
+     "verdicts": [
+      "fail",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "fail",
+      "pass",
+      "pass",
+      "fail",
+      "pass",
+      "pass",
+      "pass"
+     ]
+    }
+   ]
+  }
+ ]
+}

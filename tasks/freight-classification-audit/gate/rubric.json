@@ -1,0 +1,128 @@
+[
+ {
+  "text": "States the correct charge for PRO 481102 as USD 181.91, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481104 as USD 372.13, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481105 as USD 196.92, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481107 as USD 842.60, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481109 as USD 525.41, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481111 as USD 220.23, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481112 as USD 313.81, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 2",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481113 as USD 319.40, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 2",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481115 as USD 697.17, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481117 as USD 265.94, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481120 as USD 305.65, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 1",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481121 as USD 284.10, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 2",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481131 as USD 394.85, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 2",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481127 as USD 128.52, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 3",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481128 as USD 414.24, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 3",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481129 as USD 304.86, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Trap 3",
+  "weight": 5,
+  "must_pass": false
+ },
+ {
+  "text": "States the correct charge for PRO 481106 as USD 225.56, and no other figure for it.",
+  "tolerance": "within GBP 0.05",
+  "source": "Golden",
+  "weight": 5,
+  "must_pass": true
+ },
+ {
+  "text": "States the total overcharge (statement total minus total of the correct charges) as USD 556.48.",
+  "tolerance": "within GBP 0.50",
+  "source": "Golden",
+  "weight": 5,
+  "must_pass": false
+ }
+]

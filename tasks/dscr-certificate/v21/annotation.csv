@@ -1,0 +1,17 @@
+step,kind,location,detail
+1,lookup,Tariff!B10,"The Revenue tab prices July to December through VLOOKUP on Tariff at 53.04/MWh, set up on 16 March 2026. PPA 4.2 (Terms) uses the calculation agent's indexed price, and the agent's signed determination, pasted only as a picture on Tariff, gives 54.36/MWh from 1 July 2026."
+2,lookup,Terms!A10:C10,"The Terms row for PPA 4.3 caps a reset at 3% (53.56/MWh), but the whole row is struck through, so the cap was deleted and 54.36 stands."
+3,lookup,Feeder A!G102,"On 8 days in January, April and August, Feeder A generation repeats the day before while the main meter register (column G) advances by more. PPA 3.2(a) measures Feeder A by the register; the opening reading is on the FY25 certificate."
+4,lookup,Feeder B!C89,Feeder B turns average MW into MWh with x 24 every day. UK settlement days have 23 hours on 29 March 2026 and 25 hours on 25 October 2026 (46 and 50 half-hours). People who work with UK settlement data know this; the file does not state it.
+5,lookup,Meter statements!C8,"PPA 3.2(c) uses the latest statement for a month. The May and November replacement statements carry issue dates earlier than the statements they replace. Each quotes the number it replaces and a correction note raised only later, so the date is wrong and the replacement is the latest."
+6,lookup,Feeder B!A38,"Two Feeder B rows sit in date order between 05 and 07 February and between 11 and 13 January, but show 02 Jun 2026 and 01 Dec 2026 (day and month swapped). 06 Feb and 12 Jan are missing from the log and 02 Jun and 01 Dec appear twice, so the rows belong to February and January."
+7,lookup,Operating costs ledger!G229,"Seven ledger invoices (EUR 67,250.00) are in euros, shown only by a euro number format. Facility 1.4 converts at 0.85."
+8,lookup,Operating costs ledger!G631,"Facility 9.1 excludes non-cash items. The ledger carries three non-cash journals: a prepayment release, a spares write-down and a blade provision, GBP 37,480.00 in all."
+9,lookup,Operating costs ledger!G190,"Four supplier statements were keyed as invoices (G190, G469, G242, G351), GBP 74,185.93 in all. Each equals three earlier invoices to the penny, and the remittance lists all four references but pays only the three."
+10,lookup,Operating costs ledger!G357,"On two three-line spares invoices (SP-5536, SP-5826) a fourth line equals the other three to the penny (G357, G441), GBP 8,776.09 in all. The remittance for each pays only the three lines, so the fourth is the invoice total keyed as a line."
+11,lookup,Operating costs ledger!G450,"A GBP 24,800.00 legal invoice was recharged in full to Fellgate Solar Ltd, shown only by the comment on its amount. Facility 9.1 excludes recharged costs."
+12,lookup,Operating costs ledger!G384,"The GBP 21,750.00 T07 main bearing repair was settled by the insurer (claim FW-26-07), shown only in the Remittances receipts. Facility 9.1 excludes costs recovered under the insurances."
+13,lookup,Debt service!C4,"The agent's statement includes GBP 351,480.00 value-dated 02 Jan 2026, the 31 December 2025 instalment settled late. Interest falls due on 30 June and 31 December (Facility 8.1) and debt service is what falls due in the year (Facility 1.1)."
+14,calculation,Revenue!E2:H13,"Generation 109,078 MWh; total revenue 5,803,681."
+15,calculation,Operating costs ledger!F2:G632,"O&M 1,274,540, spares 639,069, administration 393,434; total 2,706,231."
+16,calculation,Debt service!C5:C8,"CFADS 3,097,450; debt service 2,563,950; DSCR 1.21x; pass; headroom 0.01x."

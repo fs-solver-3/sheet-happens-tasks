@@ -1,0 +1,27 @@
+I worked out the Q3 2026 steel adjustment for Norvane Lansing from the workbook: **$77,584.70 total**. After deducting the interim memo, **$40,826.26 is left to bill**.
+
+**Method (clauses 7.2–7.7)**
+- **Quarter index:** Q3 shipments use the Q2 2026 average. That comes to **$1,030.3077/st** over 13 weeks. The Index tab shows the uncorrected figures for the weeks ending 15 and 22 May (1,112 and 1,107). A MetalsWire correction notice is pasted as an image on the Index tab and gives 1,058 and 1,053 for those weeks, and clause 7.6 says to use corrected values. Without the correction the average would be $1,038.62, so the tab's own average formula overstates the claim.
+- **Base:** $844.15. Each per-piece figure is rounded to $0.0001, then capped at 6% of the Appendix B piece price. The cap applies to NS-44120, NS-44121, NS-45310 and NS-46602.
+
+**Lines I excluded or adjusted, so you can answer the buyer**
+- **Two cancelled ASNs left out:** ASN-58945 (NS-44121, 700 pieces) and ASN-59184 (NS-48230, 950 pieces). Cell notes on the Shipments tab say Norvane's EDI rejected them and they were re-sent as ASN-58953 and ASN-59190. Counting them would double-count those pieces.
+- **Five $0.00 lines left out:** NS-46602 (300), NS-44120 (400), NS-44121 (250) and NS-47015 (500). They weren't invoiced at the Appendix B price, so clause 7.5 doesn't cover them.
+- **Two mistyped part numbers fixed:** NS-48320 and NS-47051 have Calder parts C-71890 and C-71745, so I counted them as NS-48230 and NS-47015.
+- **Returns deducted:** only RMAs against Q3 shipments: RMA-3316, 3318, 3325 and 3326. RMA-3325 and RMA-3326 are in hidden rows on the Returns tab. The parts have come back but their credit memos are still pending. RMA-3313 (against a June ASN) and RMA-3321 (against an October ASN) are not deducted.
+- **Interim memo:** DM-6619 ($36,758.44, July shipments) is deducted, as clause 7.7 requires.
+
+**Check before sending:** the workbook says Amendment No. 2 (signed 14 Aug 2026) changes Schedule 7 for shipments from 1 July 2026, but the amendment text isn't in the file. I've assumed the Contract terms tab already includes those changes. Please confirm that against the signed amendment.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $77,584.70
+Less interim memo: $36,758.44
+Balance to bill: $40,826.26

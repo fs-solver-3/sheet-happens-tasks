@@ -1,0 +1,34 @@
+The total Q3 2026 steel adjustment is **$100,296.93**. After taking off the July interim memo, **$63,538.49** is left to bill.
+
+**How I got there**
+- **Quarter index: $1,030.3077/ton.** This is the average of the 13 Q2 2026 weekly figures, using MetalsWire's corrected values. There is a correction notice from 2 June 2026 pasted as a picture on the Index tab. It corrects two weeks: 15 May (1,112 to 1,058) and 22 May (1,107 to 1,053). The Index data and the tab's quarter averages still show the old figures, which would give $1,038.6154. Clause 7.6 says the corrected value is used.
+- **Base index: $844.15/ton.** This matches the Q4 2025 average in the data, which works out to 844.1538.
+- **No 6% cap.** Clause 7.4 is struck through on the Contract terms tab, and Amendment No. 2 changes Schedule 7 for shipments from 1 July 2026. The workbook doesn't hold the amendment's own wording, so this is worth confirming. It matters a lot: every part except NS-48230 would be capped if 7.4 still applied.
+
+**Pieces: Lansing (ship-to 4410), shipped 1 July to 30 September 2026**
+- **Left out ASN-58945 (700 × NS-44121) and ASN-59184 (950 × NS-48230).** Notes on those rows say Norvane's system rejected them and they were re-sent as ASN-58953 and ASN-59190. Nothing shipped on the originals, so counting them would bill those pieces twice.
+- **Left out four lines invoiced at $0.00:** ASN-58838, 58969, 59087 and 59129. Clause 7.5 covers only pieces invoiced at the Appendix B price.
+- **Fixed two mistyped part numbers using the Calder part number.** ASN-58896 has NS-48320 for NS-48230, and ASN-59031 has NS-47051 for NS-47015.
+- **Subtracted four returns against Q3 shipments:**
+  - RMA-3316: 450 × NS-45310
+  - RMA-3318: 200 × NS-46602
+  - RMA-3325: 350 × NS-47015
+  - RMA-3326: 180 × NS-48230
+
+  RMA-3325 and 3326 are on hidden rows of the Returns tab and their credits are still pending. The parts are back, so I counted them as returned.
+- **Did not subtract RMA-3313 or RMA-3321.** They are against shipments from June and October.
+
+**Interim memo:** DM-6619, dated 21 August, $36,758.44, covering July shipments. I couldn't check how that figure was worked out. If it used the uncorrected index, it was overstated, but the final total above already uses the corrected one.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.6376 | $20,275.68 |
+| NS-44121 | 31,250 | $0.6376 | $19,925.00 |
+| NS-45310 | 41,700 | $0.4766 | $19,874.22 |
+| NS-46602 | 16,050 | $1.0611 | $17,030.66 |
+| NS-47015 | 56,800 | $0.3239 | $18,397.52 |
+| NS-48230 | 21,820 | $0.2197 | $4,793.85 |
+
+Total Q3 2026 steel adjustment: $100,296.93
+Less interim memo: $36,758.44
+Balance to bill: $63,538.49

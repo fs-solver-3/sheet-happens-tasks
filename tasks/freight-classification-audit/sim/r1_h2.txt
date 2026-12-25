@@ -1,0 +1,31 @@
+Hi,
+
+I've checked HL-24117 (w/c 16/11/2026) against the haulage agreement, the Harborne POD export and the despatch log. We should pay GBP 8,829.00 against the GBP 10,724.51 invoiced, so the short-pay is GBP 1,895.51.
+
+The main reasons for the difference:
+- HL-6108 (Garrick Trade, 6 pallets) was cancelled in the despatch log and has no proof of delivery, so it is not payable (4.2).
+- HL-6109 (Fenwick Supply) was invoiced for 15 pallets but only 13 were signed for on the POD.
+- Harborne's zone change letter (19/10/2026, received 21/10) moved EX and TQ postcodes from zone C to zone B from 2 November. HL-6104, HL-6107 and HL-6112 are charged at zone B (GBP 78), not C (GBP 95).
+- HL-6105 (Brindle & Co, Coventry CV6) is in zone B on our consignee master, not C as invoiced.
+- Marrick Stores (HL-6102) and Hartwell Homeware (HL-6103, HL-6106, HL-6111) are on Schedule 2 account rates (GBP 70 and GBP 66), which replace the zone rate under clause 3.2.
+
+Each payable figure is pallets signed x rate x 1.09 (9% fuel surcharge, clause 4.1), rounded to the penny. Totals agree whether the surcharge is applied per line or to the total.
+
+One thing to confirm: the Contract tab only has a one-line summary of Amendment No. 1 (signed 22/09/2026, amends Schedule 2 from 1 October). The amendment's actual wording isn't in our file. I have used the Schedule 2 rates as they stand on the Contract tab. If the amendment changed the Marrick or Hartwell rates, those lines need re-checking before approval.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62 | 675.80
+HL-6102 | 70 | 610.40
+HL-6103 | 66 | 863.28
+HL-6104 | 78 | 1190.28
+HL-6105 | 78 | 765.18
+HL-6106 | 66 | 503.58
+HL-6107 | 78 | 935.22
+HL-6108 | 62 | 0.00
+HL-6109 | 78 | 1105.26
+HL-6110 | 95 | 1035.50
+HL-6111 | 66 | 719.40
+HL-6112 | 78 | 425.10
+
+Total payable: GBP 8,829.00
+Short-pay: GBP 1,895.51

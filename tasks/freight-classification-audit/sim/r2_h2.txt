@@ -1,0 +1,32 @@
+Hi,
+
+I've checked HL-24117 against the haulage agreement (CC/HL/2026), Harborne's zone letter of 19 October 2026, the POD export and the despatch log. Harborne has overcharged us. The invoice total of GBP 10,922.89 is right as keyed, but the rates and pallets are not. Corrected payables are below, with the 9% fuel surcharge included and the 5% volume rebate taken off first (clause 4.3).
+
+What is wrong on the invoice:
+- Dartmoor Kilns (TQ13) and Exe Valley Tiles (EX2) are charged at zone C (GBP 95). Harborne's zone letter moved the EX and TQ postcode areas to zone B from 2 November 2026, so these are GBP 78 (clause 3.1).
+- Brindle & Co is charged at zone C (GBP 95). Our consignee master has it in zone B (Coventry, CV6), so it should be GBP 78.
+- Marrick Stores and Hartwell Homeware have account rates of GBP 70 and GBP 66 under Schedule 2. Those replace the zone rate (clause 3.2), but Harborne has billed them at zone rates.
+- HL-6108 (Garrick Trade, 6 pallets) was cancelled in the despatch log and has no proof of delivery, so it is not payable.
+- HL-6109 (Fenwick Supply) was invoiced for 15 pallets but only 13 were signed for on the POD. Pay for 13 (clause 4.2).
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 642.01
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 820.12
+HL-6104 | 78.00 | 1130.77
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 78.00 | 888.46
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1050.00
+HL-6110 | 95.00 | 828.40
+HL-6111 | 66.00 | 683.43
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+
+Total payable: GBP 8752.93
+Short-pay: GBP 2169.96
+
+One caveat: Amendment No. 1 (signed 22 September 2026) changes clause 4 and Schedule 2 for collections from 1 October 2026. The amendment text is not in the working file, so I have used the Schedule 2 rates as they appear on the Contract tab. Please check them against the signed amendment before the payment run. If the Brindle zone is disputed, Harborne's zone map should settle it.
+
+Thanks

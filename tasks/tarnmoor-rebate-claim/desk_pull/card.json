@@ -1,0 +1,10 @@
+{
+  "domain": "finance",
+  "category": "review-a-draft",
+  "workbook_type": "model",
+  "task_archetype": "structured-report",
+  "primary_ask_type": "compute",
+  "primary_answer_channel": "embedded-image",
+  "hours_spent": 5,
+  "ai_use": "Used to generate the synthetic workbook from my design."
+}

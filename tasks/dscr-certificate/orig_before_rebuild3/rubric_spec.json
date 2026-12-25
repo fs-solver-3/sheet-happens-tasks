@@ -1,0 +1,82 @@
+[
+{
+"text": "States total generation as 109,109 MWh.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States total revenue as GBP 5,673,668.",
+"type": "trap",
+"trap": "2",
+"tol": "2000"
+},
+{
+"text": "States December revenue as GBP 686,556.",
+"type": "trap",
+"trap": "2",
+"tol": "2000"
+},
+{
+"text": "States O&M operating costs as GBP 653,149.",
+"type": "trap",
+"trap": "1",
+"tol": "1000"
+},
+{
+"text": "States total operating costs as GBP 1,439,344.",
+"type": "trap",
+"trap": "1",
+"tol": "1000"
+},
+{
+"text": "States CFADS as GBP 4,234,324.",
+"type": "answer",
+"tol": "2000"
+},
+{
+"text": "States interest as GBP 950,000.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States principal as GBP 2,300,000.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States total debt service as GBP 3,250,000.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States the cash surplus after debt service as GBP 984,324.",
+"type": "answer",
+"tol": "2000"
+},
+{
+"text": "States the DSCR as 1.30x.",
+"type": "answer",
+"tol": "0.01"
+},
+{
+"text": "States the DSCR covenant result as pass.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States the distribution lock-up as no.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States the DSCR headroom as 0.10x.",
+"type": "answer",
+"tol": "0.01"
+},
+{
+"text": "States the headroom in cash as GBP 334,324.",
+"type": "answer",
+"tol": "2000"
+}
+]

@@ -1,0 +1,40 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Claims!A2:F8",
+"4": "Six Storm Fenn claims; five on 3-5 March, one (CL-3306) on 8 March."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Event clause!B4",
+"4": "Same named storm within 72 consecutive hours is one event; the reinsured picks the window start."
+},
+{
+"1": "3",
+"2": "calculation",
+"3": "Claims!D2:D6",
+"4": "The five claims on 3-5 March fall in one 72-hour window = one event; CL-3306 (8 March) is a separate event and is excluded."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Correspondence!B3",
+"4": "CL-3304 revised to 365,000 by the adjuster (2 April), governing over the register's 300,000."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "Claims gross + Treaty!retention",
+"4": "Gross loss 1,715,000; retention 600,000 once; recovery 1,715,000 - 600,000 = 1,115,000 (within the 2,500,000 limit)."
+},
+{
+"1": "6",
+"2": "calculation",
+"3": "Treaty lines + hidden Recoveries",
+"4": "Shares 45/35/20% = 501,750 / 390,250 / 223,000; limit remaining 2,500,000 - 300,000 prior - 1,115,000 = 1,085,000."
+}
+]
+}

@@ -1,0 +1,131 @@
+[
+ {
+  "text": "The answer table has one row for each of BF-M10x40, CV-3315, CV-5120, FL-6630, GK-220, HB-2210, HC-5530, HS-2208, HV-3120, MB-610, P2-620, P2-900, PV-4417, PV-4471 and SP-1045, and no other item.",
+  "type": "answer",
+  "tol": "0"
+ },
+ {
+  "text": "The answer table shows HB-2210's adjustment quantity as -12 and no other figure for it.",
+  "type": "answer",
+  "tol": "0"
+ },
+ {
+  "text": "The answer table shows HB-2210's adjustment as GBP -460.80 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "8"
+ },
+ {
+  "text": "The answer table shows SP-1045's adjustment as GBP -81.70 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "8"
+ },
+ {
+  "text": "The answer table shows FL-6630's adjustment as GBP -129.50 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "8"
+ },
+ {
+  "text": "The answer table shows CV-3315's adjustment as GBP -98.40 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "8"
+ },
+ {
+  "text": "The answer table shows HS-2208's adjustment as GBP -55.05 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "8"
+ },
+ {
+  "text": "The answer table shows HV-3120's adjustment as GBP -47.00 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "1"
+ },
+ {
+  "text": "The answer table shows BF-M10x40's adjustment as GBP -11.20 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "2"
+ },
+ {
+  "text": "The answer table shows HC-5530's adjustment as GBP -472.00 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "3"
+ },
+ {
+  "text": "The answer table shows PV-4471's adjustment quantity as -1 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "4"
+ },
+ {
+  "text": "The answer table shows GK-220's adjustment as GBP -5.10 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "5"
+ },
+ {
+  "text": "The answer table shows P2-900's adjustment quantity as -3 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "6"
+ },
+ {
+  "text": "The answer table shows P2-900's adjustment as GBP -3,420.00 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "6"
+ },
+ {
+  "text": "The answer table shows MB-610's adjustment quantity as 6 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "7"
+ },
+ {
+  "text": "The answer table shows MB-610's adjustment as GBP 343.50 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "7"
+ },
+ {
+  "text": "The answer table shows P2-620's adjustment quantity as -1 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "9"
+ },
+ {
+  "text": "The answer table shows P2-620's adjustment as GBP -975.00 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "9"
+ },
+ {
+  "text": "The answer table shows CV-5120's adjustment quantity as -2 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "10"
+ },
+ {
+  "text": "The answer table shows CV-5120's adjustment as GBP -62.80 and no other figure for it.",
+  "type": "trap",
+  "tol": "0",
+  "trap": "10"
+ },
+ {
+  "text": "The answer gives the net adjustment (gains minus losses) as GBP -5,696.55 and no other figure for it.",
+  "type": "answer",
+  "tol": "0"
+ },
+ {
+  "text": "The answer's closing line says CFO sign-off is not needed (\"CFO sign-off needed: no\").",
+  "type": "trap",
+  "tol": "0",
+  "trap": "6"
+ }
+]

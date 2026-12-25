@@ -1,0 +1,11 @@
+description,wrong_answer,evidence_location,trap_family,trap_answer_channel,trap_plant_recipe
+"Register includes patients no longer active: 3 deregistered, 1 deceased, DMR-150, and DMR-158 (registered 01 Nov 2026).",Active 60.,Register!A60:I60,excluded-candidate,cell-value,Mixed statuses + one Active row registered after the reporting date.
+DMR-104's latest HbA1c is dated 08 Feb 2027 (future); latest valid is Mar 2025.,Counts DMR-104 monitored.,HbA1c results!A76:F76,dirty-data,cell-value,Future-dated row after the last valid reading.
+DMR-112's most recent HbA1c is haemolysed/not reportable; prior valid >12m.,Counts DMR-112 monitored.,HbA1c results!A70:F70,withdrawn-record,cell-value,Blank result + not-reportable note.
+DMR-125's most recent HbA1c is 5 mmol/mol (impossible); prior valid >12m.,Counts DMR-125 monitored.,HbA1c results!A60:F60,impossible-record,cell-value,Out-of-range value vs 42-85 spread.
+DMR-126's most recent HbA1c is mis-filed - its name+dob are DMR-141's.,Counts DMR-126 monitored by id.,HbA1c results!A111:C111,transposed-id,cell-value,Recent row under one id carrying another patient's name+dob.
+"DMR-137 has only a completed Medication review, not an annual review.",Counts DMR-137 reviewed.,Reviews!A55:G55,wrong-type,cell-value,A completed review of the wrong type.
+DMR-109's annual review is completed=TRUE but status Cancelled.,Counts DMR-109 reviewed.,Reviews!A9:G9,superseded-content,cell-value,completed flag TRUE with status Cancelled.
+Review filed under DMR-105 carries DMR-150's name+dob.,Counts DMR-105 reviewed by id.,Reviews!A10:C10,transposed-id,cell-value,Review under one id carrying another patient's name+dob.
+"DMR-130's status cell reads Active, but a CELL COMMENT on it records the patient left on 5 Sep 2026, so they are not active.",Counts DMR-130 active (reads the status cell only).,Register!H32,non-cell-fact,cell-comment,Put the leaving fact only in a cell comment; the status cell still reads Active.
+"DMR-135's most recent HbA1c was voided on the HIDDEN 'Lab corrections' sheet; its remaining result is >12m old, so not monitored.",Counts DMR-135 monitored (ignores the hidden sheet).,Lab corrections!A4:D4,hidden-member,hidden-sheet,Void the recent result only on a hidden working sheet.

@@ -1,0 +1,11 @@
+Method: register from the Codebook (diabetes codes). High-risk from the most recent HbA1c, reading the four %-recorded values in their unit and converting to mmol/mol. Took each patient's most recent review from the practice AND hospital clinic tabs; applied a 6-month interval to high-risk patients and 12 months otherwise; counted patients with no review on either tab as never reviewed.
+
+Metric | Count
+Registered patients | 45
+High-risk patients | 15
+Overdue - standard 12-month interval | 8
+Overdue - high-risk 6-month interval | 6
+Overdue - never reviewed | 3
+Total overdue | 17
+
+17 patients require recall as at 30 September 2026.

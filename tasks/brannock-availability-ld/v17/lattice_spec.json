@@ -1,0 +1,47 @@
+{
+ "_comment": "v17: 34 lines. T1 14, T12 14 (now caught ~always: comment), T8 10, T13 false high-wind 8 (WTG01/03 C/E/A + CA/LD). Own-line split approximates.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests",
+  "T12-unmarked-amended-allowance",
+  "T13-false-high-wind"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 11,
+  "T2-grid-no-event": 0,
+  "T3-carry-in": 0,
+  "T4-overlap": 1,
+  "T5-service-allowance": 0,
+  "T6-local-time": 0,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 6,
+  "T9-wo-only-stop": 0,
+  "T10-hidden-owner-requests": 0,
+  "T12-unmarked-amended-allowance": 9,
+  "T13-false-high-wind": 5,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.2,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.65,
+  "T9-wo-only-stop": 0.95,
+  "T10-hidden-owner-requests": 0.95,
+  "T12-unmarked-amended-allowance": 0.95,
+  "T13-false-high-wind": 0.5
+ }
+}

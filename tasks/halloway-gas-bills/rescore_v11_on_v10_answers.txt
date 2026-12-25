@@ -1,0 +1,7 @@
+t1 0.2000
+t2 0.6000
+t3 0.2000
+t4 0.6667
+t5 0.6000
+t6 0.2000
+# v11 rubric re-score of v10 mirror answers (no model run); mean .411 SD .233, ordinary (medium)

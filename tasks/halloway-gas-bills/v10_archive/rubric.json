@@ -1,0 +1,19 @@
+{
+ "criteria": [
+  "The site table shows HF01's Net charge (£) as 1,610.91 and no other figure for it.",
+  "The site table shows HF02's Net charge (£) as 559.96 and no other figure for it.",
+  "The site table shows HF03's Energy charge (£) as 1,512.90 and no other figure for it.",
+  "The site table shows HF03's Net charge (£) as 1,568.40 and no other figure for it.",
+  "The site table shows HF04's Net charge (£) as 55,661.59 and no other figure for it.",
+  "The site table shows HF05's Net charge (£) as 1,126.21 and no other figure for it.",
+  "The site table shows HF06's Volume (m³) as 1,830.00 and no other figure for it.",
+  "The site table shows HF06's Energy (kWh) as 20,253 and no other figure for it.",
+  "The site table shows HF06's Energy charge (£) as 1,154.83 and no other figure for it.",
+  "The site table shows HF06's Net charge (£) as 1,197.43 and no other figure for it.",
+  "The site table shows HF07's Energy (kWh) as 17,430 and no other figure for it.",
+  "The site table shows HF07's Net charge (£) as 1,025.65 and no other figure for it.",
+  "The site table shows HF08's Energy charge (£) as 816.35 and no other figure for it.",
+  "The site table shows HF08's Net charge (£) as 847.59 and no other figure for it.",
+  "The overcharge line shows the total difference on the sites Corrin overcharged as £1,680.64 and no other figure for it."
+ ]
+}

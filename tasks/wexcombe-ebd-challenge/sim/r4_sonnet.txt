@@ -1,0 +1,17 @@
+HRG | Validated excess bed days | Validated amount
+EA14Z | 5 | £2,025.00
+FF31B | 7 | £2,072.00
+HC04B | 6 | £2,010.00
+HN12A | 10 | £3,657.00
+HN13B | 5 | £1,702.00
+HN14C | 5 | £1,656.00
+HN22B | 10 | £3,473.00
+HN24C | 3 | £945.30
+LB40C | 4 | £1,084.00
+MA08B | 3 | £786.00
+Total | 58 | £19,410.30
+
+Total validated EBD amount: £19,410.30
+Challenge amount: £13,591.90
+
+Method: Trust invoiced 101 excess days / £33,002.20 (Invoice line 5, schedule total). I recalculated every spell against the contract notes: (1) only patients registered with an H&T ICB practice on the practice list are payable (5.1), which removes 5 spells that carry a 15X commissioner code but have North Avonmere practices (EA14Z, HN24C etc.); (2) LoS = calendar-day changes less adult critical care days, matched to the ACP extract by NHS number (the ACP spell IDs often differ from the schedule's) (5.2); (3) trim point = max(tariff trim, 5) (5.3), which the schedule did not apply to low-trim HRGs such as LB40C, MA08B, HN14C, HN24C; (4) price = EBD unit price x local price factor (1.15 for HN HRGs, LV-2025-02, 5.4/5.5); (5) the agreed 14/10/2026 data challenge outcome (image on the Challenges tab) caps LoS at the medically fit for discharge date for WX2604859 (FF31B, 4 Sep), WX2605848 (HN22B, 21 Sep) and WX2606064 (MA08B, 26 Sep). Caveat: contract note 9.2 says CV-07 varies Schedule 3 local prices for discharges from 1 Sep 2026 but its content is not in the workbook, so I used the Tariff tab's 1.15 factor; confirm against CV-07 before sign-off.

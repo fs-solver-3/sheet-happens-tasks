@@ -1,0 +1,98 @@
+{
+ "task": "Ashcombe FY26 earn-out (v15 golden)",
+ "lines": [
+  {
+   "regex": "\\|?\\s*\\**UK EBITDA\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 2029.1,
+   "tol": 0.2,
+   "text": "UK EBITDA"
+  },
+  {
+   "regex": "\\|?\\s*\\**DE EBITDA(?: \\(translated\\))?\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 1132.6,
+   "tol": 0.6,
+   "text": "DE EBITDA(?: \\(translated\\))?"
+  },
+  {
+   "regex": "\\|?\\s*\\**Unadjusted EBITDA\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 3161.7,
+   "tol": 0.6,
+   "text": "Unadjusted EBITDA"
+  },
+  {
+   "regex": "\\|?\\s*\\**Buyer Group Contract exclusions\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": -452.5,
+   "tol": 0.3,
+   "text": "Buyer Group Contract exclusions"
+  },
+  {
+   "regex": "(?:Corvane Sensors)[^\\n]*?Oct\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*(Feb)",
+   "equals": "feb",
+   "text": "Corvane Sensors months"
+  },
+  {
+   "regex": "(?:Corvane Sensors)[^\\n]*?Oct\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*\\w+[^\\n]*?(?<![\\d.,])(\\d{2,3}\\.\\d)(?![\\d,]|\\s?%|\\d)",
+   "value": 82.8,
+   "tol": 0.1,
+   "text": "Corvane Sensors amount"
+  },
+  {
+   "regex": "(?:Norrland)[^\\n]*?May\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*(Sep)",
+   "equals": "sep",
+   "text": "Norrland months"
+  },
+  {
+   "regex": "(?:Norrland)[^\\n]*?May\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*\\w+[^\\n]*?(?<![\\d.,])(\\d{2,3}\\.\\d)(?![\\d,]|\\s?%|\\d)",
+   "value": 125.2,
+   "tol": 0.1,
+   "text": "Norrland amount"
+  },
+  {
+   "regex": "(?:Weissach|Corvane Automation)[^\\n]*?Oct\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*\\w+[^\\n]*?(?<![\\d.,])(\\d{2,3}\\.\\d)(?![\\d,]|\\s?%|\\d)",
+   "value": 244.5,
+   "tol": 0.3,
+   "text": "Weissach|Corvane Automation amount"
+  },
+  {
+   "regex": "\\|?\\s*\\**Restructuring Costs\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 150.0,
+   "tol": 0.1,
+   "text": "Restructuring Costs"
+  },
+  {
+   "regex": "\\|?\\s*\\**Buyer Group Charges\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 150.0,
+   "tol": 0.1,
+   "text": "Buyer Group Charges"
+  },
+  {
+   "regex": "\\|?\\s*\\**Earn-out EBITDA\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 3031.6,
+   "tol": 1.0,
+   "text": "Earn-out EBITDA"
+  },
+  {
+   "regex": "\\|?\\s*\\**Earn-out Payment\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 157.9,
+   "tol": 5.0,
+   "text": "Earn-out Payment"
+  },
+  {
+   "regex": "\\|?\\s*\\**Total Permitted Adjustments\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 322.4,
+   "tol": 0.1,
+   "text": "Total Permitted Adjustments"
+  },
+  {
+   "regex": "\\|?\\s*\\**Management Bonus\\**(?:\\s*\\([^|\\n]*\\))?\\**\\s*\\|\\s*\\**\\s*(?:GBP\\s*k:?\\s*)?\\+?(\\(?-?[\\d,]+\\.?\\d*\\)?)",
+   "value": 15.8,
+   "tol": 0.5,
+   "text": "Management Bonus"
+  },
+  {
+   "regex": "(?:Weissach|Corvane Automation)[^\\n]*?Oct\\w*(?:[- ]?(?:20)?\\d\\d)?\\s*(?:to|\u2013|\u2014|-|through)\\s*(Sep)",
+   "equals": "sep",
+   "text": "Weissach|Corvane Automation months"
+  }
+ ]
+}

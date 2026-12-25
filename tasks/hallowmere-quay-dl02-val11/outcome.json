@@ -1,0 +1,17 @@
+{
+ "taskId": "7dd826ec6f3febe047d3d6c7bdada491",
+ "taskIdLabel": "AQ-SHEET-03022",
+ "status": "Handed In",
+ "sendBackCount": 0,
+ "feedback": null,
+ "revising": false,
+ "rejectionReason": null,
+ "similarity": {
+  "level": "notice",
+  "percent": null
+ },
+ "discardable": false,
+ "seedTurnDown": false,
+ "title": "Hallowmere Quay DL-02 Valuation 11",
+ "renamable": false
+}

@@ -1,0 +1,16 @@
+{
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A number format that hides or rescales",
+   "A picture in the sheet"
+  ]
+ },
+ "time": 4.8,
+ "aiuse": "The scenario is that of a coverage audit for monitoring of diabetes in a GP practice. I came up with the scenario and drafted the prompt and traps. In addition to this, the AI assistant assisted in developing the data from the workbook, scanned the lab letter, calibration of equipment, golden answer, rubric, steps, trap test answer and so forth."
+}

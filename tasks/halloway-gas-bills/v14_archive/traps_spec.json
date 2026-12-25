@@ -1,0 +1,136 @@
+{
+ "rows": [
+  {
+   "1": "HF01's meter (E6S07714932, fitted 1998) registers in hundreds of cubic feet: the meter point extract shows its Metric/Imperial indicator as I, and Pennant's invoices to September converted its units at 2.83 m3 per hundred cubic feet (September: 516 units, 1,460.28 m3). Corrin treats the 906 units read in November as cubic metres. Clause 3.4 converts at 2.83, so November is 2,563.98 m3 before the 1.02264 factor.",
+   "2": "Uses Corrin's metric reading of the units: HF01 Energy 10,156 kWh instead of 28,740, net charge £610.54 instead of £1,610.91.",
+   "3": "'Meter points'!M5; 'Invoice history'!L68",
+   "4": {
+    "sel": "unit-or-basis"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Carried the meter's imperial flag only in the industry extract's indicator column and in the old supplier's volumes; Corrin's invoice treats the units as m3, as after a change of supplier with a bad data flow."
+  },
+  {
+   "1": "HF02's 4-dial meter went round the clock in November: 31 October 9612, 30 November 0388 (same meter, no exchange). Corrin's validation rejected the customer's actual read as lower than the previous one and billed an estimate of 0498 instead. The meter used 776 m3 (10,000 - 9,612 + 388).",
+   "2": "Bills Corrin's estimate: HF02 Energy 9,931 kWh instead of 8,698, net charge £635.24 instead of £559.96 (at the contract rate).",
+   "3": "'Read history'!F98; 'Meter points'!L6",
+   "4": {
+    "sel": "decoy-value"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Let a 4-dial meter roll over in the month and had the supplier's read validation reject the low actual read and substitute an estimate."
+  },
+  {
+   "1": "Corrin closed HF03's October bill on an estimated 31 October read of 48,620. The customer's actual 31 October read (47,905) reached the portal on 6 November, below the November reads in the export. Corrin's November bill still opens at the estimate. Actual reads replace estimates for the same date, so November's use is 2,505 m3 (50,410 - 47,905), not 1,790.",
+   "2": "Opens at the estimate: HF03 Energy 20,065 kWh instead of 28,079, net charge £1,223.67 instead of £1,568.40.",
+   "3": "'Read history'!F94; 'Read history'!F87; 'Corrin Nov invoices'!H7",
+   "4": {
+    "sel": "superseded-content"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Kept the supplier's estimated month-end read alongside the later actual read for the same date, with the actual received days later and listed among the next month's reads."
+  },
+  {
+   "1": "HF04 (AQ 14,862,000 kWh) has a volume corrector (VC-31-88402); its reads come from the corrector's converted index, as the device serial on its reads shows. Under clause 3.4 that converted volume is used as it is. Corrin multiplies it by 1.02264 again. Pennant's invoices to September carried no correction factor for HF04.",
+   "2": "Applies 1.02264 to the corrected volume: HF04 Energy 1,320,788 kWh instead of 1,291,548, net charge £56,917.29 instead of £55,661.59.",
+   "3": "'Meter points'!N8; 'Supply contract'!C22",
+   "4": {
+    "sel": "formula-semantics"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Gave one site a corrector whose converted index is the billed read, and had the supplier apply the standard correction factor on top, as for an uncorrected meter."
+  },
+  {
+   "1": "HF05's meter was exchanged on 12 November, but the exchange was keyed with day and month swapped: the meter point extract shows the old meter G10K2209931 removed and the new meter G16N6604217 fitted on 11/12/2026, a date after the extract itself was taken (02/12/2026). The exchange reads (removal 23,560, fit 00004) are only in the extract; Corrin's portal never received them, rejected the customer's 30 November read 01262 on the new serial as not registered, and billed the old meter to an estimate of 24,250. The new meter was already being read on 30 November, so the exchange was 12/11. November is 1,714 m3 (456 on the old meter to removal + 1,258 on the new), not 1,146.",
+   "2": "Bills the old meter to Corrin's estimate: HF05 Energy 12,846 kWh instead of 19,213, net charge £767.11 instead of £1,126.21.",
+   "3": "'Meter points'!Q9; 'Meter points'!A2; 'Read history'!F101",
+   "4": {
+    "sel": "dirty-data"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Keyed a mid-month meter exchange with day and month swapped in the industry meter data only, so it lands after the bill period and after the extract date; the supplier never got the exchange reads and estimated the old meter. The new meter's own month-end read gives the real date."
+  },
+  {
+   "1": "HF06 (Wrexham) sits in the Wales North LDZ (WN), but Corrin's invoice prices it on the North West CV (39.46). Clause 3.5 uses the LDZ in which the supply point sits: the November WN average is 38.96.",
+   "2": "Uses Corrin's NW CV: HF06 Energy 3,419 kWh instead of 20,253, net charge £237.55 instead of £1,197.43.",
+   "3": "'Meter points'!G11; 'Corrin Nov invoices'!E10",
+   "4": {
+    "sel": "wrong-source"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Keyed the wrong LDZ for one site in the supplier's billing data; the meter point extract's exit zone (WN1) and the CV table give the right one."
+  },
+  {
+   "1": "The site schedule in the Supply contract has three later rows, for HF02 (6.540p/kWh), HF03 (5.795p/kWh) and HF07 (6.015p/kWh) with prices from 01/11/2026. All three rows are struck through: the variation was withdrawn, and the agreement fixes prices for 24 months from 1 October 2026 (contract header). Corrin's November invoices still price HF02, HF03 and HF07 at the struck rates. The contract rates are 6.105p, 5.388p and 5.640p.",
+   "2": "Uses the struck rates: HF07 net charge £1,091.01 instead of £1,025.65; HF02 £597.80 instead of £559.96; HF03 £1,682.68 instead of £1,568.40.",
+   "3": "'Supply contract'!D7; 'Supply contract'!D14; 'Supply contract'!A2",
+   "4": {
+    "sel": "non-cell-fact"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Left a withdrawn price variation in the site schedule as struck-through rows with a later prices-from date, so a reader taking the latest row for each site picks the withdrawn rate, as the supplier did."
+  },
+  {
+   "1": "HF08's change of supplier from Pennant to Corrin took effect on 9 November, not 1 October: Pennant billed it to 8 November (final invoice 01/11/2026-08/11/2026 closing at 30,578) and the read export has the change-of-supplier read 30,578 dated 09/11/2026. The meter point extract's supply start was keyed with day and month swapped as 11/09/2026, so Corrin billed the whole month from the 31 October read 30,210. HF08's November is 9-30 November: 1,306 m3 (31,884 - 30,578), 22 days of standing charge, and the NW CV averaged over those 22 gas days (39.47) under clause 3.5.",
+   "2": "Bills the whole month: HF08 Energy 18,764 kWh instead of 14,643, net charge £1,088.69 instead of £847.59.",
+   "3": "'Meter points'!F13; 'Read history'!E95",
+   "4": {
+    "sel": "excluded-candidate"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Delayed one site's change of supplier to mid-month and keyed its supply start with day and month swapped to a plausible September date, so the new supplier bills the whole month, overlapping the old supplier's final bill."
+  },
+  {
+   "1": "HF06's November invoice has a second meter line, G6M7712408 (7,804 to 7,926, 122 m3). That device is not a gas meter at the supply point: the meter point extract lists only G16L4419026 for MPRN 2160785541, and the device appears only in the AMR feed from 31 October, which clause 3.2 says also logs Halloway's own private sub-meters. It sits downstream of the main meter, so its gas is already in the main meter's 1,830 m3. Corrin bills it on top.",
+   "2": "Adds the sub-meter: HF06 volume 1,952 m3 instead of 1,830, net charge £1,274.41 instead of £1,197.43.",
+   "3": "'Meter points'!J11; 'Corrin Nov invoices'!D13",
+   "4": {
+    "sel": "hidden-member"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Added the customer's own downstream sub-meter, logged by the same AMR service, to the supplier's bill as a second meter at the site; only its absence from the industry meter list shows it is not a billing meter."
+  },
+  {
+   "1": "Clause 3.6 of the billing terms carries a second sentence, struck through: from 1 November 2026 the standing charge for supply points with an annual quantity above 300,000 kWh rises by 18.00p per day. The strike withdraws it, and the agreement fixes prices for 24 months (contract header). Corrin adds the 18.00p to the standing charge of HF01, HF03 and HF04 (AQ 318,400, 341,700 and 14,862,000 kWh): £5.40 per site for November that is not due.",
+   "2": "Uses the uplifted standing charge: HF04 net charge £55,666.99 instead of £55,661.59, HF01 £1,616.31 instead of £1,610.91, HF03 £1,573.80 instead of £1,568.40.",
+   "3": "'Supply contract'!C24; 'Corrin Nov invoices'!U8",
+   "4": {
+    "sel": "hidden-state"
+   },
+   "5": {
+    "sel": "cell-value"
+   },
+   "6": "Struck through one sentence inside a live billing clause (a withdrawn standing-charge uplift for large sites), leaving the rest of the clause plain; the supplier's invoice still applies the uplift."
+  },
+  {
+   "1": "HF06's main meter G16L4419026 reads in tens of cubic metres: its index has a fixed zero on the last drum. Corrin's portal stores the reads as the raw four-figure index (31 October 4522, 30 November 4705) and only the cells' number format adds the zero back (shown as 45220 and 47050). Corrin bills the raw difference, 183 m3, instead of 1,830 m3. Pennant's invoices to September list the raw difference as units, but their kWh only works out at ten times that volume. Clause 3.4 says a meter with a fixed zero on its last drum registers in tens of cubic metres and is billed on the full index. The industry AQ of 24,210 kWh was built on the same raw reads, so it understates the site by ten times and does not show the scale.",
+   "2": "Bills the raw index: HF06 volume 183 m3 instead of 1,830, energy 2,025 kWh instead of 20,253, net charge £158.07 instead of £1,197.43.",
+   "3": "'Read history'!F105; 'Invoice history'!O73",
+   "4": {
+    "sel": "format-and-other"
+   },
+   "5": {
+    "sel": "number-format-masked"
+   },
+   "6": "Gave one meter a x10 index (fixed zero drum) stored raw in the supplier's portal, with the zero shown only by the number format; the supplier bills the raw difference. Clause 3.4 states the fixed-zero rule; Pennant's kWh history shows the true scale, while the industry AQ, built on the raw reads, does not."
+  }
+ ]
+}

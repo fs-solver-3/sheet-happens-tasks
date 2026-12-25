@@ -1,0 +1,27 @@
+Validated RTT position at the 30 September 2026 census (PC-flagged pathways excluded)
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 100 General Surgery | 113 | 8 |
+| 101 Urology | 92 | 11 |
+| 110 Trauma & Orthopaedics | 166 | 15 |
+| 120 ENT | 119 | 25 |
+| 130 Ophthalmology | 148 | 16 |
+| 320 Cardiology | 83 | 11 |
+| 330 Dermatology | 109 | 13 |
+| 502 Gynaecology | 97 | 14 |
+
+Total incomplete pathways: 927
+Total 52+ week waiters: 113
+Waiting under 18 weeks: 57.4%
+
+Method (raw PTL excluding PC was 938 pathways / 125 at 52+ weeks / 56.6% under 18):
+- Started from the 948 open pathways on the PTL extract. Waits are completed weeks from clock start to 30/09/2026.
+- Duplicates (policy 6.5): 3 patients had two pathways for the same referral, one keyed by a user and one created by the Lorenzo-to-Nova migration, with the same treatment function and clock start (NHS 792 781 6772 Urology, 128 433 3094 ENT, 771 335 0209 Cardiology). I counted each once (-3).
+- Clock stops recorded under old Lorenzo IDs (policy 5.3): the outcome extract still has "L-" pathway IDs after the July PAS change. I matched these to the PTL on NHS number plus treatment function. Five clock-stopping outcomes dated on or before the census close open PTL pathways: P372356 (T&O), P198368 (Urology), P533370 (Gynae), P130057 (T&O, decision not to treat) and P119412 (Cardiology). That's -5. L- rows where the NHS number matches but the treatment function doesn't (a different pathway) were left alone.
+- Keyed in error: Jo Pemberton's cell comments on Outcomes E253 and E449 say those two outcome-30 rows were cancelled on the day and the clocks are still running. Those pathways (P102214 Dermatology, P865105 Ophthalmology) stay open.
+- Insourcing (policy 5.4): the signed validation sign-off picture on the Validation tab (KUH/EAT/VAL/2026-39) closes P690656 (Ophthalmology, treated 12/09), P589176 (General Surgery, 18/09) and P739688 (Gynaecology, 24/08) at Harlow Vale. That's -3.
+- First-appointment DNAs (policy 6.3): 13 PTL pathways match the rebooking log on NHS number plus treatment function. Their clock restarts on the date the patient contacted us to rebook, which shortens their waits.
+- Ignored: outcomes dated after the census (P555335 ENT was treated 03/10, so it's still open at 30/09), and non-stopping outcomes 10/20/21.
+- Patient choice (policy 7.2): 10 PC-flagged pathways are excluded from every figure above. None of them were closed, so they still go in the separate note.
+- One to confirm: P130057 (T&O) was keyed by a user, not created by the migration. I've treated the Lorenzo decision-not-to-treat on 05/08 as its clock stop because the NHS number and treatment function match. If it's actually a separate referral, T&O goes to 167 / 16 at 52+ weeks (it waited 52+ weeks) and the totals to 928 / 114 / 57.3%.

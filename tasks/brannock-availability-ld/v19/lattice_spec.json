@@ -1,0 +1,44 @@
+{
+ "_comment": "v19: 31 lines; 4.3(b) varied to 35 h + unused 2025 allowance (40 h base). T1 14, T12 15 (T12 flat-40 3, flat-35 13), T8 10 (overlaps). Own-line split approximates.",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop",
+  "T10-hidden-owner-requests",
+  "T12-varied-allowance-carryover"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 10,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 0,
+  "T4-overlap": 1,
+  "T5-service-allowance": 0,
+  "T6-local-time": 1,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 5,
+  "T9-wo-only-stop": 0,
+  "T10-hidden-owner-requests": 0,
+  "all": 1,
+  "T12-varied-allowance-carryover": 7
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.2,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.85,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.65,
+  "T9-wo-only-stop": 0.95,
+  "T10-hidden-owner-requests": 0.95,
+  "T12-varied-allowance-carryover": 0.5
+ }
+}

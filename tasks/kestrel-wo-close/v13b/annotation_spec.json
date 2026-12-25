@@ -1,0 +1,136 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "WO register!F9:G16, WO register!H9:H16",
+"4": "Eight orders closed in October: WO-26402, 26408, 26411, 26417, 26423, 26429, 26436, 26444, with standard $/frame."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "GRN log!L285, GRN log!L376, GRN log!L443, FX rates!B6:B7",
+"4": "Rheintal lots L-5383, L-5474, L-5541 are in euros per kg (supplier terms); convert at 1.1745 (Sep) and 1.1612 (Oct)."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "GRN log!L205, FX rates!D6:D7",
+"4": "Lots L-5303, L-5372, L-5447, L-5473 are in C$ (number format only); convert at 0.7302 (Sep) and 0.7181 (Oct)."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "GRN log!M295",
+"4": "Lots L-5393, L-5397, L-5443 are from Mexico but keyed domestic: burden 6.5%."
+},
+{
+"1": "5",
+"2": "lookup",
+"3": "Supplier master!I2, GRN log!G225:G227",
+"4": "OVE letter (picture): 8% on profile despatched on/after 15 Sep 2026 incl. earlier orders. L-5323, L-5324, L-5325 despatched 12-13 Sep, not surcharged."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Profile weights!C5:E5",
+"4": "P-3020 weight 0.613 is lb/ft: bar weight 5.928 kg / 6.5 m = 0.912 kg/m. Other profiles tie."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Issues to WO!A2:F979, Pick lists!A2:F978",
+"4": "Reconcile every issue to its pick line by issue ref: MI-88460 (120 m, L-5435) is posted to WO-26471 but picked for WO-26417 - move it."
+},
+{
+"1": "8",
+"2": "lookup",
+"3": "Issues to WO!F432, Pick lists!E636",
+"4": "MI-88530 posted 630.5 m, picked 603.5 m (transposed; lot L-5490 would be overdrawn). Use 603.5."
+},
+{
+"1": "9",
+"2": "lookup",
+"3": "Issues to WO!A181:F185, GRN log!J185",
+"4": "MI-88283 repeats the previous day's 479.4 m GB-12 issue to WO-26402; no pick line, lot overdrawn. Exclude."
+},
+{
+"1": "10",
+"2": "lookup",
+"3": "Issues to WO!C421, Pick lists!A409",
+"4": "MI-88519 posted to WO-26432, picked for WO-26423 (transposed). Move it to WO-26423."
+},
+{
+"1": "11",
+"2": "lookup",
+"3": "Issues to WO!E316, Pick lists!C281",
+"4": "MI-88414 posted against lot L-5350, picked from L-5381. Cost it at the picked lot (surcharged)."
+},
+{
+"1": "12",
+"2": "lookup",
+"3": "Issues to WO!C488, Pick lists!A307",
+"4": "MI-88586 posted to WO-26441, picked for WO-26411. Move it to WO-26411 (euro lot)."
+},
+{
+"1": "13",
+"2": "lookup",
+"3": "Outside finishing!E22:E23, Outside finishing!E24, AP remittances!E51",
+"4": "BPC-24117 itemised $1,098.00 + $1,455.00 and re-posted as $2,553.00 for 480 frames; paid once. Drop the re-posted line."
+},
+{
+"1": "14",
+"2": "calculation",
+"3": "Issues to WO!F2:F979",
+"4": "Per order: sum issue metres x price/kg x kg/m (x FX, x1.08 where surcharged) x (1 + burden), plus finishing = total actual."
+},
+{
+"1": "15",
+"2": "calculation",
+"3": "FG receipts!E2:E129",
+"4": "Good frames = FG receipts per order; cost per good frame = total / good; variance = total - std x good."
+},
+{
+"1": "16",
+"2": "lookup",
+"3": "Quality log!D80:G80",
+"4": "12 WO-26436 frames scrapped after FG booking (reversal pending): 288 - 12 = 276 good frames."
+},
+{
+"1": "17",
+"2": "lookup",
+"3": "Quality log!G41, Quality log!G44",
+"4": "Sectioned frames can't be sold: WO-26408 305 - 3 = 302, WO-26417 268 - 4 = 264."
+},
+{
+"1": "18",
+"2": "calculation",
+"3": "WO register!H9:H16",
+"4": "Total actual $241,313.19; total variance $11,300.09 adverse."
+},
+{
+"1": "19",
+"2": "lookup",
+"3": "Outside finishing!C21:E21",
+"4": "BPC-24112 KF-720 coating line coded to WO-26411 (KF-600); WO-26432 has none. Exclude $494.10 from WO-26411."
+},
+{
+"1": "20",
+"2": "lookup",
+"3": "FG receipts!C39:E39",
+"4": "FGR-31437 is 24 KF-300 frames on KF-450 order WO-26408 (receipts would reach 329 of 320). Exclude."
+},
+{
+"1": "21",
+"2": "lookup",
+"3": "Issues to WO!D293, GRN log!I332",
+"4": "Die OV-4490 charge $2,400.00 issued to WO-26411 is tooling: exclude it from material cost."
+},
+{
+"1": "22",
+"2": "lookup",
+"3": "Quality log!G63, FG receipts!E82",
+"4": "6 WO-26429 frames re-booked after rework with no reversal: count once, 152 good frames."
+}
+]
+}

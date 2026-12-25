@@ -1,0 +1,11 @@
+step,kind,location,detail
+1,lookup,Terms!A4:C15,"Latest statement per month; strike price plus shape adjustment in force, else strike price alone; availability fee 1.60/MWh; CFADS excludes non-cash items; debt service is what falls due; minimum 1.20x."
+2,lookup,Tariff!D7:E7,"Q4 shape adjustment row is struck through (withdrawn), so none applies in October to December."
+3,lookup,Meter statements!A8:E8,"May replacement: dated before the statement it replaces and before its correction note, so the date is wrong and it is the latest."
+4,lookup,Meter statements!A16:E16,November replacement: same two proofs.
+5,calculation,Meter statements!D2:D17,"Generation 109,109 MWh; revenue H2 3,022,050, Q4 2,140,588, Dec 717,715; total 5,821,420."
+6,lookup,Remittances!G3,"Picture: OAR premium 38,940.00 replaces 41,280.00."
+7,lookup,Operating costs ledger!B615:G616,Two non-cash journals; exclude.
+8,calculation,Operating costs ledger!F2:G616,"O&M 1,233,688, insurance 75,235, spares 635,873, administration 387,951; total 2,646,778."
+9,lookup,Debt service!C4,Interest of 02 Jan 2026 fell due 31 Dec 2025; exclude.
+10,calculation,Debt service!C5:C8,"CFADS 3,174,641; debt service 2,621,950; DSCR 1.21x; pass; headroom 0.01x."

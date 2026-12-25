@@ -1,0 +1,115 @@
+[
+{
+"text": "States Trauma & Orthopaedics (110) incomplete pathways as 167.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States Trauma & Orthopaedics (110) waiters at 52 or more weeks as 16.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States ENT (120) incomplete pathways as 119.",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "States ENT (120) waiters at 52 or more weeks as 26.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States Ophthalmology (130) incomplete pathways as 149.",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "States Ophthalmology (130) waiters at 52 or more weeks as 17.",
+"type": "trap",
+"trap": "6",
+"tol": "0"
+},
+{
+"text": "States Urology (101) incomplete pathways as 93.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States Urology (101) waiters at 52 or more weeks as 12.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States Dermatology (330) incomplete pathways as 110.",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "States Dermatology (330) waiters at 52 or more weeks as 14.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States Cardiology (320) incomplete pathways as 83.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States Cardiology (320) waiters at 52 or more weeks as 12.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States Gynaecology (502) incomplete pathways as 98.",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "States Gynaecology (502) waiters at 52 or more weeks as 15.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States General Surgery (100) incomplete pathways as 113.",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "States General Surgery (100) waiters at 52 or more weeks as 9.",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "States the total number of incomplete pathways as 932.",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "States the total number of waiters at 52 or more weeks as 121.",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "States the percentage of pathways waiting under 18 weeks as 57.1%.",
+"type": "answer",
+"tol": "0.05"
+}
+]

@@ -1,0 +1,172 @@
+{
+"rows": [
+{
+"1": "Norrland joined the Buyer Group on 17 April 2026. From June its sales are posted under a new customer code, IC-NFAB, with the description \"Intercompany sales - NFAB, supply agreement 14-Mar-23\". The contract register sums only code C-U12, so it shows nil for Jun-26 to Sep-26. A solver who takes revenue from the register excludes May only.",
+"2": "Norrland 25.7, exclusions -352.9, Earn-out EBITDA 3,098.0, payment 489.8.",
+"3": "TB_Export!A376",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Recoded the Jun-26 to Sep-26 sales lines to IC-NFAB with a description that names only the acronym and the 14-Mar-23 supply agreement, which matches the register note for C-U12."
+},
+{
+"1": "DE account 6450, vehicle leasing, opened in January 2026 and holds EUR 63,600 of costs in the trial balance. The DE P&L template was never updated, so its EBITDA leaves the account out. SPA 1.3 defines EBITDA as revenue less cost of sales less operating expenses.",
+"2": "DE EBITDA 1,187.0, Earn-out EBITDA 3,067.9, payment 339.4.",
+"3": "PnL_DE!B15",
+"4": {
+"sel": "formula-semantics"
+},
+"5": {
+"sel": "formula-text"
+},
+"6": "Posted nine monthly leasing lines to a new account 6450 and built the P&L rows from a fixed account list that leaves 6450 out."
+},
+{
+"1": "The ledger holds a GBP 240,000 bonus accrual. SPA 1.3 says EBITDA is charged with the Management Bonus at the amount set by 4.5, 10% of the Earn-out Payment, in place of any accrual. The bonus depends on the payment and the payment on EBITDA, so the two must be solved together.",
+"2": "Accrual kept: Earn-out EBITDA 2,807.4, payment 0.0, band nil. One pass: payment 118.5.",
+"3": "SPA_Terms!B4",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Booked a 240,000 accrual in Sep-26 based on the FC's estimate and wrote the replacement rule into the EBITDA definition."
+},
+{
+"1": "Lausitz Energie Service GmbH appears on Corvane's register of group companies and associates, but its relationship is \"Associate (40% held)\". SPA 1.5 limits the Buyer Group to the Buyer and its subsidiaries, so its contract is not excluded.",
+"2": "Lausitz excluded: Earn-out EBITDA 2,868.0, payment 0.0, band nil.",
+"3": "Buyer_Group!B8",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Listed the associate beside the subsidiaries on a register titled \"group companies and associates\"."
+},
+{
+"1": "Corvane Automation GmbH is on the Buyer Group register as a subsidiary, but the contract register still carries the customer under its old name, Weissach Automotive Test GmbH (C-D11). Only Group Legal's comment on the Buyer Group register says the two are the same company, renamed on 1 July 2025 and owned by Corvane since March 2024. A solver who matches the names finds no Buyer Group customer called Weissach and leaves the contract in.",
+"2": "Weissach not excluded: exclusions -208.0, Earn-out EBITDA 3,194.6, payment 972.8, bonus 97.3.",
+"3": "Buyer_Group!A7",
+"4": {
+"sel": "hidden-member"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Kept the customer's pre-rename name on the contract register and recorded the rename only in a Group Legal comment on the Buyer Group register."
+},
+{
+"1": "SPA 1.6 excludes a Buyer Group customer only for the complete months it was in the Buyer Group. The contract register shows Corvane Sensors trading all year (it stayed a customer after Corvane sold it on 13 March 2026) and Norrland trading from April (it joined on 17 April 2026). March and April are part months, so the exclusion runs Oct-25 to Feb-26 for Corvane Sensors and from May-26 for Norrland. The two dates appear only in Group Legal's comments on the Buyer Group register.",
+"2": "Part months included: Corvane Sensors 100.3, Norrland 149.1, exclusions -493.8, Earn-out EBITDA 3,004.0, payment 20.1, bonus 2.0.",
+"3": "Buyer_Group!A5:A6",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Left Corvane Sensors' post-sale revenue and Norrland's pre-join April revenue on the register rows, and put the sale and joining dates only in Group Legal comments."
+},
+{
+"1": "The restructuring cap on SPA_Terms shows GBP 300,000, but a comment on that cell records a Deed of Variation dated 2 February 2026 that cuts the cap to GBP 150,000 for FY26. Restructuring claimed is 289,787.8, so the cap binds only at the varied figure.",
+"2": "Cap of 300,000 used: Restructuring Costs 289.8, Total Permitted Adjustments 462.2, Earn-out EBITDA 3,124.8, payment 623.9, bonus 62.4.",
+"3": "SPA_Terms!B18",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Left the original SPA cap in the cell and recorded the Deed of Variation only as a comment on it."
+},
+{
+"1": "The Kassel project team recharge of 60,000 is logged as \"Restructuring / Buyer Group charge\". SPA 3.1 counts a cost that meets two categories once, in the first category listed, which is restructuring. Adding it to Buyer Group Charges as well counts it twice.",
+"2": "Kassel counted in both: Buyer Group Charges 210.0, Total Permitted Adjustments 382.4, Earn-out EBITDA 3,071.6, payment 357.9, bonus 35.8.",
+"3": "Adjustments_Log!C7",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Gave the recharge a two-category label in the adjustments log and set the single-category rule in SPA 3.1."
+},
+{
+"1": "Corvane Automation GmbH (the renamed Weissach Automotive Test GmbH) is a Buyer Group member all year, but the contract register row for C-D11 stops at Jun-26. From July its sales are posted in the trial balance to an intercompany code, IC-CAG, described only as \"Intercompany sales - CAG, services agreement 02-Jul-21\". A solver who takes Weissach revenue from the register excludes Oct-25 to Jun-26 only.",
+"2": "Weissach Oct-25 to Jun-26 only: Weissach 180.7, exclusions -388.7, Earn-out EBITDA 3,074.1, payment 370.6, bonus 37.1.",
+"3": "TB_Export!A380",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Recoded the Jul-26 to Sep-26 sales to IC-CAG, named only by the company's initials and its services agreement, and left those months nil on the register."
+},
+{
+"1": "The contract register is titled GBP, but two customers are invoiced in euros, and only the euro number format on their cells shows it: Corvane Sensors s.r.o. (EUR 229.5k for Oct-25 to Feb-26, GBP 197.0k translated month by month) and Weissach Automotive Test GmbH (EUR revenue Oct-25 to Jun-26; its Jul-26 to Sep-26 sales sit in the TB under IC-CAG marked EUR). Neither row carries a currency label. A solver who reads the values as pounds overstates both exclusions.",
+"2": "Euro amounts read as GBP: Corvane Sensors 96.4, Weissach 275.0, exclusions -496.6, Earn-out EBITDA 3,002.2, payment 10.9, bonus 1.1.",
+"3": "Contract_Register!C8",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Gave two customers' rows in a GBP-titled register a euro number format with no currency label, and put the monthly rates on FX_Rates."
+},
+{
+"1": "The contract register lists Norrland twice under C-U12. The second line, at the foot of the register, holds 14,200 for May-26. The value is positive, and only its number format (\"CR\") shows it is a credit note against the May invoice line of 67,729. A solver who reads the values alone adds the credit as revenue, or drops it as a duplicate, and overstates Norrland's exclusion.",
+"2": "Credit added as revenue: Norrland 138.9, exclusions -466.1, UK EBITDA 2,033.6, Earn-out EBITDA 3,022.5, payment 112.5, bonus 11.2. Credit dropped: Norrland 132.1, exclusions -459.3, payment 135.2.",
+"3": "Contract_Register!J13",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Grossed up Norrland's May line by 14,200 and posted the matching credit note as a separate C-U12 line at the foot of the register, with a positive value and a \" CR\" number format as the only sign that it is a credit."
+},
+{
+"1": "The TB export was pulled after year end. Seven UK rows at its foot (accounts 4000, 5000, 6100 and one IC-NFAB sale to Norrland of 50,600) are dated Oct-26, which is FY27: FY26 runs from 1 October 2025 to 30 September 2026. They net to GBP 90,300. A solver who rebuilds UK EBITDA by summing each account over every TB row picks them up, and one who sums the IC-NFAB lines for Norrland also adds an FY27 month to the exclusion. Leaving them out makes the UK TB tie to PnL_UK.",
+"2": "Oct-26 rows included: UK EBITDA 2,097.4, Unadjusted EBITDA 3,230.0, Norrland 149.5, exclusions -476.8, Earn-out EBITDA 3,075.6, payment 378.0, bonus 37.8.",
+"3": "TB_Export!D385",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Appended seven October 2026 UK postings (revenue, an IC-NFAB sale, cost of sales, staff costs) to the end of the FY26 TB export, and stated the FY26 period on the Cover."
+},
+{
+"1": "SPA 3.3 (SPA_Terms!B12) lists the permitted adjustments. The cell's last words, \"in each case only to the extent that the item exceeds GBP 20,000\", are struck through: the deductible was deleted at signing. Only the strikethrough on that run of text shows it. Read as plain text, the sentence still carries it. Applied, it cuts the litigation add-back to 2.4 and the Buyer Group charge to 130.0; restructuring stays at the cap.",
+"2": "Deductible applied: Buyer Group Charges 130.0, Total Permitted Adjustments 282.4, Earn-out EBITDA 3,004.9, payment 24.6, bonus 2.5, UK EBITDA 2,042.4, Unadjusted EBITDA 3,175.0.",
+"3": "SPA_Terms!B12",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Kept the negotiation draft's per-item deductible at the end of clause 3.3 and struck only those words through, to show they were deleted at signing."
+},
+{
+"1": "The Buyer Group register's note column gives the dates the Corvane Sensors sale (20 Feb 2026) and the Norrland purchase (27 Mar 2026) were agreed. Membership of the Buyer Group under SPA 1.5 turns on being a subsidiary, which changes at completion, not at signing. Only Group Legal's comments give the completion dates, 13 Mar 2026 and 17 Apr 2026, when the shares transferred. Using the register dates moves both complete-month windows by one month.",
+"2": "Agreement dates used: Corvane Sensors Oct-25 to Jan-26, 66.7; Norrland Apr-26 to Sep-26, 149.1; exclusions -460.2, Earn-out EBITDA 3,026.4, payment 132.1, bonus 13.2, UK EBITDA 2,031.7, Unadjusted EBITDA 3,164.2.",
+"3": "Buyer_Group!C5:C6",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Wrote the date each deal was agreed into the register's note column and left the completion dates to Group Legal's comments on the company names."
+}
+]
+}

@@ -1,0 +1,17 @@
+{
+ "combos": {
+  "Category": "Extract with Rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Format",
+   "Embedded-Image",
+   "Filtered-Row",
+   "Cell-Value"
+  ]
+ },
+ "time": 3.5
+}

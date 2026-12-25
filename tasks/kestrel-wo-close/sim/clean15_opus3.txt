@@ -1,0 +1,40 @@
+I've worked out the actual material cost for the eight orders closed in October. The workbook's own formulas would give the wrong answer, mainly because of several errors in the records and some charges that were never keyed in. Here is what I changed:
+
+**Material issued**
+- **Pick lists over the issue log:** I used the pick lists where the two disagree.
+  - Three issues were booked to the wrong order. MI-88460 belongs to WO-26417, MI-88519 to WO-26423 and MI-88586 to WO-26411.
+  - MI-88530 was keyed as 630.5 m but 603.5 m was picked.
+  - MI-88414 used the wrong lot; the right one is L-5381 (Ohio Valley).
+  - MI-88283 is a duplicate with no pick list, and it over-draws its lot, so I left it out.
+- **Die excluded:** the extrusion die TL-4490 ($2,400) was issued to WO-26411. It's a one-off tooling charge, not material, so I left it out.
+- **Ohio Valley surcharge:** there's a letter from Ohio Valley Extrusions pasted as an image on the Supplier master tab. It adds 8% to extruded profile shipped on or after 15 Sep 2026, so I applied it to those lots.
+- **Weight per metre of P-3020:** the Profile weights tab shows 0.613 kg/m, which doesn't match its own bar weight. I used 5.928 kg ÷ 6.5 m = 0.912 kg/m, which matches how the lots are used up.
+- **Rheintal lots:** I treated their prices as euros, because the supplier is German and an FX tab exists. I converted at the average rate for the month received. Nothing in the workbook actually states the currency, so please confirm this one.
+
+**Burden**
+- Domestic profile is at 4.6% on issues from 1 Sep, not 4%. The controller approved this in memo FM-26-114, which is noted in a comment on the Burden rates tab but hasn't been keyed in yet.
+- All other classes are at the table rates, and finishing carries no burden.
+
+**Outside finishing**
+- I left out the $2,553 line on invoice BPC-24117. It's the invoice subtotal ($1,098 + $1,455), not a charge for 480 frames.
+- I left out the $494.10 KF-720 coating line charged to WO-26411, which makes KF-600 frames. It belongs to another order.
+- I kept the delivery charges and re-coats. One of those, the $216 re-coat on WO-26402, was invoiced on 26 Oct, after that order closed on 6 Oct. Take it out if you treat late charges as November costs.
+
+**Good frames**
+- WO-26408: I left out FGR-31437 (24 frames). It was booked as KF-300, but the order makes KF-450.
+- WO-26429: I left out FGR-31480 (6 frames). Those were pulled back from the FG store and booked in again without the first receipt being reversed.
+- WO-26436: I took off the 12 frames scrapped on 27 Oct. Their FG reversal hasn't been raised in the ERP yet.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,703.89 | 231 | $128.59 | $129.60 | $233.71 favourable |
+| WO-26408 | $35,746.30 | 305 | $117.20 | $113.20 | $1,220.30 adverse |
+| WO-26411 | $32,466.65 | 141 | $230.26 | $203.90 | $3,716.75 adverse |
+| WO-26417 | $36,402.08 | 268 | $135.83 | $129.60 | $1,669.28 adverse |
+| WO-26423 | $20,052.53 | 173 | $115.91 | $112.40 | $607.33 adverse |
+| WO-26429 | $34,395.38 | 152 | $226.29 | $203.90 | $3,402.58 adverse |
+| WO-26436 | $33,058.51 | 276 | $119.78 | $113.20 | $1,815.31 adverse |
+| WO-26444 | $22,395.21 | 189 | $118.49 | $112.40 | $1,151.61 adverse |
+
+Total actual material cost: $244,220.55
+Total variance: $13,349.45 adverse

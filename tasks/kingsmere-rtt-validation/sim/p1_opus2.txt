@@ -1,0 +1,24 @@
+Validated RTT position at the 30 September 2026 census
+
+| Treatment function | Incomplete pathways | 52+ week waiters |
+|---|---|---|
+| 110 Trauma & Orthopaedics | 168 | 15 |
+| 120 ENT | 120 | 25 |
+| 130 Ophthalmology | 148 | 15 |
+| 101 Urology | 94 | 12 |
+| 330 Dermatology | 109 | 13 |
+| 320 Cardiology | 84 | 11 |
+| 502 Gynaecology | 98 | 15 |
+| 100 General Surgery | 114 | 8 |
+
+Total incomplete pathways: 935
+Total 52+ week waiters: 114
+Waiting under 18 weeks: 56.8%
+
+Method (starting from the 948 pathways on the raw PTL, where the raw 52+ count excluding PC is 128):
+- Clock stops from the outcome extract (30/34/35/36 dated on or before 30/09). Seven open pathways had a clock stop keyed under their old Lorenzo ID (L-xxxxxxx) after the July PAS migration. I matched these on NHS number plus treatment function and removed them: P198368, P130057, P102214, P119412, P865105 (all 52+) and two shorter waiters. I did not apply four L- stops where only the NHS number matched and the treatment function was different, because those belong to a different referral. P468548's outcome 30 is dated 03/10/2026, after the census, so that pathway stays open.
+- Insourcing treatment (policy 5.4). The week-39 validation sign-off is an image on the Validation tab, not in the cells. It closes P735724 (130, treated 25/08), P892429 (100, 22/08) and P739688 (502, 18/09) at Harlow Vale. All three are removed.
+- Duplicates (policy 6.5). Three patients have two pathways with the same NHS number, treatment function and clock start, one created by USER and one by MIGRATION. I kept one of each and removed the MIGRATION copy: P553612 (101), P726805 (120) and P644756 (320).
+- First-appointment DNAs (policy 6.3). 14 PTL pathways appear in the rebooking log. I restarted each clock on the date the patient contacted the trust to rebook. This takes four pathways out of the 52+ group: P761049 (100), P866644 (110), P169177 (120) and P145023 (330). P584398 (502) also drops below 52 weeks under this rule.
+- Waits are counted in completed weeks from the clock start to 30/09/2026. The six PC-flagged pathways stay in the incomplete count and in the under-18 numerator but are left out of the 52+ figure (policy 7.2). Five of them would otherwise be 52+: one each in 100, 110, 120, 130 and 320. Per 7.2, they should be reported in a separate note.
+- Under 18 weeks: 531 of 935 validated pathways = 56.8%.

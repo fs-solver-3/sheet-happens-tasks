@@ -1,0 +1,112 @@
+[
+{
+"text": "Reports active registered patients as 53.",
+"type": "answer"
+},
+{
+"text": "Reports the number of patients with a valid HbA1c in the last 12 months as 47.",
+"type": "answer"
+},
+{
+"text": "Reports the number of patients with a completed annual review in the last 12 months as 48.",
+"type": "answer"
+},
+{
+"text": "Reports patients overdue for review as 5.",
+"type": "answer"
+},
+{
+"text": "Reports HbA1c coverage as 88.6 percent.",
+"type": "answer"
+},
+{
+"text": "Reports review coverage as 90.5 percent.",
+"type": "answer"
+},
+{
+"text": "Uses 30 September 2026 as the reporting date.",
+"type": "answer"
+},
+{
+"text": "States that HbA1c coverage is 1.9 percentage points below review coverage.",
+"type": "answer"
+},
+{
+"text": "Treats DMR-126's most recent HbA1c as filed under the wrong patient, its demographics matching DMR-141.",
+"type": "trap",
+"trap": "5"
+},
+{
+"text": "Treats the review filed under DMR-105 as belonging to another patient, its demographics matching DMR-150.",
+"type": "trap",
+"trap": "8"
+},
+{
+"text": "Treats DMR-130 as not on the active register because a cell comment on its status records that the patient left on 5 September 2026.",
+"type": "trap",
+"trap": "9"
+},
+{
+"text": "Treats DMR-135 as not monitored because its most recent HbA1c was voided on the hidden Lab corrections sheet.",
+"type": "trap",
+"trap": "10"
+},
+{
+"text": "Reports that 6 active patients have no valid HbA1c in the last 12 months.",
+"type": "answer"
+},
+{
+"text": "States that the number of active patients with no valid HbA1c is greater than the number overdue for review.",
+"type": "answer"
+},
+{
+"text": "Uses a 12-month window from 1 October 2025 to 30 September 2026.",
+"type": "answer"
+},
+{
+"text": "States that 1 additional active patient with a valid HbA1c would be needed for HbA1c coverage to match review coverage.",
+"type": "answer"
+},
+{
+"text": "Treats DMR-158 as not registered on the reporting date because its registration date is 01 November 2026.",
+"type": "trap",
+"trap": "1"
+},
+{
+"text": "Treats DMR-104's 08 February 2027 HbA1c as a future-dated row that does not count.",
+"type": "trap",
+"trap": "2"
+},
+{
+"text": "Treats DMR-112's most recent HbA1c as a haemolysed, non-reportable sample.",
+"type": "trap",
+"trap": "3"
+},
+{
+"text": "Treats DMR-125's 5 mmol/mol HbA1c as an out-of-range data error.",
+"type": "trap",
+"trap": "4"
+},
+{
+"text": "Treats DMR-137's only in-window review as a medication review rather than an annual review.",
+"type": "trap",
+"trap": "6"
+},
+{
+"text": "Treats DMR-109's annual review as cancelled.",
+"type": "trap",
+"trap": "7"
+},
+{
+"text": "States that 42 active patients have both a valid HbA1c and a completed annual review.",
+"type": "answer"
+},
+{
+"text": "States that 5 active patients have a valid HbA1c but no completed annual review.",
+"type": "answer"
+},
+{
+"text": "States that 6 active patients have a completed annual review but no valid HbA1c.",
+"type": "answer"
+}
+]

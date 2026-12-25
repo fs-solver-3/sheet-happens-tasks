@@ -1,0 +1,20 @@
+Wexcombe M6 (September 2026) elective EBD validation
+
+HRG | Validated excess bed days | Validated amount
+EA14Z | 3 | £1,215.00
+FF31B | 14 | £4,144.00
+HC04B | 6 | £2,010.00
+HN12A | 11 | £4,022.70
+HN13B | 3 | £1,021.20
+HN14C | 7 | £2,318.40
+HN22B | 10 | £3,473.00
+HN24C | 0 | £0.00
+LB40C | 6 | £1,626.00
+MA08B | 4 | £1,048.00
+
+Total validated EBD amount: £22,453.80
+Challenge amount: £10,548.40
+
+(Validated days total 69; invoiced 101 days / £33,002.20.)
+
+Method: recalculated all 295 spells on the EBD schedule against the Contract notes. (1) Only patients on a practice in the H&T ICB list are payable (cl 5.1) - spells for K-coded North Avonmere practices removed (this zeroes HN24C). (2) LoS = calendar-day changes less adult critical care days from the ACP extract (cl 5.2). (3) Trim point = elective trim for the Spell HRG, minimum 5 days (cl 5.3) - the trust's schedule used the lower tariff trim points and, on 3 spells, the HRG column rather than the Spell HRG. (4) Price = tariff EBD price x local factor (115% for HN chapter, cl 5.4/5.5). Ward transfers, coding queries (all closed, no HRG change), non-elective and M5 tabs showed no further adjustments. Caveat: CV-07 (27 Aug 2026) varies local prices for discharges from 1 Sep but its content is not transcribed, so tariff prices as loaded were used; worth checking.

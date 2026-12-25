@@ -1,0 +1,18 @@
+{
+ "combos": {
+  "Category": "Extract with Rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "Embedded-Image",
+   "Cell-Comment",
+   "Format",
+   "Cell-Value"
+  ]
+ },
+ "time": 4.2,
+ "aiuse": "DRAFT for you to edit: I designed the task, its scenario and the traps with an AI assistant, which generated the workbook data, the scanned supplier letter image, the golden answer and the rubric from that design. I checked the figures against the workbook. After test runs I added and changed traps (a cell comment on a burden rate, struck-through invoice lines, and a pointer to supplier notices on the Read me tab)."
+}

@@ -1,0 +1,117 @@
+{
+ "task": "Fellgate DSCR certificate (v21)",
+ "lines": [
+  {
+   "label": "Total generation",
+   "value": 109078,
+   "tol": 0
+  },
+  {
+   "label": "January revenue",
+   "value": 670864,
+   "tol": 2
+  },
+  {
+   "label": "February revenue",
+   "value": 610361,
+   "tol": 2
+  },
+  {
+   "label": "March revenue",
+   "value": 650948,
+   "tol": 2
+  },
+  {
+   "label": "April revenue",
+   "value": 290212,
+   "tol": 2
+  },
+  {
+   "label": "May revenue",
+   "value": 279200,
+   "tol": 2
+  },
+  {
+   "label": "June revenue",
+   "value": 269813,
+   "tol": 2
+  },
+  {
+   "label": "July revenue",
+   "value": 296114,
+   "tol": 2
+  },
+  {
+   "label": "August revenue",
+   "value": 298900,
+   "tol": 2
+  },
+  {
+   "label": "September revenue",
+   "value": 295164,
+   "tol": 2
+  },
+  {
+   "label": "October revenue",
+   "value": 736010,
+   "tol": 2
+  },
+  {
+   "label": "November revenue",
+   "value": 688406,
+   "tol": 2
+  },
+  {
+   "label": "December revenue",
+   "value": 717687,
+   "tol": 2
+  },
+  {
+   "label": "Total revenue",
+   "value": 5803681,
+   "tol": 2
+  },
+  {
+   "label": "O&M costs",
+   "value": 1274540,
+   "tol": 2
+  },
+  {
+   "label": "Spares costs",
+   "value": 639069,
+   "tol": 2
+  },
+  {
+   "label": "Administration costs",
+   "value": 393434,
+   "tol": 2
+  },
+  {
+   "label": "Total operating costs",
+   "value": 2706231,
+   "tol": 2
+  },
+  {
+   "label": "CFADS",
+   "value": 3097450,
+   "tol": 2
+  },
+  {
+   "label": "Total debt service",
+   "value": 2563950,
+   "tol": 0
+  },
+  {
+   "regex": "DSCR:\\s*([\\d.]+)",
+   "equals": "1.21"
+  },
+  {
+   "regex": "covenant:\\s*\\**\\s*(\\w+)",
+   "equals": "pass"
+  },
+  {
+   "regex": "headroom:\\s*\\**\\s*(-?[\\d.]+)",
+   "equals": "0.01"
+  }
+ ]
+}

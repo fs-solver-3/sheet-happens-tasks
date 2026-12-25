@@ -1,0 +1,100 @@
+{
+"rows": [
+{
+"1": "Clause 3.2 on the Contract tab lists the account rates in one sentence. The words giving Hartwell Homeware GBP 66.00 per pallet are struck through inside that live sentence (the cell itself is not struck); Marrick's GBP 70.00 is not. Amendment No. 1 (clause 9.1) applies from 1 October 2026, and the struck words are the only sign that the Hartwell rate was removed. Hartwell is therefore billed at the zone B rate of GBP 78.00, as invoiced. The Sep check tab (September, before the amendment) still applies GBP 66.00.",
+"2": "Applies GBP 66.00 to Hartwell: HL-6103 payable GBP 820.12 instead of GBP 1,020.24; total payable GBP 9,959.33 instead of GBP 10,338.65.",
+"3": "Contract!C13",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Struck through only the words giving the withdrawn account rate inside the live clause 3.2 sentence, and kept last quarter's approved check that used it."
+},
+{
+"1": "Clause 4.2 on the Contract tab reads that freight is payable on pallets signed for, followed by struck-through words giving Caldwell a 5% volume rebate on consignments of 10 or more pallets, deducted at payment. Only that part of the live sentence is struck. Amendment No. 1 (clause 9.1) applies from 1 October 2026, and the struck words are the only sign that the rebate was deleted. The Sep check tab (September, before the amendment) still deducts it with live formulas. No rebate applies to HL-24117; 6 consignments have 10 or more pallets signed.",
+"2": "Deducts the deleted 5% rebate: HL-6104 payable GBP 1,130.77 instead of GBP 1,190.28; total payable GBP 10,049.81 instead of GBP 10,338.65.",
+"3": "Contract!C15",
+"4": {
+"sel": "format-and-other"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Struck through only the rebate words at the end of the live clause 4.2 sentence, and kept last quarter's approved check that deducts it with live formulas."
+},
+{
+"1": "Kilnworth Tiles (account C-1127, Swansea SA6 8QT) is a new account that is not on the consignee master. The checking column on the Invoice tab (H, 'Zone per our master') uses VLOOKUP with approximate match (TRUE) on the code-sorted master, so for HL-6114 it silently returns the zone of the account just before it (B) instead of an error. The POD export gives the delivery postcode SA6 8QT, and every SA account on the master is zone C, so the invoiced zone C (GBP 95.00) is right.",
+"2": "Trusts the lookup column: HL-6114 at GBP 78.00, payable GBP 765.18 instead of GBP 931.95.",
+"3": "Invoice!H18",
+"4": {
+"sel": "formula-semantics"
+},
+"5": {
+"sel": "formula-text"
+},
+"6": "Added a checking column that looks up each consignee's zone with an approximate-match VLOOKUP, and invoiced a new account that is missing from the master."
+},
+{
+"1": "Harborne's letter of 19 October 2026 (an uncaptioned picture on the Consignees tab) moves postcode areas EX and TQ from zone C to zone B for consignments collected from 2 November 2026; PL and TR stay in zone C. The invoice and the consignee master still show zone C. Dartmoor Kilns (TQ13) and Exe Valley Tiles (EX2) are zone B at GBP 78.00. Plymouth Build Supplies (PL6) stays in zone C.",
+"2": "Keeps zone C (GBP 95.00): HL-6104 payable GBP 1,377.22 instead of GBP 1,190.28; total payable GBP 10,894.55 instead of GBP 10,338.65.",
+"3": "Consignees!G42",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Put the carrier's zone-change letter as a picture beside the consignee master, with no caption or cell pointing to it. The master's zone column was not updated."
+},
+{
+"1": "Clause 3.2 gives Marrick Stores a live account rate of GBP 70.00 per pallet, which replaces the zone C rate. The invoice bills GBP 95.00.",
+"2": "Pays Marrick at the invoiced zone rate: HL-6102 payable GBP 828.40 instead of GBP 610.40.",
+"3": "Contract!C13",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Billed an account-rate consignee at the card zone rate."
+},
+{
+"1": "HL-6108 (Garrick Trade, 6 pallets) is cancelled in the despatch log and has no proof of delivery, but it is still invoiced. Nothing is payable on it.",
+"2": "Pays HL-6108: GBP 405.48 instead of GBP 0.00.",
+"3": "Despatch log!I677",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Cancelled one booking in the week's despatch rows but kept it on the carrier invoice."
+},
+{
+"1": "The POD export shows 13 pallets signed for on HL-6109 (Fenwick Supply), not the 15 invoiced. Clause 4.2 pays on pallets signed for.",
+"2": "Pays 15 pallets: HL-6109 payable GBP 1,211.54 instead of GBP 1,105.26.",
+"3": "POD returns!E18",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Exported the carrier's POD data with fewer pallets signed than were invoiced on one consignment."
+},
+{
+"1": "HL-6105 (Brindle & Co) is invoiced at zone C, but the consignee master puts Brindle (Coventry, CV6) in Harborne zone B. Nothing flags the difference.",
+"2": "Pays the invoiced zone C rate: HL-6105 payable GBP 931.95 instead of GBP 765.18.",
+"3": "Consignees!G80",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one invoice line with the wrong zone letter, with no flag."
+}
+]
+}

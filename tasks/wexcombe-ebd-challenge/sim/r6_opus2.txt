@@ -1,0 +1,34 @@
+Wexcombe month 6 (September 2026 discharges): elective excess bed day validation
+
+| HRG   | Validated excess bed days | Validated amount |
+|-------|---------------------------|------------------|
+| EA14Z | 5                         | £2,025.00        |
+| FF31B | 7                         | £2,072.00        |
+| HC04B | 6                         | £2,010.00        |
+| HN12A | 11                        | £3,498.00        |
+| HN13B | 3                         | £888.00          |
+| HN14C | 7                         | £2,016.00        |
+| HN22B | 5                         | £1,510.00        |
+| HN24C | 3                         | £822.00          |
+| LB40C | 4                         | £1,084.00        |
+| MA08B | 3                         | £786.00          |
+
+Total validated EBD amount: £16,711.00
+Challenge amount: £16,291.20 (invoiced £33,002.20 on line 5, 94 excess days, less £16,711.00 validated, 54 days)
+
+Method:
+- I rebuilt every spell on the trust's EBD schedule against the contract rules on the Contract notes tab instead of using the trust's formulas.
+- Eligibility (5.1): I removed 7 spells whose GP practice is a North Avonmere ICB practice on our practice list, even though the trust coded them to us: WX2604338, 04426, 04913, 05058, 05434, 05543 and 05787. Two of these had excess days billed: 05543 (HN24C, 4 days) and 05787 (EA14Z, 4 days).
+- Length of stay (5.2): calendar days from admission to discharge, less adult critical care days. I matched the ACP extract on NHS number and spell dates, not on spell ID, because some ACP spell IDs are mis-keyed:
+  - WX2604446 belongs to WX2604464.
+  - WX2605719 belongs to WX2605791. That ID is a separate non-elective spell.
+  - The rows keyed WX2604190 and WX2605714 belong to WX2604139 and WX2605221 by NHS number. So no critical care comes off 04190 or 05714.
+- Medically fit for discharge (5.6): the agreed outcome letter of 14/10/2026 (picture on the Challenges tab, ref WHT/CON/DC/2026-06) says it applies to the month 6 invoice. For WX2604859 (FF31B), WX2605848 (HN22B) and WX2606064 (MA08B), length of stay ends on the MFFD date.
+- HRG: I priced on the Spell HRG, not the first-FCE HRG column. This affects 3 spells:
+  - WX2604182 is HN12A, not HN22B.
+  - WX2605402 is HN14C, not HN13B.
+  - WX2605731 is HN13B, not HN14C.
+  None of the coding queries changed an HRG.
+- Trim point (5.3): elective trim point, with a minimum of 5 days. The schedule had no floor, which overcharged LB40C, HN14C, MA08B and others. Excess days = LoS less trim point, never below zero.
+- Price (5.4): the Tariff EBD unit price with no uplift. Clause 5.5 (LV-2025-02, the 115% factor on HN chapter HRGs) is struck through. CV-07 varies local prices for discharges from 1 September 2026. The Tariff tab still carries the old 1.15 factor and the trust's schedule applied it to every HN HRG, so I left it out.
+- Month 5 schedule, non-elective spells and ward transfers: no overlaps or double billing found.

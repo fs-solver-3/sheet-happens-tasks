@@ -1,0 +1,28 @@
+Hi, you were right, the invoice is high. Invoiced total is GBP 11,854.84 and we should pay GBP 10,338.65. Payable = signed pallets x rate, plus the 9% fuel surcharge on each line.
+
+Why it differs:
+- Hartwell Homeware (HL-6103, 6106, 6111): invoiced at zone B (GBP 78), which is right. The Hartwell trial rate of GBP 66 and the 5% volume rebate are struck through in the Contract tab (Amendment No. 1, from 1 Oct), so neither applies, unlike in the September check.
+- Zone change: Harborne's letter of 19 Oct moves EX and TQ postcodes from zone C to B for collections from 2 Nov. Dartmoor Kilns (HL-6104, 6112) and Exe Valley Tiles (HL-6107) were billed at C (GBP 95) and should be B (GBP 78). Plymouth stays C.
+- Brindle & Co (HL-6105): billed at C, but CV6 is zone B in our master, so GBP 78.
+- Marrick Stores (HL-6102): Schedule 2 account rate of GBP 70 replaces the zone rate.
+- Kilnworth Tiles (HL-6114): C-1127 is not in the consignee master, so the zone lookup on the Invoice tab returns the wrong row (approximate match). The postcode is SA6 (Swansea), zone C, so GBP 95 stands.
+- Pallets: HL-6108 (Garrick Trade) has no POD, so payable is nil. HL-6109 (Fenwick) was invoiced for 15 pallets but 13 were signed.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62 | 675.80
+HL-6102 | 70 | 610.40
+HL-6103 | 78 | 1,020.24
+HL-6104 | 78 | 1,190.28
+HL-6105 | 78 | 765.18
+HL-6106 | 78 | 595.14
+HL-6107 | 78 | 935.22
+HL-6108 | 62 | 0.00 (no POD, not payable until proof of delivery is supplied)
+HL-6109 | 78 | 1,105.26
+HL-6110 | 95 | 828.40
+HL-6111 | 78 | 850.20
+HL-6112 | 78 | 425.10
+HL-6113 | 62 | 405.48
+HL-6114 | 95 | 931.95
+
+Total payable: GBP 10,338.65
+Short-pay: GBP 1,516.19

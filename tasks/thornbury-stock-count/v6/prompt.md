@@ -1,0 +1,3 @@
+Plant 2 did its year-end stock count on 30 November and I need to get the book-to-physical adjustment posted before the ledger closes. Everything from the count is in the workbook, including the variance report ERP ran the next morning. Can you work out the adjustment we should post for each item on the variance report?
+
+Please answer here in your reply with a table with the columns Item | Adjustment qty | Adjustment GBP, one row for every item on the variance report. Give quantities in the item's stock unit and values at standard cost to the penny, with losses as negative numbers. Under the table put the net adjustment as "Net adjustment GBP: ..." and finish with one line, either "CFO sign-off needed: yes" or "CFO sign-off needed: no".

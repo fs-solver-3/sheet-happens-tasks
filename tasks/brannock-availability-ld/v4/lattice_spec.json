@@ -1,0 +1,38 @@
+{
+ "_comment": "v4: 23 lines, 12 WTGs. T1 strike 9 lines (WTG02/08/12 C,E,A); T6 3; T8 3; T9 (WO-only stop) 2; easy traps 1 each; LDs derived. catch_prob from v1-v3 single tries (T1 caught 1 of 3, others 3 of 3 where present).",
+ "traps": [
+  "T1-struck-C601",
+  "T2-grid-no-event",
+  "T3-carry-in",
+  "T4-overlap",
+  "T5-service-allowance",
+  "T6-local-time",
+  "T7-settlement-run",
+  "T8-swapped-date",
+  "T9-wo-only-stop"
+ ],
+ "lines": {
+  "free": 0,
+  "T1-struck-C601": 9,
+  "T2-grid-no-event": 1,
+  "T3-carry-in": 1,
+  "T4-overlap": 1,
+  "T5-service-allowance": 1,
+  "T6-local-time": 3,
+  "T7-settlement-run": 1,
+  "T8-swapped-date": 3,
+  "T9-wo-only-stop": 2,
+  "all": 1
+ },
+ "catch_prob": {
+  "T1-struck-C601": 0.35,
+  "T2-grid-no-event": 0.95,
+  "T3-carry-in": 0.95,
+  "T4-overlap": 0.95,
+  "T5-service-allowance": 0.95,
+  "T6-local-time": 0.75,
+  "T7-settlement-run": 0.8,
+  "T8-swapped-date": 0.6,
+  "T9-wo-only-stop": 0.5
+ }
+}

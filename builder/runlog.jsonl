@@ -1,0 +1,788 @@
+{"ts": "2026-12-03T14:24:40", "task": "finance_demo", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:24:40", "task": "finance_demo", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 0.1, "verdict": "d=load(task); findings=[]; blocking=[]"}
+{"ts": "2026-12-03T14:24:40", "task": "finance_demo", "stage": "recalc", "ok": false, "exit": 1, "seconds": 1.8, "verdict": "RECALC: FAIL \u2014 fix the cells or recalculate and re-save the workbook"}
+{"ts": "2026-12-03T14:24:40", "task": "finance_demo", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-03T14:25:21", "task": "finance_demo", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:25:21", "task": "finance_demo", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 0.2, "verdict": "blocking, findings = check(task)"}
+{"ts": "2026-12-03T14:25:21", "task": "finance_demo", "stage": "recalc", "ok": false, "exit": 1, "seconds": 2.6, "verdict": "RECALC: FAIL \u2014 fix the cells or recalculate and re-save the workbook"}
+{"ts": "2026-12-03T14:25:21", "task": "finance_demo", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-03T14:26:09", "task": "finance_demo", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:26:09", "task": "finance_demo", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.7, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-03T14:26:09", "task": "finance_demo", "stage": "recalc", "ok": false, "exit": 1, "seconds": 1.9, "verdict": "RECALC: FAIL \u2014 fix the cells or recalculate and re-save the workbook"}
+{"ts": "2026-12-03T14:26:09", "task": "finance_demo", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-03T14:41:26", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.2, "verdict": "musts = [c for c in r if c.get(\"must_pass\")]"}
+{"ts": "2026-12-03T14:41:59", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.4, "verdict": "5 blocking, 21 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-03T14:43:46", "task": "dscr-certificate", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "warn(\"Workbook contains no default style, apply openpyxl's default\")"}
+{"ts": "2026-12-03T14:43:46", "task": "dscr-certificate", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.5, "verdict": "warn(\"Workbook contains no default style, apply openpyxl's default\")"}
+{"ts": "2026-12-03T14:43:46", "task": "dscr-certificate", "stage": "recalc", "ok": true, "exit": 0, "seconds": 4.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-03T14:43:46", "task": "dscr-certificate", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-03T14:44:08", "task": "dscr-certificate", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 6 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:44:08", "task": "dscr-certificate", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-03T14:44:08", "task": "dscr-certificate", "stage": "recalc", "ok": true, "exit": 0, "seconds": 4.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-03T14:44:08", "task": "dscr-certificate", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-03T14:53:39", "task": "dscr-certificate", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 6 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:53:39", "task": "dscr-certificate", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-03T14:53:39", "task": "dscr-certificate", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-03T14:53:39", "task": "dscr-certificate", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-03T14:55:41", "task": "dscr-certificate", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 6 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T14:55:41", "task": "dscr-certificate", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-03T14:55:41", "task": "dscr-certificate", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-03T14:55:41", "task": "dscr-certificate", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-03T15:39:10", "task": "ap15", "stage": "lattice", "ok": true, "exit": 0, "seconds": 3.0, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-03T15:39:10", "task": "ap15", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-03T15:39:10", "task": "ap15", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 25.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-03T15:39:10", "task": "ap15", "stage": "recalc", "ok": true, "exit": 0, "seconds": 21.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-03T15:39:10", "task": "ap15", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T00:48:53", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.2, "verdict": "1 blocking, 23 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T00:49:08", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.3, "verdict": "1 blocking, 23 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T00:49:08", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.5, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T00:49:08", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T00:49:08", "task": "dm-coverage-audit", "stage": "pictures", "ok": false, "exit": 1, "seconds": 0.1, "verdict": "PICTURES: FAIL"}
+{"ts": "2026-12-06T00:49:12", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 24 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T00:49:12", "task": "calder-steel-adjustment", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T00:49:12", "task": "calder-steel-adjustment", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T00:49:12", "task": "calder-steel-adjustment", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T01:40:22", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.2, "verdict": "1 blocking, 23 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T01:40:22", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T01:40:22", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T01:40:22", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T01:40:50", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 3 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T01:40:50", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T01:40:50", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T01:40:50", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T01:41:09", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T01:41:09", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T01:41:09", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T01:41:09", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T01:58:53", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 24 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T01:58:53", "task": "calder-steel-adjustment", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T01:58:53", "task": "calder-steel-adjustment", "stage": "recalc", "ok": true, "exit": 0, "seconds": 6.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T01:58:53", "task": "calder-steel-adjustment", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T02:08:25", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T02:08:25", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T02:08:25", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T02:08:25", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T02:16:26", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.4, "verdict": "1 blocking, 24 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T02:16:35", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.4, "verdict": "1 blocking, 24 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T02:17:15", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 24 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T02:17:15", "task": "calder-steel-adjustment", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T02:17:15", "task": "calder-steel-adjustment", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T02:17:15", "task": "calder-steel-adjustment", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T10:12:16", "task": "calder-steel-adjustment", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 24 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T10:12:16", "task": "calder-steel-adjustment", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T10:12:16", "task": "calder-steel-adjustment", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T10:12:16", "task": "calder-steel-adjustment", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T12:22:47", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T12:22:47", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 3.0, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T12:22:47", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T12:22:47", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T12:23:06", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T12:23:06", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T12:23:06", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T12:23:06", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T12:30:20", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T12:30:20", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T12:30:20", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T12:30:20", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T12:30:42", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T12:30:42", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T12:30:42", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T12:30:42", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T13:07:19", "task": "dm-coverage-audit", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T13:07:19", "task": "dm-coverage-audit", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T13:07:19", "task": "dm-coverage-audit", "stage": "recalc", "ok": true, "exit": 0, "seconds": 1.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T13:07:19", "task": "dm-coverage-audit", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-06T13:57:40", "task": "ap15_1206_1356", "stage": "lattice", "ok": true, "exit": 0, "seconds": 3.0, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T13:57:40", "task": "ap15_1206_1356", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T13:57:40", "task": "ap15_1206_1356", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 27.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T13:57:40", "task": "ap15_1206_1356", "stage": "recalc", "ok": true, "exit": 0, "seconds": 25.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T13:57:40", "task": "ap15_1206_1356", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T16:20:06", "task": "ap16_1206_1619", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T16:20:06", "task": "ap16_1206_1619", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T16:20:06", "task": "ap16_1206_1619", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 25.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T16:20:06", "task": "ap16_1206_1619", "stage": "recalc", "ok": true, "exit": 0, "seconds": 23.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T16:20:06", "task": "ap16_1206_1619", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T16:39:23", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T16:39:23", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T16:39:23", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 26.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T16:39:23", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 24.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T16:39:23", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:02:31", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:02:31", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:02:31", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 24.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:02:31", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 23.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:02:31", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:10:05", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:10:05", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:10:05", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 25.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:10:05", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 22.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:10:05", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:11:33", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:11:33", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:11:33", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 23.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:11:33", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 23.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:11:33", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:20:56", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:20:56", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:20:56", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 23.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:20:56", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 21.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:20:56", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:31:18", "task": "ap17_1206_1638", "stage": "lattice", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:31:18", "task": "ap17_1206_1638", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:31:18", "task": "ap17_1206_1638", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 24.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:31:18", "task": "ap17_1206_1638", "stage": "recalc", "ok": true, "exit": 0, "seconds": 23.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:31:18", "task": "ap17_1206_1638", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:34:23", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.8%"}
+{"ts": "2026-12-06T17:34:23", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:34:23", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 7.1, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T17:34:23", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 6.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:34:23", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:34:58", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.8%"}
+{"ts": "2026-12-06T17:34:58", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:34:58", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 6.8, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T17:34:58", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 6.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:34:58", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:35:18", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.8%"}
+{"ts": "2026-12-06T17:35:18", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:35:18", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:35:18", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 6.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:35:18", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:50:01", "task": "ap18_1206_1749", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:50:01", "task": "ap18_1206_1749", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:50:01", "task": "ap18_1206_1749", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 26.7, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T17:50:08", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 6.5%"}
+{"ts": "2026-12-06T17:50:08", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:50:08", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:50:08", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:50:08", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:50:33", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 6.5%"}
+{"ts": "2026-12-06T17:50:33", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.4, "verdict": "1 blocking, 1 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-06T17:50:33", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:50:33", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:50:33", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:50:59", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 6.5%"}
+{"ts": "2026-12-06T17:50:59", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:50:59", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:50:59", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:50:59", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T17:52:04", "task": "ap18_1206_1749", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.9, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T17:52:04", "task": "ap18_1206_1749", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:52:04", "task": "ap18_1206_1749", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 25.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:52:04", "task": "ap18_1206_1749", "stage": "recalc", "ok": true, "exit": 0, "seconds": 22.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:52:04", "task": "ap18_1206_1749", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T17:55:35", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 5.5%"}
+{"ts": "2026-12-06T17:55:35", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T17:55:35", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 9.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T17:55:35", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 9.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T17:55:35", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T18:01:22", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 5.1%"}
+{"ts": "2026-12-06T18:01:22", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T18:01:22", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T18:01:22", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 10.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T18:01:22", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T21:45:58", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 5.1%"}
+{"ts": "2026-12-06T21:45:58", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T21:45:58", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T21:45:58", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T21:45:58", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T21:51:10", "task": "ap18b_1206_2150", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.7, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T21:51:10", "task": "ap18b_1206_2150", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T21:51:10", "task": "ap18b_1206_2150", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 24.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T21:51:10", "task": "ap18b_1206_2150", "stage": "recalc", "ok": true, "exit": 0, "seconds": 27.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T21:51:10", "task": "ap18b_1206_2150", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T21:55:25", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.7%"}
+{"ts": "2026-12-06T21:55:25", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T21:55:25", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T21:55:25", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 9.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T21:55:25", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T22:09:47", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-06T22:09:47", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T22:09:47", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T22:09:47", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T22:09:47", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-06T22:42:31", "task": "ap18c", "stage": "lattice", "ok": true, "exit": 0, "seconds": 6.0, "verdict": "tries 0.04 0.12 0.76 -> avg 0.307  SD 0.395"}
+{"ts": "2026-12-06T22:42:31", "task": "ap18c", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 25 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T22:42:31", "task": "ap18c", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 27.9, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-06T22:45:08", "task": "ap18c", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.9, "verdict": "tries 0.08 0.08 0.85 -> avg 0.333  SD 0.444"}
+{"ts": "2026-12-06T22:45:08", "task": "ap18c", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 26 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T22:45:08", "task": "ap18c", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 26.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T22:45:08", "task": "ap18c", "stage": "recalc", "ok": true, "exit": 0, "seconds": 28.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T22:45:08", "task": "ap18c", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-06T22:55:14", "task": "ap18c", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.9, "verdict": "tries 0.08 0.08 0.85 -> avg 0.333  SD 0.444"}
+{"ts": "2026-12-06T22:55:14", "task": "ap18c", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 26 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-06T22:55:14", "task": "ap18c", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 26.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-06T22:55:14", "task": "ap18c", "stage": "recalc", "ok": true, "exit": 0, "seconds": 25.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-06T22:55:14", "task": "ap18c", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-07T00:44:41", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T00:44:41", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T00:44:41", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T00:44:41", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T00:44:41", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T00:54:11", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T00:54:11", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T00:54:11", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T00:54:11", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T00:54:11", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T00:56:36", "task": "v21", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 3 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T00:56:36", "task": "v21", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 5.0, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T00:57:08", "task": "v21", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 3 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T00:57:08", "task": "v21", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T00:57:08", "task": "v21", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T00:57:08", "task": "v21", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T01:00:59", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T01:00:59", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T01:00:59", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T01:00:59", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T01:00:59", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T01:09:25", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T01:09:25", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T01:09:25", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T01:09:25", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T01:09:25", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T01:26:45", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T01:26:45", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T01:26:45", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T01:26:45", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T01:26:45", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T03:05:18", "task": "ap18c_p", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.8, "verdict": "tries 0.08 0.08 0.85 -> avg 0.333  SD 0.444"}
+{"ts": "2026-12-07T03:05:18", "task": "ap18c_p", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 26 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T03:05:18", "task": "ap18c_p", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 26.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T03:05:18", "task": "ap18c_p", "stage": "recalc", "ok": true, "exit": 0, "seconds": 23.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T03:05:18", "task": "ap18c_p", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-07T08:28:50", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T08:28:50", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:28:50", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:28:50", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T08:28:50", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:52:02", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.6%"}
+{"ts": "2026-12-07T08:52:02", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.0, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:52:02", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 59.2, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T08:52:02", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T08:52:02", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:52:46", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.6%"}
+{"ts": "2026-12-07T08:52:46", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.4, "verdict": "1 blocking, 2 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-07T08:53:07", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 4.6%"}
+{"ts": "2026-12-07T08:53:07", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:53:07", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 3.2, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T08:54:07", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.6%"}
+{"ts": "2026-12-07T08:54:07", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:54:07", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:54:07", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T08:54:07", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:54:22", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.6%"}
+{"ts": "2026-12-07T08:54:22", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:54:22", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:54:22", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T08:54:22", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:54:47", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.6%"}
+{"ts": "2026-12-07T08:54:47", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:54:47", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:54:47", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T08:54:47", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:54:55", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.6%"}
+{"ts": "2026-12-07T08:54:55", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.1, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:54:55", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 58.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:54:55", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T08:54:55", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:57:09", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.6%"}
+{"ts": "2026-12-07T08:57:09", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:57:09", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 57.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:57:09", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T08:57:09", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T08:58:49", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.6%"}
+{"ts": "2026-12-07T08:58:49", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.1, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T08:58:49", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 58.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T08:58:49", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T08:58:49", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T09:55:49", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.6%"}
+{"ts": "2026-12-07T09:55:49", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.1, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T09:55:49", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 61.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T09:55:49", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T09:55:49", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T09:58:16", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T09:58:16", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T09:58:16", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T09:58:16", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T09:58:16", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:40:17", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T10:40:17", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:40:17", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:40:17", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:40:17", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:42:44", "task": "ap18c_p6", "stage": "lattice", "ok": true, "exit": 0, "seconds": 6.6, "verdict": "tries 0.08 0.08 0.85 -> avg 0.333  SD 0.444"}
+{"ts": "2026-12-07T10:42:44", "task": "ap18c_p6", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 26 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:42:44", "task": "ap18c_p6", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 29.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:42:44", "task": "ap18c_p6", "stage": "recalc", "ok": true, "exit": 0, "seconds": 24.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:42:44", "task": "ap18c_p6", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-07T10:46:05", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 7.1%"}
+{"ts": "2026-12-07T10:46:05", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:46:05", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 50.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:46:05", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T10:46:05", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:46:59", "task": "halloway-gas-bills", "stage": "lattice", "ok": false, "exit": 1, "seconds": 0.1, "verdict": "TypeError: unsupported operand type(s) for +: 'int' and 'str'"}
+{"ts": "2026-12-07T10:47:04", "task": "halloway-gas-bills", "stage": "lattice", "ok": false, "exit": 1, "seconds": 0.1, "verdict": "ZeroDivisionError: division by zero"}
+{"ts": "2026-12-07T10:47:12", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:47:12", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.3, "verdict": "5 blocking, 1 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-07T10:48:04", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:48:04", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:48:04", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.6, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T10:48:45", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:48:45", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:48:45", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.6, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T10:49:04", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:49:04", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:49:04", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:49:04", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:49:04", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:49:26", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:49:26", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:49:26", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:49:26", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:49:26", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:52:16", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.1%"}
+{"ts": "2026-12-07T10:52:16", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.9, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:52:16", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 51.1, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T10:52:16", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T10:52:16", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": false, "exit": 1, "seconds": 0.3, "verdict": "PICTURES: FAIL"}
+{"ts": "2026-12-07T10:52:36", "task": "ap18d", "stage": "lattice", "ok": true, "exit": 0, "seconds": 6.5, "verdict": "tries 0.07 0.07 0.85 -> avg 0.333  SD 0.449"}
+{"ts": "2026-12-07T10:52:36", "task": "ap18d", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 27 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:52:36", "task": "ap18d", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 26.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:52:36", "task": "ap18d", "stage": "recalc", "ok": true, "exit": 0, "seconds": 29.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:52:36", "task": "ap18d", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-07T10:54:11", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.1%"}
+{"ts": "2026-12-07T10:54:11", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:54:11", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 50.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:54:11", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T10:54:11", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T10:55:05", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.4%"}
+{"ts": "2026-12-07T10:55:05", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:55:05", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:55:05", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T10:55:05", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T10:57:35", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.1%"}
+{"ts": "2026-12-07T10:57:35", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T10:57:35", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 52.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T10:57:35", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T10:57:35", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T11:00:55", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 4.1%"}
+{"ts": "2026-12-07T11:00:55", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:00:55", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 50.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:00:55", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T11:00:55", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T11:01:42", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:01:42", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:01:42", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:01:42", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:01:42", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:05:44", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.8%"}
+{"ts": "2026-12-07T11:05:44", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.3, "verdict": "1 blocking, 2 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-07T11:05:59", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.8%"}
+{"ts": "2026-12-07T11:05:59", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:05:59", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:05:59", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:05:59", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:09:51", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.7%"}
+{"ts": "2026-12-07T11:09:51", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:09:51", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:09:51", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:09:51", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:10:04", "task": "ap18e", "stage": "lattice", "ok": true, "exit": 0, "seconds": 5.6, "verdict": "tries 0.07 0.07 0.85 -> avg 0.333  SD 0.449"}
+{"ts": "2026-12-07T11:10:04", "task": "ap18e", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 27 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:10:04", "task": "ap18e", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 23.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:10:04", "task": "ap18e", "stage": "recalc", "ok": true, "exit": 0, "seconds": 21.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:10:04", "task": "ap18e", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS (with warnings)"}
+{"ts": "2026-12-07T11:17:08", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:17:08", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:17:08", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:17:08", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:17:08", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:18:21", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:18:21", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:18:21", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.6, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T11:18:38", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:18:38", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:18:38", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:18:38", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:18:38", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:40:09", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:40:09", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:40:09", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:40:09", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:40:09", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T11:43:07", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T11:43:07", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T11:43:07", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T11:43:07", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T11:43:07", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T12:09:24", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T12:09:24", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T12:09:24", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T12:09:24", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T12:09:24", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:05:23", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T13:05:23", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:05:23", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:05:23", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 11.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:05:23", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:09:53", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 2.1%"}
+{"ts": "2026-12-07T13:09:53", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:09:53", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 51.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:09:53", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T13:09:53", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T13:18:52", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.1%"}
+{"ts": "2026-12-07T13:18:52", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 1.6, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:18:52", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 56.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:18:52", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T13:18:52", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T13:25:19", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T13:25:19", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:25:19", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 11.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:25:19", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 9.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:25:19", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:27:19", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.1%"}
+{"ts": "2026-12-07T13:27:19", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:27:19", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 50.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:27:19", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T13:27:19", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T13:34:09", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T13:34:09", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:34:09", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:34:09", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:34:09", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:42:57", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T13:42:57", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:42:57", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.6, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T13:43:14", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T13:43:14", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:43:14", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:43:14", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:43:14", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:45:52", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T13:45:52", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:45:52", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:45:52", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:45:52", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T13:47:36", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T13:47:36", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T13:47:36", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T13:47:36", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T13:47:36", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T14:01:27", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T14:01:27", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:01:27", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:01:27", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:01:27", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T14:10:47", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T14:10:47", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:10:47", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:10:47", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:10:47", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T14:20:20", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T14:20:20", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:20:20", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:20:20", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:20:20", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T14:32:48", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 1.1%"}
+{"ts": "2026-12-07T14:32:48", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:32:48", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 49.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:32:48", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T14:32:48", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T14:49:45", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T14:49:45", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 3 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:49:45", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 4.3, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T14:49:45", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:49:45", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T14:50:30", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T14:50:30", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:50:30", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 5.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:50:30", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 4.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:50:30", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T14:50:58", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T14:50:58", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:50:58", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:50:58", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:50:58", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T14:54:53", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T14:54:53", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T14:54:53", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T14:54:53", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T14:54:53", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T15:03:28", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T15:03:28", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:03:28", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:03:28", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:03:28", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T15:04:58", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.4%"}
+{"ts": "2026-12-07T15:04:58", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.9, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:04:58", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:04:58", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:04:58", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T15:06:49", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T15:06:49", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:06:49", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:06:49", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:06:49", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T15:09:07", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.6%"}
+{"ts": "2026-12-07T15:09:07", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.5, "verdict": "1 blocking, 1 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-07T15:09:07", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:09:07", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:09:07", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T15:09:25", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.6%"}
+{"ts": "2026-12-07T15:09:25", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.8, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:09:25", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:09:25", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:09:25", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T15:17:36", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T15:17:36", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:17:36", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 3.6, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T15:17:36", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:17:36", "task": "thornbury-stock-count", "stage": "pictures", "ok": false, "exit": 1, "seconds": 0.2, "verdict": "PICTURES: FAIL"}
+{"ts": "2026-12-07T15:17:52", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T15:17:52", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:17:52", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:17:52", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:17:52", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T15:23:26", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.0%"}
+{"ts": "2026-12-07T15:23:26", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:23:26", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:23:26", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 4.5, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:23:26", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T15:23:56", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T15:23:56", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T15:23:56", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T15:23:56", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T15:23:56", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T17:44:08", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T17:44:08", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:44:08", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:44:08", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:44:08", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T17:50:56", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.6%"}
+{"ts": "2026-12-07T17:50:56", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:50:56", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:50:56", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:50:56", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T17:54:55", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.6%"}
+{"ts": "2026-12-07T17:54:55", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:54:55", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:54:55", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:54:55", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T17:56:08", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T17:56:08", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:56:08", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:56:08", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:56:08", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T17:56:28", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.3%"}
+{"ts": "2026-12-07T17:56:28", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:56:28", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:56:28", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:56:28", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T17:57:06", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T17:57:06", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:57:06", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 9.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:57:06", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:57:06", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T17:57:26", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T17:57:26", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T17:57:26", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T17:57:26", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T17:57:26", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T18:02:58", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.8%"}
+{"ts": "2026-12-07T18:02:58", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:02:58", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:02:58", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:02:58", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:07:06", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T18:07:06", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:07:06", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 2.5, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T18:11:18", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T18:11:18", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:11:18", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:11:18", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:11:18", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T18:12:15", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:12:15", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:12:15", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 9.2, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T18:12:57", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:12:57", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:12:57", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 11.5, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T18:13:31", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:13:31", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:13:31", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 9.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:13:31", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:13:31", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T18:22:15", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:22:15", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:22:15", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 10.4, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:22:15", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 9.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:22:15", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T18:22:34", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:22:34", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:22:34", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:22:34", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:22:34", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:27:34", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "P(score=1.000) = 1.1%"}
+{"ts": "2026-12-07T18:27:34", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:27:34", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.3, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:27:34", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:27:34", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:34:16", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:34:16", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:34:16", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:34:16", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:34:16", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T18:42:09", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:42:09", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:42:09", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:42:09", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:42:09", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:42:21", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:42:21", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:42:21", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:42:21", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:42:21", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:45:50", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:45:50", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:45:50", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:45:50", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:45:50", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:46:05", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:46:05", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:46:05", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:46:05", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:46:05", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:47:47", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:47:47", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:47:47", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:47:47", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:47:47", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:47:57", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:47:57", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:47:57", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.8, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:47:57", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:47:57", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:48:32", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T18:48:32", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:48:32", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:48:32", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:48:32", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T18:55:53", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T18:55:53", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T18:55:53", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T18:55:53", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T18:55:53", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T19:02:08", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.7%"}
+{"ts": "2026-12-07T19:02:08", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:02:08", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:02:08", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 3.0, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:02:08", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T19:06:27", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.7%"}
+{"ts": "2026-12-07T19:06:27", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:06:27", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:06:27", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:06:27", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T19:11:57", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T19:11:57", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:11:57", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:11:57", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:11:57", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T19:13:33", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T19:13:33", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:13:33", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:13:33", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.3, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:13:33", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T19:16:39", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.7%"}
+{"ts": "2026-12-07T19:16:39", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:16:39", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:16:39", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:16:39", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T19:20:23", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T19:20:23", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:20:23", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:20:23", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:20:23", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T19:33:10", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T19:33:10", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.6, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:33:10", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 4.2, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:33:10", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 4.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:33:10", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T19:35:46", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T19:35:46", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:35:46", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:35:46", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.1, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:35:46", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T19:46:57", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T19:46:57", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:46:57", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:46:57", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:46:57", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T19:54:41", "task": "halloway-gas-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 0.2%"}
+{"ts": "2026-12-07T19:54:41", "task": "halloway-gas-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T19:54:41", "task": "halloway-gas-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 2.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T19:54:41", "task": "halloway-gas-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T19:54:41", "task": "halloway-gas-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T20:07:27", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T20:07:27", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:07:27", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:07:27", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:07:27", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:09:41", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T20:09:41", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:09:41", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:09:41", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.8, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:09:41", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:14:38", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.1%"}
+{"ts": "2026-12-07T20:14:38", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:14:38", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": false, "exit": 1, "seconds": 7.9, "verdict": "RESULT: FAIL (blocking)"}
+{"ts": "2026-12-07T20:15:22", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.1%"}
+{"ts": "2026-12-07T20:15:22", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:15:22", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:15:22", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:15:22", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T20:21:08", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T20:21:08", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:21:08", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.0, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:21:08", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.2, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:21:08", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T20:21:59", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T20:21:59", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:21:59", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.9, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:21:59", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.9, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:21:59", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:32:29", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T20:32:29", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:32:29", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 7.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:32:29", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 8.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:32:29", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T20:40:41", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T20:40:41", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": false, "exit": 1, "seconds": 0.9, "verdict": "1 blocking, 1 warnings. HAND-IN WOULD FAIL \u2014 fix blockers."}
+{"ts": "2026-12-07T20:41:40", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T20:41:40", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:41:40", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 48.1, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:41:40", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T20:41:40", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:42:39", "task": "brannock-availability-ld", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 3.2%"}
+{"ts": "2026-12-07T20:42:39", "task": "brannock-availability-ld", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.3, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:42:39", "task": "brannock-availability-ld", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 8.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:42:39", "task": "brannock-availability-ld", "stage": "recalc", "ok": true, "exit": 0, "seconds": 7.4, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:42:39", "task": "brannock-availability-ld", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "PICTURES: none in workbook"}
+{"ts": "2026-12-07T20:48:11", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T20:48:11", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.5, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:48:11", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:48:11", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:48:11", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:48:36", "task": "ravelstone-hh-bills", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.0, "verdict": "P(score=1.000) = 0.5%"}
+{"ts": "2026-12-07T20:48:36", "task": "ravelstone-hh-bills", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.7, "verdict": "0 blocking, 1 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:48:36", "task": "ravelstone-hh-bills", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 48.7, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:48:36", "task": "ravelstone-hh-bills", "stage": "recalc", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "RECALC: PASS (no formula cells)"}
+{"ts": "2026-12-07T20:48:36", "task": "ravelstone-hh-bills", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.2, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T20:49:00", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T20:49:00", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T20:49:00", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.6, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T20:49:00", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.7, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T20:49:00", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}
+{"ts": "2026-12-07T21:03:42", "task": "thornbury-stock-count", "stage": "lattice", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "P(score=1.000) = 1.3%"}
+{"ts": "2026-12-07T21:03:42", "task": "thornbury-stock-count", "stage": "gate_lint", "ok": true, "exit": 0, "seconds": 0.4, "verdict": "0 blocking, 2 warnings. No blockers. Warnings need a written override reason on the Desk."}
+{"ts": "2026-12-07T21:03:42", "task": "thornbury-stock-count", "stage": "qa_lint", "ok": true, "exit": 0, "seconds": 3.5, "verdict": "RESULT: PASS (with advisories)"}
+{"ts": "2026-12-07T21:03:42", "task": "thornbury-stock-count", "stage": "recalc", "ok": true, "exit": 0, "seconds": 2.6, "verdict": "RECALC: PASS"}
+{"ts": "2026-12-07T21:03:42", "task": "thornbury-stock-count", "stage": "pictures", "ok": true, "exit": 0, "seconds": 0.1, "verdict": "PICTURES: PASS"}

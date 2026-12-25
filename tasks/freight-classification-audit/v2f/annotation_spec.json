@@ -1,0 +1,52 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Contract!A6:B8, Contract!C12:C21",
+"4": "Schedule 1 shows A 62.00, B 78.00, C 95.00, but clause 8.2 governs; account rates replace zone rates; fuel 9%; pay on pallets signed; written zone changes apply from their date."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Rate history!A5:G16, Contract!B7",
+"4": "Zone B was GBP 74.60 from 1 July 2025; Schedule 1 uses the older 75.10. 74.60 x 1.038 = 77.40 after rounding to 10p (clause 8.2)."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Contract!C13, Contract!C15",
+"4": "Clause 3.2: Marrick 70.00 is live; the words giving Hartwell 66.00 are struck through. Clause 4.2: the 5% rebate words are struck through. Both were removed by Amendment No. 1 from 1 Oct 2026."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Invoice!A5:F21",
+"4": "14 consignments, freight per line, 9% fuel at invoice level, invoice total GBP 11,854.84."
+},
+{
+"1": "5",
+"2": "lookup",
+"3": "Consignees!A5:H100",
+"4": "Zone letter for each consignee: Brindle & Co (CV6) is zone B, not the invoiced C."
+},
+{
+"1": "6",
+"2": "lookup",
+"3": "Consignees (picture)",
+"4": "Harborne letter 19 Oct 2026: EX and TQ move from zone C to B from 2 Nov 2026; PL stays C. Dartmoor Kilns and Exe Valley Tiles are zone B."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Despatch log!A676:I676, POD returns!A5:G24",
+"4": "HL-6108 cancelled, no POD; HL-6109 13 pallets signed of 15."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "Invoice!F21",
+"4": "Payable per line = pallets signed x rate x 1.09; total GBP 10,285.67; short-pay GBP 11,854.84 - GBP 10,285.67 = GBP 1,569.17."
+}
+]
+}

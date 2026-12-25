@@ -1,0 +1,27 @@
+I worked this out from the workbook using the Schedule 7 terms as they appear on the Contract terms tab. One thing to check first: the workbook says Amendment No. 2 (signed 14 Aug 2026) changes Schedule 7 for shipments from 1 July 2026, but it doesn't show what changed. If the wording on that tab isn't the amended version, the figures below need to be redone.
+
+**Method**
+- **Quarter index:** average of the 13 weekly MetalsWire figures for weeks ending in Q2 2026, which is $1,038.6154. The workbook has no index corrections. The base index is $844.15.
+- **Adjustment per piece:** (index difference ÷ 2,000) × the Appendix B blank weight, rounded to $0.0001 and limited to 6% of the Appendix B piece price. The 6% limit applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602.
+- **Pieces:** Lansing (ship-to 4410) shipments dated 1 July to 30 September 2026, less returns against those shipments. I made these changes to the raw export:
+  - Left out ASN-58945 and ASN-59184. Comments on those rows say Norvane's system rejected them; they were re-sent as ASN-58953 and ASN-59190 and nothing shipped on them.
+  - Left out four no-charge lines invoiced at $0 (ASN-58838, 58969, 59087 and 59129), because the contract only covers pieces billed at the Appendix B price.
+  - Corrected two mistyped part numbers using the Calder part number: NS-48320 on ASN-58896 is NS-48230, and NS-47051 on ASN-59031 is NS-47015.
+  - Subtracted four returns against Q3 shipments: RMA-3316, 3318, 3325 and 3326. The last two are on hidden rows of the Returns tab and their credits are still pending. RMA-3313 (against a June shipment) and RMA-3321 (against an October shipment) are not included.
+
+**Please check before the memo goes out:**
+1. **Blank weights for NS-47015 and NS-48230.** Appendix B lists 1.5785 and 1.0705 lb. The Part master lists 3.48 and 2.36 lb, and the Appendix B numbers are exactly those weights converted to kilograms. I used Appendix B because the contract specifies it and the filed Q2 memo (DM-6588, $41,790.01) matches those values to the cent. If the Appendix B numbers are a kg mix-up, this quarter's total would be about $10.5k higher and Q2 was underbilled.
+2. **Interim memo DM-6619 ($36,758.44).** I can't reproduce it: July shipments work out to about $22.9k on this method, or $32.1k with no 6% limit. I deducted it as issued, as clause 7.7 requires, but the buyer may ask how it was calculated.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.1535 | $8,718.80 |
+| NS-48230 | 21,820 | $0.1041 | $2,271.46 |
+
+Total Q3 2026 steel adjustment: $65,383.59
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $28,625.15

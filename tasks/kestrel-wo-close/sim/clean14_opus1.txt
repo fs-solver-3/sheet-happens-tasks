@@ -1,0 +1,32 @@
+I worked from the source records rather than the workbook's formulas, because the formulas are wrong in several places. Seven of the eight orders come out adverse, and the October total is **$12,713.45 adverse**.
+
+**What I changed from the workbook:**
+- **Profile kg/m lookup:** the formula's range starts one row too low, so P-3010 issues were costed at 1 kg per metre. The table's P-3020 weight (0.613) doesn't match its own bar weight (0.912 kg/m), and stock usage confirms 0.912, so I used that.
+- **Burden lookup:** the formula's range also misses "Profile - domestic", so those issues were getting the 3% base rate. I used 4.6% for domestic profile, which the controller approved for issues from 01-Sep-26 (cell comment on the Burden rates tab, not yet keyed into the table). The other rates are as in the table.
+- **Ohio Valley surcharge:** a scanned notice on the Supplier master tab adds 8% to extruded profile shipped on or after 15-Sep-26. I applied it to those lots, and burden is charged on the surcharged cost.
+- **Rheintal (Germany) lots:** I treated their prices as EUR and converted them at the average rate for the month received (Sep 1.1745, Oct 1.1612). The workbook doesn't say which currency these prices are in, so please confirm this one.
+- **Material issues, matched to pick lists:**
+  - Taken out: a duplicate GB-12 issue on WO-26402 (MI-88283, not on any pick list) and the $2,400 extrusion die issued to WO-26411, which is tooling, not material.
+  - Moved back: three issues posted to other orders that the pick lists show went to WO-26411, WO-26417 and WO-26423 (MI-88586, MI-88460, MI-88519).
+  - Corrected: a quantity typo on WO-26444 (MI-88530 is 603.5 m, not 630.5) and a lot on WO-26408 (MI-88414 is lot L-5381, per the pick list).
+- **Outside finishing:**
+  - Removed: a $2,553 line on WO-26423 (BPC-24117), which is the invoice total keyed again as a line; the payment confirms it. Also removed $494.10 of KF-720 coating that was coded to WO-26411, a KF-600 order.
+  - Kept: the $85 delivery charges on WO-26408 and WO-26444.
+- **Good frames:**
+  - WO-26408: excluded 24 KF-300 frames booked to this KF-450 order.
+  - WO-26429: excluded 6 frames that were pulled back for rework and booked in a second time (FGR-31480).
+  - WO-26436: subtracted 12 frames that QA scrapped; the ERP reversal hasn't been raised yet.
+
+| Works order | Total actual material cost | Good frames | Actual material cost per good frame | Std $/frame | Variance |
+|---|---|---|---|---|---|
+| WO-26402 | $29,487.89 | 231 | $127.65 | $129.60 | $449.71 favourable |
+| WO-26408 | $35,746.30 | 305 | $117.20 | $113.20 | $1,220.30 adverse |
+| WO-26411 | $32,466.65 | 141 | $230.26 | $203.90 | $3,716.75 adverse |
+| WO-26417 | $36,402.08 | 268 | $135.83 | $129.60 | $1,669.28 adverse |
+| WO-26423 | $20,052.53 | 173 | $115.91 | $112.40 | $607.33 adverse |
+| WO-26429 | $34,158.38 | 152 | $224.73 | $203.90 | $3,165.58 adverse |
+| WO-26436 | $33,058.51 | 276 | $119.78 | $113.20 | $1,815.31 adverse |
+| WO-26444 | $22,212.21 | 189 | $117.52 | $112.40 | $968.61 adverse |
+
+Total actual material cost: $243,584.55
+Total variance: $12,713.45 adverse

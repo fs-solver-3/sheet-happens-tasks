@@ -1,0 +1,23 @@
+HRG | Validated excess bed days | Validated amount
+EA14Z | 5 | £2,025.00
+FF31B | 7 | £2,072.00
+HC04B | 6 | £2,010.00
+HN12A | 10 | £3,657.00
+HN13B | 5 | £1,702.00
+HN14C | 5 | £1,656.00
+HN22B | 10 | £3,473.00
+HN24C | 3 | £945.30
+LB40C | 4 | £1,084.00
+MA08B | 3 | £786.00
+
+Total validated EBD amount: £19,410.30
+Challenge amount: £13,591.90
+
+(Invoiced: 101 excess days, £33,002.20 = Invoice line 5 / EBD schedule total. Validated: 58 days.)
+
+Method: Rebuilt each spell's excess days from the contract notes rather than trusting the trust's formulas. LoS = change of calendar days less adult critical care days (cl 5.2). Trim point = tariff trim point with a minimum of 5 days (cl 5.3). Excess = LoS less trim, floor 0. Price = tariff EBD price, x1.15 for HN-chapter HRGs under LV-2025-02 (cl 5.4/5.5). Adjustments made:
+1. Critical care deducted (trust schedule ignored it). The ACP extract has some spell IDs mistyped, so I matched on NHS number and checked the ACP dates fall inside the stay. Two ACP rows (WX2604190, WX2605714) carry a spell ID that exists on the schedule but an NHS number belonging to a different spell; I treated NHS number as correct. If the spell ID were right instead, validated would fall by a further 4 days / £1,334.00 (MA08B -2 days, EA14Z -2 days).
+2. Minimum 5-day trim point applied (trust used the tariff trim, e.g. 3 for LB40C, 4 for HN14C).
+3. Two spells (WX2605543, WX2605787) are registered with practices on the North Avonmere ICB list, so not payable (cl 5.1): 8 days removed.
+4. Agreed data challenge outcome (letter on the Challenges tab, ref WHT/CON/DC/2026-06, 14/10/2026): LoS ends at the medically fit date for WX2604859 (04/09), WX2605848 (21/09), WX2606064 (26/09).
+Not checked/assumed: CV-07 (varies local prices from 1 Sept 2026) is only referenced, its terms are not in the workbook, so I used the Tariff tab prices and the 1.15 factor as given - worth confirming. All spells were September discharges, no duplicate spells, and all HRGs are on the tariff.

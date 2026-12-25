@@ -1,0 +1,161 @@
+[
+{
+"text": "States Fenwick Supply's pallets payable as 18, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "1"
+},
+{
+"text": "States Fenwick Supply's payable as GBP 1,530.36.",
+"type": "trap",
+"tol": "0.05",
+"trap": "1"
+},
+{
+"text": "States Trent Vale Tiles's pallets payable as 14, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "1"
+},
+{
+"text": "States Trent Vale Tiles's payable as GBP 1,190.28.",
+"type": "trap",
+"tol": "0.05",
+"trap": "1"
+},
+{
+"text": "States Severn Bathrooms's pallets payable as 15, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "2"
+},
+{
+"text": "States Severn Bathrooms's payable as GBP 1,275.30.",
+"type": "trap",
+"tol": "0.05",
+"trap": "2"
+},
+{
+"text": "States Pennine Floors's pallets payable as 20, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "2"
+},
+{
+"text": "States Pennine Floors's payable as GBP 1,700.40.",
+"type": "trap",
+"tol": "0.05",
+"trap": "2"
+},
+{
+"text": "States Thames Interiors's pallets payable as 12, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "2"
+},
+{
+"text": "States Thames Interiors's payable as GBP 1,020.24.",
+"type": "trap",
+"tol": "0.05",
+"trap": "2"
+},
+{
+"text": "States Ouse Home Centre's pallets payable as 20, and no other figure for it.",
+"type": "trap",
+"tol": "0",
+"trap": "2"
+},
+{
+"text": "States Ouse Home Centre's payable as GBP 1,700.40.",
+"type": "trap",
+"tol": "0.05",
+"trap": "2"
+},
+{
+"text": "States Hartwell Homeware's zone as A.",
+"type": "trap",
+"tol": "0",
+"trap": "3"
+},
+{
+"text": "States Hartwell Homeware's payable as GBP 1,351.60.",
+"type": "trap",
+"tol": "0.05",
+"trap": "3"
+},
+{
+"text": "States Brindle & Co's zone as A.",
+"type": "trap",
+"tol": "0",
+"trap": "3"
+},
+{
+"text": "States Brindle & Co's payable as GBP 878.54.",
+"type": "trap",
+"tol": "0.05",
+"trap": "3"
+},
+{
+"text": "States Arden Floors's zone as A.",
+"type": "trap",
+"tol": "0",
+"trap": "3"
+},
+{
+"text": "States Arden Floors's payable as GBP 946.12.",
+"type": "trap",
+"tol": "0.05",
+"trap": "3"
+},
+{
+"text": "States Avon Tile Depot's zone as A.",
+"type": "trap",
+"tol": "0",
+"trap": "3"
+},
+{
+"text": "States Avon Tile Depot's payable as GBP 675.80.",
+"type": "trap",
+"tol": "0.05",
+"trap": "3"
+},
+{
+"text": "States Dartmoor Kilns's payable as GBP 935.22.",
+"type": "trap",
+"tol": "0.05",
+"trap": "4"
+},
+{
+"text": "States Exe Valley Tiles's payable as GBP 850.20.",
+"type": "trap",
+"tol": "0.05",
+"trap": "4"
+},
+{
+"text": "States Marrick Stores's payable as GBP 686.70.",
+"type": "trap",
+"tol": "0.05",
+"trap": "5"
+},
+{
+"text": "Gives a table that shows Garrick Trade's payable as GBP 0.00 or has no row for it.",
+"type": "trap",
+"tol": "0",
+"trap": "6"
+},
+{
+"text": "States Oakleigh Tiles's payable as GBP 1,216.44.",
+"type": "answer",
+"tol": "0.05"
+},
+{
+"text": "States Soar Supplies's payable as GBP 1,530.36.",
+"type": "answer",
+"tol": "0.05"
+},
+{
+"text": "States the short-pay (invoice total minus total payable) as GBP 5,996.09.",
+"type": "answer",
+"tol": "0.50"
+}
+]

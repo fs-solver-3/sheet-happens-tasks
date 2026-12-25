@@ -1,0 +1,7 @@
+step,kind,location,detail
+1,lookup,Rent roll!A3:F9,"Five let suites plus a vacant Suite 5 (5,100 sq ft); rentable area 32,800 sq ft."
+2,lookup,Rent roll!E5 (comment),"Suite 2 stepped up to 31.50 per sq ft from 1 August 2026, before the valuation date."
+3,lookup,Incentives (hidden sheet),"Suite 3 is rent-free to 31 December 2026, so its passing rent is nil now."
+4,lookup,Lease abstracts!B3:B6,"Suite 4 rent is not on the roll; the abstract gives 6,500 sq ft at 27.50 per sq ft, no rent-free."
+5,calculation,per suite,"Passing rent = area x rate: 201,600; 5,400x31.50=170,100; 0; 6,500x27.50=178,750; 100,700."
+6,calculation,totals,"Let area 27,700; total passing rent 651,150; vacancy 5,100/32,800 = 15.5%; three of five let suites mis-stated."

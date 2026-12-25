@@ -1,0 +1,9 @@
+step,kind,location,detail
+1,lookup,Terms!B4:B10,PPA 4.2: reset price is the one the offtaker notifies; EUR->GBP 0.85; CFADS uses the company's own operating costs; covenant minimum 1.20x.
+2,lookup,Tariff!B4:B15,"Strike 52.00 Jan-Jun; table shows 53.04 Jul-Dec, which the Meter log VLOOKUPs."
+3,lookup,Tariff!D2,Picture beside the table: offtaker's signed notice of 9 June 2026 sets 54.36/MWh from 1 July 2026; per PPA 4.2 it overrides the table.
+4,calculation,Meter log!C2:C366,"Generation 109,109 MWh; revenue H1 2,774,200 at 52.00, H2 3,031,059 at 54.36 (Dec 717,715); total 5,805,259."
+5,lookup,Operating costs ledger!F225,"Seven lines are euro-formatted (EUR 67,250.00); translate at 0.85 to GBP 57,162.50."
+6,lookup,Operating costs ledger!F438,"Comment: GBP 24,800.00 legal fees recharged to Fellgate Solar and repaid; exclude from the company's operating costs."
+7,calculation,Operating costs ledger!E2:F613,"By category: O&M 1,100,016, insurance 85,157, spares 638,330, administration 392,599; total 2,530,134 (summary tab shows 2,565,021)."
+8,calculation,Debt service!B2:B5,"CFADS 3,275,126; debt service 2,714,550; DSCR 1.21x; covenant pass; headroom 0.01x."

@@ -1,0 +1,64 @@
+Select new task and category with 3~4 traps items from below list or your recommendation excluding the submitted tasks
+Should get/open/check the category example excel file url from the follow file.
+
+/home/desktopuser/Work/sheet/guide/Project Sheet Happens Examples by Domain.md
+
+=======
+
+4. Excel formula and technical issues
+ VLOOKUP returning incorrect matches because of duplicate keys.
+ XLOOKUP returning blank values due to inconsistent identifiers.
+ SUMIFS excluding records because of date or text-format mismatches.
+ Pivot tables not refreshing after new records are added.
+ Formulas overwritten with manually entered values.
+ Hidden rows excluded from manual reconciliation.
+ Incorrect absolute and relative cell references.
+ Circular references in financial calculations.
+ Text-formatted numbers causing incorrect totals.
+ Power Query importing inconsistent column types.
+
+5. Real-world project scenarios
+ Project	Actual business problem	Expected analysis
+ GP clinical audit	Patients overdue for reviews	Identify overdue patients and compliance rates
+ High-cost drugs recharge	Incorrect quarterly claims	Reconcile patient-level costs against finance records
+ Medication safety	Missing monitoring results	Flag prescriptions requiring clinical review
+ Diabetes audit	Missing HbA1c results	Calculate monitoring coverage
+ Hypertension audit	Missing BP readings	Identify gaps in clinical monitoring
+ Appointment analysis	High DNA rates	Analyze missed appointments by month and clinician
+ Practice performance	Inconsistent reporting	Reconcile KPIs against source records
+ Prescription analysis	Duplicate prescriptions	Identify potential duplicate records for review
+
+ Real-world healthcare Excel issues
+#	Project / issue	Hidden complication
+1	GP QOF achievement calculation	A patient's exception code is recorded in a cell comment rather than the main dataset.
+2	NHS ward safe-staffing return	A corrected ward census appears in a comment, while the original figure remains in the calculation.
+3	High-cost drugs quarterly recharge	A patient's administration date falls in a different quarter from the invoice date.
+4	Medication monitoring audit	A monitoring result exists under an alternative patient identifier on another worksheet.
+5	Diabetes annual review audit	An HbA1c result is recorded in mmol/mol on one sheet and percentage on another.
+6	Hypertension clinical audit	A patient's latest blood pressure reading is hidden among multiple historical readings.
+7	NHS workforce reconciliation	Agency staff are included in one staffing return but excluded from the establishment headcount.
+8	Patient waiting-time analysis	The clock-stop date is recorded in an appointment comment rather than the main table.
+9	Prescription cost reconciliation	A discontinued prescription remains included in the monthly cost calculation.
+10	Hospital discharge audit	The discharge date differs between the admission register and the discharge summary.
+11	GP appointment utilisation	Cancelled appointments are included in the denominator despite being excluded by the reporting guidance.
+12	Clinical coding audit	A diagnosis is recorded under an obsolete Read code rather than the current SNOMED CT equivalent.
+13	NHS patient safety reporting	A duplicate incident has a different reference number but identical patient, date, and event details.
+14	Medicines reconciliation	A medication marked as discontinued in a scanned discharge document remains active in the Excel register.
+15	Quarterly clinical performance report	The reporting target was revised in a pasted PDF screenshot, but the workbook still uses the previous target.
+
+More challenging issues for expert-level Excel tasks
+These are particularly useful for testing advanced analytical ability.
+#	Scenario	Subtle issue
+16	Clinical audit denominator	Excluded patients are hidden in filtered rows, but the formula counts them.
+17	Patient-level medication reconciliation	Two records share an NHS number but represent different treatment episodes.
+18	Staffing compliance	The required staffing ratio changed midway through the reporting period.
+19	Drug reimbursement	A drug price is stored in a named range rather than the visible pricing table.
+20	Hospital occupancy reporting	Daily census figures are mixed with weekly subtotal rows.
+21	Clinical outcome reporting	A patient's outcome was corrected in a later version of the source file.
+22	GP prescribing analysis	A quantity is recorded in packs on one sheet and individual tablets on another.
+23	Patient follow-up analysis	A follow-up appointment was booked but subsequently cancelled, while the original completion flag remains TRUE.
+24	NHS finance audit	A credit note is recorded separately and does not flow into the original invoice calculation.
+25	Clinical performance dashboard	A formula references the previous quarter's target because a new reporting column was inserted.
+
+
+

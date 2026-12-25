@@ -1,0 +1,29 @@
+Validated RTT position at the 30 September 2026 census
+
+Treatment function | Incomplete pathways | 52+ week waiters
+100 General Surgery | 114 | 9
+101 Urology | 94 | 12
+110 Trauma & Orthopaedics | 168 | 16
+120 ENT | 120 | 26
+130 Ophthalmology | 149 | 17
+320 Cardiology | 84 | 12
+330 Dermatology | 110 | 14
+502 Gynaecology | 98 | 15
+
+Total incomplete pathways: 937
+Total 52+ week waiters: 121
+Waiting under 18 weeks: 56.8%
+
+Method
+I started from the 948 open pathways on the PTL and then applied the access policy:
+- Clock stops (policy 5.3). Outcomes 30/32/34/35/36 dated on or before 30/09 close the pathway. All the stops logged against current Nova IDs (P...) are for pathways that are already off the PTL. Five stops were keyed against old Lorenzo IDs (L-...) because pathways were re-issued at the July PAS migration. I matched those on NHS number and treatment function and closed P372356, P198368, P533370, P130057 and P119412. P555335's outcome 30 is dated 03/10, after the census, so it stays open.
+- Keyed-in-error outcomes. Outcome rows 253 and 450 (outcome 30 for P102214 and P865105) carry a Validation Lead comment saying the patient cancelled on the day and was not treated. Both clocks are still running, so I kept both pathways open.
+- Insourcing (policy 5.4). The signed validation sheet for week ending 30/09 (picture on the Validation tab, ref KUH/EAT/VAL/2026-39) records treatment at Harlow Vale for P690656, P589176 and P739688. I closed all three.
+- Duplicates (policy 6.5). Three patients have two pathways with the same treatment function and the same clock start: Gill 101, Kaur 120 and Quinn 320. I counted each of them once.
+- First-appointment DNAs (policy 6.3). 14 PTL pathways match the rebooking log on NHS number and treatment function. For each, I reset the clock start to the date the patient contacted us to rebook and recalculated waiting time in completed weeks to 30/09.
+- Patient choice. Rule 7.2 (exclude PC-flagged pathways from the 52-week figure) is struck through in the access policy, so it no longer applies. The 10 PC-flagged pathways are counted like any other.
+- 18 weeks: 532 of 937 pathways have waited under 18 completed weeks.
+
+Compared with the raw PTL figures in the Board summary tab: 948 becomes 937 incomplete pathways. The 52+ week count changes from 125 (with PC excluded) to 121.
+
+One point to check: P372356 has a legacy outcome 30 on 24/07 and then an outcome 20 under its new ID on 03/09. I've treated the 30 as a valid clock stop. If validation decides the 20 means the clock was never stopped, the total becomes 938 and the T&O count becomes 169. The pathway would be at 50 weeks, so the 52+ figure doesn't change, and the under-18 percentage would be 56.7%.

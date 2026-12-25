@@ -1,0 +1,27 @@
+| HRG | Validated excess bed days | Validated amount |
+|---|---|---|
+| EA14Z | 5 | £2,025.00 |
+| FF31B | 7 | £2,072.00 |
+| HC04B | 6 | £2,010.00 |
+| HN12A | 11 | £3,498.00 |
+| HN13B | 3 | £888.00 |
+| HN14C | 7 | £2,016.00 |
+| HN22B | 5 | £1,510.00 |
+| HN24C | 5 | £1,370.00 |
+| LB40C | 6 | £1,626.00 |
+| MA08B | 3 | £786.00 |
+
+Total validated EBD amount: £17,801.00
+Challenge amount: £15,201.20
+
+(Invoiced for EBDs: 101 days, £33,002.20, which is invoice line 5 / EBD schedule Q298.)
+
+Method:
+- I recalculated every spell on the September EBD schedule against contract clauses 5.1 to 5.4, using the Tariff tab trim points and unit prices.
+- 5.1 eligible patients: I checked GP practices against the ICB practice list rather than the schedule's Commissioner column, which says "15X - H&T ICB" on every row. Two charged spells are registered with North Avonmere practices, so I removed them: WX2605543 (K31274, HN24C, 4 days) and WX2605787 (K32092, EA14Z, 4 days).
+- 5.2 length of stay: I deducted adult critical care days from the ACP extract wherever the spell ID and NHS number both matched (WX2605330, WX2605379, WX2606057). On WX2604190 and WX2605714 the ACP record carries a different patient's NHS number (it belongs to WX2604139 and WX2605221), so I made no deduction on those two.
+- 5.3 trim point: I applied the 5-day minimum trim point. This reduced the LB40C spells (trim 3) and HN14C spells (trim 4).
+- Grouping: I priced the three two-episode spells on their spell HRG, not the episode HRG the trust charged on: WX2604182 HN22B to HN12A, WX2605402 HN13B to HN14C, WX2605731 HN14C to HN13B. The validated days and amounts appear under the spell HRG.
+- 5.4/5.5 price: I paid all HRGs at 100% of the EBD unit price. The HN 115% local variation (clause 5.5, LV-2025-02) is struck through on the Contract notes tab. CV-07 changed local prices for discharges from 1 September 2026, so the 1.15 local price factor still on the Tariff tab doesn't apply to September. The month 5 challenge still used it for August discharges.
+- 5.6 data challenge outcome: the 13/10/2026 agreed outcome is the signed letter pasted as a picture on the Challenges tab. I ended the stay at the medically fit for discharge date for WX2604859 (FF31B, 04/09), WX2605848 (HN22B, 21/09) and WX2606064 (MA08B, 26/09).
+- No other adjustment applied. No September spell had already been paid in the M5 schedule or appeared in the non-elective data, and the coding queries were all closed with no HRG change.

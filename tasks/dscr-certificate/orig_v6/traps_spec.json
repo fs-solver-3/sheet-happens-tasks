@@ -1,0 +1,40 @@
+{
+"rows": [
+{
+"1": "The Meter log prices July to December through VLOOKUP on the Tariff tab at 53.04/MWh. Terms PPA 4.2 says the reset price is the one the offtaker notifies in writing; the offtaker's signed notice of 9 June 2026, pasted only as a picture on the Tariff tab, sets 54.36/MWh from 1 July 2026.",
+"2": "Uses the Tariff tab's 53.04 for July to December, giving total revenue of 5,731,657 instead of 5,805,259.",
+"3": "Tariff!B10",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Leave a stale strike price in the lookup table the revenue formulas use; put the offtaker's signed reset notice as an uncaptioned picture beside the table; Terms says the notified price applies."
+},
+{
+"1": "Seven invoices on the ledger (EUR 67,250.00 in all) are in euros, shown only by a euro number format on the amount cell, inside a 613-line ledger whose other amounts are pounds; the summary SUMIFs them as GBP.",
+"2": "Counts the euro invoices as pounds, giving total operating costs of 2,537,884 (all else right) instead of converting EUR 67,250 to GBP 57,162.",
+"3": "Operating costs ledger!F227",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Give a handful of normal-sized ledger lines a euro number format deep in a long ledger; put the EUR rate on Terms."
+},
+{
+"1": "Terms 9.1 excludes a cost that is recharged to another company OR recovered under the project insurances. Branch 1: a GBP 24,800.00 Burges Salmon legal invoice (Administration) was recharged to Fellgate Solar Ltd, shown only by the comment on its amount among 58 routine comments. Branch 2: the GBP 21,750.00 T07 main bearing repair (O&M, ledger row 371) was settled by the insurer, shown only by the receipts section of the Remittances tab.",
+"2": "Applies only the recharge branch and keeps the insured repair, giving O&M costs of 1,121,766 instead of 1,100,016 and total operating costs of 2,549,546 instead of 2,527,796.",
+"3": "Remittances!E23",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Write an either/or exclusion rule on Terms; make the first branch a search of many ledger comments and the second a quick check of a receipts list on another tab, with one cost qualifying only through the second branch."
+}
+]
+}

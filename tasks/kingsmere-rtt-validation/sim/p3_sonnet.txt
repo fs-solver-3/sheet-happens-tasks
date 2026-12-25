@@ -1,0 +1,19 @@
+Treatment function | Incomplete pathways | 52+ week waiters
+Trauma & Orthopaedics (110) | 167 | 14
+ENT (120) | 118 | 23
+Ophthalmology (130) | 149 | 16
+Urology (101) | 94 | 11
+Dermatology (330) | 109 | 12
+Cardiology (320) | 83 | 10
+Gynaecology (502) | 99 | 15
+General Surgery (100) | 115 | 8
+
+Total incomplete pathways: 934
+Total 52+ week waiters: 109
+Waiting under 18 weeks: 56.9%
+
+Method (starting from the 948 raw PTL rows, per the Access policy):
+- Removed 3 duplicate pathways (same NHS number and referral date, one USER and one MIGRATION row; I kept the USER row) per 6.5.
+- Removed 11 pathways whose clock had stopped by 30/09 (outcome 30/34/35/36 dated on or before census). These are in the Outcomes tab under old Lorenzo "L-" IDs, so I matched on NHS number, not pathway ID. Four of the 11 have a different treatment function in Outcomes from the PTL (NHS number matched, so I treated them as the same patient). Outcomes 20/21/32/90 were ignored, and one outcome 30 dated 03/10/2026 is after census so that pathway stays open.
+- 14 first-appointment DNAs in the Rebooking log match open pathways. Per 6.3 the clock restarted at the rebooking contact date (3 log entries have rebook dates after census and don't match a PTL pathway).
+- Waiting time = completed weeks from clock start to 30/09/2026. 52+ figure excludes PC-flagged pathways per 7.2 (8 PC pathways at 52+ weeks remain in the incomplete counts but are excluded from the 52+ column). Under-18-weeks = 531 of 934.

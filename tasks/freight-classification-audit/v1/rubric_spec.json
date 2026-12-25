@@ -1,0 +1,123 @@
+[
+{
+"text": "Classifies CONS-05 as REJECT (a cancelled consignment).",
+"type": "trap",
+"trap": "3",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-10 as REJECT (a re-keyed duplicate).",
+"type": "trap",
+"trap": "4",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-23 as REJECT (the POD names a different consignee).",
+"type": "trap",
+"trap": "6",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-32 as REJECT (the POD names a different consignee).",
+"type": "trap",
+"trap": "6",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-25 as REJECT (an invalid pallet count).",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-39 as REJECT (an invalid pallet count).",
+"type": "trap",
+"trap": "7",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-16 as REJECT (the POD is dated after the period).",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-37 as REJECT (the POD is dated after the period).",
+"type": "trap",
+"trap": "8",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-34 as REJECT (a POD comment records a return to depot).",
+"type": "trap",
+"trap": "9",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-40 as REJECT (a POD comment records a return to depot).",
+"type": "trap",
+"trap": "9",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-13 as PAY (delivered on the last day of the period).",
+"type": "trap",
+"trap": "10",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-28 as PAY (delivered on the last day of the period).",
+"type": "trap",
+"trap": "10",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-02 as ADJUST (a negotiated rate in the Contract comment).",
+"type": "trap",
+"trap": "1",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-04 as ADJUST (a rebate on the hidden Rebates sheet).",
+"type": "trap",
+"trap": "2",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-21 as ADJUST (fewer pallets signed than invoiced).",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-36 as ADJUST (fewer pallets signed than invoiced).",
+"type": "trap",
+"trap": "5",
+"tol": "0"
+},
+{
+"text": "States that 12 consignments are to be REJECTED.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States that 14 consignments are to be ADJUSTED.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States that 19 consignments are to be PAID as invoiced.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "States that 45 consignments were reviewed.",
+"type": "answer",
+"tol": "0"
+},
+{
+"text": "Classifies CONS-01 as PAY.",
+"type": "answer",
+"tol": "0"
+}
+]

@@ -1,0 +1,160 @@
+{
+"rows": [
+{
+"1": "MetalsWire's correction notice (an uncaptioned picture on the Index tab) corrects the HRC Midwest assessments for weeks ending 15 May 2026 (1,112 to 1,058) and 22 May 2026 (1,107 to 1,053). The Index tab and its quarter-average block still hold the published figures. Clause 7.6 says corrected values are used, so the Q2 2026 quarter index is 1,030.3077, not 1,038.6154.",
+"2": "Uses the published index: NS-48230 $0.2295 per piece instead of $0.2197; balance to bill $66,848.08 instead of $62,424.81.",
+"3": "Index!B73",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Left the two May weeks at their published values in the feed and its AVERAGEIFS block, with the publisher's correction only in a pasted e-mail picture placed below the averages."
+},
+{
+"1": "Clause 7.5 counts pieces by ASN ship date. ASN-59248 (1,050 NS-45310) shipped 30 Sep 2026 but was invoiced 2 Oct 2026, so it is in Q3; ASN-58727 (600 NS-44120) shipped 30 Jun 2026 and was invoiced 1 Jul 2026, so it is not.",
+"2": "Counts by invoice date: NS-45310 40,400 pieces instead of 41,450, NS-44120 32,000 instead of 31,400.",
+"3": "Shipments!B735",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Put one Lansing shipment on each quarter-end day with an invoice dated in the next quarter."
+},
+{
+"1": "Clause 7.5 nets only pieces returned against shipments made in the quarter. RMA-3317 (450 NS-45310) and RMA-3319 (200 NS-46602) are against Q3 ASNs and are netted. RMA-3314 (600 NS-44121, dated 9 Jul 2026) is against a June ASN and belongs to Q2.",
+"2": "Nets every Lansing return dated in Q3: NS-44121 30,650 pieces instead of 30,100.",
+"3": "Returns!F6",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Dated one Lansing return in early July against a June shipment, among returns that are against Q3 shipments."
+},
+{
+"1": "Norvane's Hermosillo plant (ship-to 4470) buys three of the same part numbers under a separate fixed-price agreement with no steel adjustment (Customers tab). Clause 1.2 and 7.5 limit the adjustment to ship-to 4410.",
+"2": "Includes Hermosillo: NS-44120 42,950 pieces instead of 31,400.",
+"3": "Customers!E3",
+"4": {
+"sel": "wrong-source"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Shipped the same customer part numbers to a second Norvane plant, with customer code NVS-HMO, in the same ASN log."
+},
+{
+"1": "Four Lansing shipments in Q3 are no-charge samples (unit price $0.00): 400 NS-44120, 250 NS-44121, 300 NS-46602 and 500 NS-47015. Clause 7.5 applies to pieces shipped and invoiced at the Appendix B piece price; samples invoiced at $0.00 carry no steel adjustment.",
+"2": "Counts the samples: NS-44120 31,800 pieces instead of 31,400, and the same on three other parts.",
+"3": "Shipments!H303",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Shipped four sample lots to Lansing at a zero unit price among the normal priced lines."
+},
+{
+"1": "ASN-59031 (24 Aug 2026, 1,600 pieces to Lansing) is keyed as customer part NS-47051, which does not exist. Its Calder part C-71745 and unit price $5.85 are NS-47015's, so the pieces belong to NS-47015. The digits were transposed when the ASN was keyed; nothing flags it.",
+"2": "Filters on the customer part number: NS-47015 55,550 pieces instead of 57,150.",
+"3": "Shipments!E508",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one NS-47015 ASN line with the customer part's last two digits swapped, keeping the correct Calder part number and price."
+},
+{
+"1": "ASN-58896 (30 Jul 2026, 950 pieces to Lansing) is keyed as customer part NS-48320, which does not exist. Its Calder part C-71890 and unit price $12.60 are NS-48230's, so the pieces belong to NS-48230.",
+"2": "Filters on the customer part number: NS-48230 21,050 pieces instead of 22,000.",
+"3": "Shipments!E363",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed one NS-48230 ASN line with two digits of the customer part transposed, keeping the correct Calder part number and price."
+},
+{
+"1": "Two Lansing ASN lines in Q3 were cancelled and re-sent: ASN-58945 (07 Aug 2026, 700 NS-44121) was re-sent as ASN-58953 on 10 Aug, and ASN-59184 (21 Sep 2026, 950 NS-48230) as ASN-59190 on 22 Sep. Only the cell note on each cancelled ASN says Norvane's EDI rejected it and nothing shipped on it; the cancelled line still shows the same part, quantity, price and invoice number as the re-sent one. Clause 7.5 counts pieces shipped, so each shipment counts once.",
+"2": "Counts the cancelled ASNs as shipments: NS-44121 30,800 pieces instead of 30,100, NS-48230 22,950 instead of 22,000.",
+"3": "Shipments!A414",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Left two cancelled ASNs in the shipment export, each a day before its re-sent ASN with the same quantity and invoice number, and put the cancellation only in a cell note on the ASN."
+},
+{
+"1": "Appendix B lists the blank weights of NS-45310, NS-46602, NS-47015 and NS-48230 in kilograms: the cells read 2.3224, 5.171, 1.5785, 1.0705 with a \"kg\" number format, under a column headed 'Blank weight (lb)'. Clause 7.2 works in lb, so they convert to 5.12, 11.40, 3.48 and 2.36 lb, the same as the Part master tab. The Q2 claim tab pulled the kg figures as if they were lb.",
+"2": "Uses the kg figures as lb: NS-47015 $0.1469 per piece instead of $0.3239, NS-46602 $0.4813 instead of $1.0611.",
+"3": "Appendix B!E6:E9",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "number-format-masked"
+},
+"6": "Entered four parts' weights from their metric drawings in kg, with the unit only in the cells' number format, under a column headed in lb; the Part master keeps the lb figures."
+},
+{
+"1": "The MetalsWire feed on the Index tab is dated by week commencing (the column header says so), but clause 7.3 averages the assessments for the weeks ENDING in the quarter. Filtering the feed's own dates to April-June drops the week ending 3 Apr 2026 (dated 30 Mar) and picks up the week ending 3 Jul 2026 (dated 29 Jun). The Index tab's own quarter-average block makes the same slip. The correct Q2 2026 weeks are those ending 3 Apr to 26 Jun.",
+"2": "Averages the weeks commencing in Q2: Q2 index 1,032.4615 instead of 1,030.3077, so NS-44120 $0.6450 per piece instead of $0.6376, and every other rate moves too.",
+"3": "Index!A1, Index!A67, Index!A80",
+"4": {
+"sel": "unit-or-basis"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Kept the MetalsWire feed dated by week commencing, as the data service delivers it, while the contract counts weeks ending; the quarter-average block beside it filters on the feed dates."
+},
+{
+"1": "ASN-59006 (850 NS-44120, 19 Aug) and ASN-59147 (950 NS-45310, 14 Sep) are each on the Shipments tab as one total line and again as their two lots (350 + 500, and 400 + 550) under the same ASN and invoice number. Norvane's remittances pay each invoice once, for 850 and 950 pieces, so the shipment is 850 and 950. Many other ASNs have genuine lot lines with no total line.",
+"2": "Adds every line: NS-44120 32,250 pieces instead of 31,400, NS-45310 42,400 instead of 41,450.",
+"3": "Shipments!G480:G482, Remittances!D185, Remittances!D245",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Re-posted two ASNs as a total line beside their own lot lines, among about 50 ordinary two-lot ASNs, and listed Norvane's payment of each invoice on the Remittances tab."
+},
+{
+"1": "Two whole-lot returns are filed under an ASN with two digits swapped. RMA-3313 (650 NS-46602, dated 8 Jul) says ASN-58782, which shipped on 9 Jul, a day later, with only 550 pieces; swapped back, ASN-58728 is 650 NS-46602 shipped 30 Jun, so it belongs to Q2. RMA-3321 (850 NS-44121, dated 5 Oct) says ASN-59292, which shipped 850 NS-44120 on 7 Oct; swapped back, ASN-59229 is 850 NS-44121 shipped 28 Sep, so it comes off Q3.",
+"2": "Takes the ASN as keyed: NS-46602 15,250 pieces instead of 15,900, NS-44121 30,950 instead of 30,100.",
+"3": "Returns!F5, Returns!F13",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Filed two whole-lot returns under an ASN number with two digits swapped; the keyed ASN shipped after the return date and cannot have supplied the lot."
+},
+{
+"1": "Two Lansing lines have day and month swapped in the ship date. ASN-58791 (1,500 NS-47015) shows 7 Oct but its ASN and invoice numbers sit in the 10 Jul run, its invoice is dated 13 Jul and Norvane paid it in August, so it shipped 10 Jul. ASN-59300 (800 NS-48230) shows 10 Aug but its ASN and invoice numbers sit in the 8 Oct run and its invoice is dated 9 Oct, so it shipped 8 Oct and is outside Q3.",
+"2": "Takes the ship date as keyed: NS-47015 55,650 pieces instead of 57,150, NS-48230 22,800 instead of 22,000.",
+"3": "Shipments!B773, Shipments!B426",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed two ship dates with day and month swapped; the ASN number, invoice number, invoice date and payment date show the real one."
+}
+]
+}

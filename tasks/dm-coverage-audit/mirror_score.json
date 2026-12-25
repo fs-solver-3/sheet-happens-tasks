@@ -1,0 +1,191 @@
+{
+ "task": "DM coverage audit v11d (Millbrook, Q3 2026) \u2014 39 rubric lines; 16-39 are facts in the per-patient table",
+ "lines": [
+  {
+   "regex": "(?im)active (?:registered )?patients(?! with)(?! having)(?! who)(?! overdue)(?! no)(?! not)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 53,
+   "tol": 0,
+   "text": "Active 53"
+  },
+  {
+   "regex": "(?im)patients with a valid HbA1c[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 40,
+   "tol": 0,
+   "text": "Valid HbA1c 40"
+  },
+  {
+   "regex": "(?im)patients with a completed annual review[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 41,
+   "tol": 0,
+   "text": "Reviewed 41"
+  },
+  {
+   "regex": "(?im)(?:active patients )?overdue for review[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "Overdue 12"
+  },
+  {
+   "regex": "(?im)HbA1c coverage(?: rate)?[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 75.4,
+   "tol": 0,
+   "text": "HbA1c coverage 75.4"
+  },
+  {
+   "regex": "(?im)review coverage(?: rate)?[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 77.3,
+   "tol": 0,
+   "text": "Review coverage 77.3"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-123\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:0?6 Jul(?:y)? 2026|2026-07-06|06/07/2026)",
+   "text": "DMR-123 review 6 Jul 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-146\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?9 Apr(?:il)? 2026|2026-04-09|09/04/2026)",
+   "text": "DMR-146 HbA1c 9 Apr 2026"
+  },
+  {
+   "present": "\\b1\\.9\\s*(?:percentage[- ])?(?:points?|pts|pp)\\b|points?\\D{0,60}\\b1\\.9\\b",
+   "text": "Gap 1.9"
+  },
+  {
+   "regex": "(?im)(?:without|no) (?:a )?valid HbA1c[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 13,
+   "tol": 0,
+   "text": "No valid HbA1c 13"
+  },
+  {
+   "present": "\\b13\\b[^\\n]{0,80}\\b(?:more|greater)\\b|\\b(?:more|greater)\\b[^\\n]{0,60}\\b12\\b|overdue[^|\\n]*\\|\\s*\\**\\s*(?:more|greater)\\b",
+   "text": "More than overdue"
+  },
+  {
+   "regex": "(?im)(?:needed|extra|additional|more (?:active )?patients)[^|\\n]{0,80}?(?:match|equal)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 1,
+   "tol": 0,
+   "text": "Needed 1"
+  },
+  {
+   "regex": "(?im)(?:\\bboth\\b|valid HbA1c\\s*\\**\\s*and\\s*\\**\\s*(?:a )?completed (?:annual )?review)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 28,
+   "tol": 0,
+   "text": "Both 28"
+  },
+  {
+   "regex": "(?im)(?:valid HbA1c only|only a valid HbA1c|HbA1c only)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 12,
+   "tol": 0,
+   "text": "HbA1c only 12"
+  },
+  {
+   "regex": "(?im)(?:review only|review but no valid|review, no valid|completed review only)[^|\\n]*[|:]\\s*\\**\\s*([\\d.]+)",
+   "value": 13,
+   "tol": 0,
+   "text": "Review only 13"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-114\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-114 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-138\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-138 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-147\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-147 HbA1c none"
+  },
+  {
+   "absent": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-130\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?",
+   "text": "DMR-130 not in table"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-135\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-135 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-126\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-126 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-105\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-105 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-111\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?17 Mar(?:ch)? 2026|2026-03-17|17/03/2026)",
+   "text": "DMR-111 HbA1c 17 Mar 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-143\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?4 Aug(?:ust)? 2026|2026-08-04|04/08/2026)",
+   "text": "DMR-143 HbA1c 4 Aug 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-122\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-122 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-156\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-156 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-103\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-103 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-139\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-139 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-116\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-116 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-149\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-149 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-131\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-131 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-106\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-106 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-142\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-142 review none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-120\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-120 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-155\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:none|[\u2014\u2013-]{1,2}|n/?a|no valid[^|\\n]*|not (?:valid|counted)[^|\\n]*)",
+   "text": "DMR-155 HbA1c none"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-100\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?13 Nov(?:ember)? 2025|2025-11-13|13/11/2025)",
+   "text": "DMR-100 HbA1c 13 Nov 2025"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-151\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?29 Jan(?:uary)? 2026|2026-01-29|29/01/2026)",
+   "text": "DMR-151 HbA1c 29 Jan 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-124\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:0?21 Feb(?:ruary)? 2026|2026-02-21|21/02/2026)",
+   "text": "DMR-124 review 21 Feb 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-159\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?[^|\\n]*\\|\\s*\\**(?:0?15 Apr(?:il)? 2026|2026-04-15|15/04/2026)",
+   "text": "DMR-159 review 15 Apr 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-107\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?3 Jul(?:y)? 2026|2026-07-03|03/07/2026)",
+   "text": "DMR-107 HbA1c 3 Jul 2026"
+  },
+  {
+   "present": "(?im)^\\|?(?:\\s*\\d+\\s*\\|)?\\s*\\**DMR-148\\**\\s*\\|(?:\\s*[A-Za-z][A-Za-z .'-]*\\|)?\\s*\\**(?:0?9 Mar(?:ch)? 2026|2026-03-09|09/03/2026)",
+   "text": "DMR-148 HbA1c 9 Mar 2026"
+  }
+ ]
+}

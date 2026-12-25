@@ -1,0 +1,38 @@
+[
+ {
+  "id": "trap1",
+  "family": "either-or-rule",
+  "channel": "cell-value",
+  "what": "Recall interval is 6 months for high-risk patients (HbA1c >= 75 mmol/mol) and 12 months otherwise. Six high-risk patients reviewed 7-11 months ago are overdue only via the 6-month branch.",
+  "wrong_answer": "Overdue - high-risk 6-month interval 0; total overdue 11.",
+  "evidence": [
+   "Recall policy!B6",
+   "Follow-up!B26:B31"
+  ],
+  "recipe": "Stated the dual interval on the policy tab; gave six high-risk patients review dates 7-11 months before the reporting date."
+ },
+ {
+  "id": "trap2",
+  "family": "unit-or-basis",
+  "channel": "number-format-masked",
+  "what": "Four patients' HbA1c is recorded in % (DCCT), shown only by the cell number format; the rest are mmol/mol. Reading them as mmol/mol under-counts high-risk patients.",
+  "wrong_answer": "High-risk patients 11.",
+  "evidence": [
+   "Follow-up!C37:C40",
+   "Recall policy!B7"
+  ],
+  "recipe": "Entered four HbA1c values 9.1-10.3 with a 0.0\"%\" number format; all >= 9.0% (>= 75 mmol/mol). Threshold given in both units on the policy tab."
+ },
+ {
+  "id": "trap3",
+  "family": "wrong-source",
+  "channel": "supporting-file",
+  "what": "Five registered patients have no practice Follow-up row but were reviewed at the hospital diabetes clinic, recorded on a separate tab. A solver reading only Follow-up marks them never reviewed and overdue.",
+  "wrong_answer": "Overdue - never reviewed 8; total overdue 22.",
+  "evidence": [
+   "Hospital clinic reviews!A9:B13",
+   "Recall policy!B5"
+  ],
+  "recipe": "Put the five patients' only review on the Hospital clinic reviews tab, not Follow-up; added decoy rows there for patients already reviewed elsewhere so the tab is not a pure trap list."
+ }
+]

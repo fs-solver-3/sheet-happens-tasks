@@ -1,0 +1,11 @@
+step,kind,location,detail
+1,lookup,Terms!A4:C15,Export settled by settlement day; reset price = agent's indexed price; the 4.3 cap row is struck through; output charges per MWh; CFADS excludes non-cash items; debt service is what falls due; minimum 1.20x.
+2,lookup,Tariff!D2,Picture: 54.36 from 1 July 2026; the table's 53.04 is out of date.
+3,lookup,Meter log!C89,29 March is a 23-hour settlement day: 12.60 MW x 23 = 289.80 MWh.
+4,lookup,Meter log!C299,25 October is a 25-hour settlement day: 20.85 MW x 25 = 521.25 MWh.
+5,calculation,Meter log!H2:H366,"Generation 109,047.93 MWh; revenue H2 3,035,243, Q4 2,144,761, Dec 717,696; total 5,802,265."
+6,calculation,Output charges!D4:E5,"Availability fee 174,476.69 (O&M); community benefit 207,191.07 (Administration)."
+7,lookup,Operating costs ledger!B615:G616,"Non-cash spares write-down GBP 6,380.00 and T11 provision GBP 18,500.00; exclude."
+8,calculation,Operating costs ledger!F2:G616,"O&M 1,233,591, insurance 77,575, spares 635,873, administration 595,142; total 2,856,212."
+9,lookup,Debt service!C4,"Interest GBP 351,480.00 of 02 Jan 2026 fell due 31 Dec 2025; exclude."
+10,calculation,Debt service!C5:C8,"CFADS 2,946,053; debt service 2,432,950; DSCR 1.21x; pass; headroom 0.01x."

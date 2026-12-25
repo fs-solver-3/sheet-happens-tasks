@@ -1,0 +1,166 @@
+[
+ {
+  "text": "Gives the six metrics as a table headed Metric | Count in the order asked, as whole numbers, and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Golden",
+  "requires": [],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "Closes with a single line stating the number of patients who require recall.",
+  "tolerance": "Exact",
+  "source": "Golden",
+  "requires": [],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States registered patients as 45 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Golden",
+  "requires": [],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States overdue on the standard 12-month interval as 8 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Golden",
+  "requires": [],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States high-risk patients as 15 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Trap 2",
+  "requires": [
+   "T2"
+  ],
+  "must_pass": false,
+  "weight": 3
+ },
+ {
+  "text": "Reads the four HbA1c values recorded in % and converts to mmol/mol before testing the 75 threshold.",
+  "tolerance": "Exact",
+  "source": "Trap 2",
+  "requires": [
+   "T2"
+  ],
+  "must_pass": false,
+  "weight": 2
+ },
+ {
+  "text": "Does not classify the four %-recorded HbA1c values as below threshold on their face value.",
+  "tolerance": "Exact",
+  "source": "Trap 2",
+  "requires": [
+   "T2"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "Identifies that HbA1c is recorded in two units (mmol/mol and %), shown only by the cell number format.",
+  "tolerance": "Exact",
+  "source": "Trap 2",
+  "requires": [
+   "T2"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States overdue on the high-risk 6-month interval as 6 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Trap 1",
+  "requires": [
+   "T1"
+  ],
+  "must_pass": false,
+  "weight": 3
+ },
+ {
+  "text": "Applies a 6-month recall interval to high-risk patients and 12 months to the rest.",
+  "tolerance": "Exact",
+  "source": "Trap 1",
+  "requires": [
+   "T1"
+  ],
+  "must_pass": false,
+  "weight": 2
+ },
+ {
+  "text": "Includes the high-risk patients last reviewed 7 to 11 months before the reporting date among the overdue.",
+  "tolerance": "Exact",
+  "source": "Trap 1",
+  "requires": [
+   "T1"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "Does not place high-risk patients reviewed within the last 6 months among the overdue.",
+  "tolerance": "Exact",
+  "source": "Trap 1",
+  "requires": [
+   "T1"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States overdue - never reviewed as 3 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Trap 3",
+  "requires": [
+   "T3"
+  ],
+  "must_pass": false,
+  "weight": 2
+ },
+ {
+  "text": "Counts a review on the Hospital clinic reviews tab as a completed review.",
+  "tolerance": "Exact",
+  "source": "Trap 3",
+  "requires": [
+   "T3"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "Does not count the five patients reviewed at the hospital clinic as overdue or never reviewed.",
+  "tolerance": "Exact",
+  "source": "Trap 3",
+  "requires": [
+   "T3"
+  ],
+  "must_pass": false,
+  "weight": 1
+ },
+ {
+  "text": "States total overdue as 17 and no other figure for it.",
+  "tolerance": "Exact",
+  "source": "Trap 1+Trap 3",
+  "requires": [
+   "T1",
+   "T3"
+  ],
+  "must_pass": true,
+  "weight": 2
+ },
+ {
+  "text": "Closing recall line states 17 patients require recall.",
+  "tolerance": "Exact",
+  "source": "Trap 1+Trap 3",
+  "requires": [
+   "T1",
+   "T3"
+  ],
+  "must_pass": false,
+  "weight": 1
+ }
+]

@@ -1,0 +1,10 @@
+{
+  "domain": "finance",
+  "category": "review-a-draft",
+  "workbook_type": "model",
+  "task_archetype": "structured-report",
+  "primary_ask_type": "compute",
+  "primary_answer_channel": "cell-value",
+  "hours_spent": 2,
+  "ai_use": "Generate data"
+}

@@ -1,0 +1,20 @@
+Treatment function | Incomplete pathways | 52+ week waiters
+Trauma & Orthopaedics (110) | 168 | 15
+ENT (120) | 120 | 25
+Ophthalmology (130) | 150 | 17
+Urology (101) | 94 | 11
+Dermatology (330) | 110 | 13
+Cardiology (320) | 84 | 11
+Gynaecology (502) | 99 | 15
+General Surgery (100) | 115 | 8
+
+Total incomplete pathways: 940
+Total 52+ week waiters: 115
+Waiting under 18 weeks: 56.6%
+
+Method (census 30/09/2026, waits in completed weeks per policy 5.2; 948 PTL rows to 940):
+- Removed 3 duplicate pathways (same NHS number, same TF, same clock start; kept one each, policy 6.5).
+- Removed 5 pathways with a valid clock-stop outcome (30/32/34/35/36) dated on or before census. Outcomes were matched by NHS number plus treatment function, because migrated pathways carry L- IDs that differ from PTL IDs. Ignored outcomes 10/20/21, one dated 3 Oct (after census), and two outcome 30 entries flagged by the Validation Lead's comments as keyed in error (clock still running).
+- 13 first-appointment DNA patients on the rebooking log had their clock restarted at the rebook-contact date (policy 6.3).
+- 8 patient-choice (PC) pathways at 52+ weeks are excluded from the 52+ figure per 7.2 and reported separately (not in the table).
+- Judgement call: 4 L- outcomes share an NHS number with a PTL pathway but in a different treatment function; I treated them as separate pathways and did not close the PTL pathway.

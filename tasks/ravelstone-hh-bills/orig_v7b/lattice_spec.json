@@ -1,0 +1,29 @@
+{
+ "_comment": "5 LV sites (SEPN), one trap per site. T ct-ratio (works log vs MTD), dup-day (estimate + appended actual), aggregation (Hastings 2 MPANs, para 2.42/2.51), kva-peak (kVA incl. reactive, para 2.41), mic-date (para 2.39). +1 free (Crawley kWh), +1 total.",
+ "traps": [
+  "ct-ratio",
+  "dup-day",
+  "aggregation",
+  "has-ct",
+  "kva-peak",
+  "mic-date"
+ ],
+ "lines": {
+  "free": 1,
+  "ct-ratio": 3,
+  "dup-day": 1,
+  "aggregation": 1,
+  "has-ct": 2,
+  "kva-peak": 2,
+  "mic-date": 5,
+  "all": 2
+ },
+ "catch_prob": {
+  "ct-ratio": 0.5,
+  "dup-day": 0.95,
+  "aggregation": 0.95,
+  "has-ct": 0.5,
+  "kva-peak": 0.95,
+  "mic-date": 0.05
+ }
+}

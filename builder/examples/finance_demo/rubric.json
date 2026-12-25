@@ -1,0 +1,114 @@
+[
+ {
+  "text": "States Term Loan A as USD 150.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States Term Loan B as USD 50.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 1",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States revolving facility as USD 12.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States finance leases as USD 6.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States total debt as USD 218.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 1",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States cash as USD 34.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States net debt as USD 184.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 1",
+  "weight": 1,
+  "must_pass": true
+ },
+ {
+  "text": "States LTM EBITDA as USD 62.0m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States LTM interest expense as USD 13.6m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States LTM interest income as USD 1.2m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States LTM net interest as USD 12.4m and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Golden",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States net leverage as 2.97x and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States interest cover as 5.00x and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States leverage covenant result as pass and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States interest cover covenant result as pass and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ },
+ {
+  "text": "States applicable margin as 3.00% and no other figure for it.",
+  "tolerance": "Within 0.1",
+  "source": "Trap 2",
+  "weight": 1,
+  "must_pass": false
+ }
+]

@@ -1,0 +1,11 @@
+{
+  "combos": {
+    "Category": "Extract with rules",
+    "Workbook type": "System of record",
+    "Kind of task": "Structured report",
+    "Main ask": "Compute"
+  },
+  "multi": { "Where the decisive fact lives": ["A cell comment", "A hidden sheet"] },
+  "time": 5,
+  "aiuse": "I built this task with an AI assistant. It helped me generate the workbook, draft the instruction and rubric, and compute the reference answer. I set the scenario and the traps and checked every figure, exception and rubric line against the workbook myself before finishing."
+}

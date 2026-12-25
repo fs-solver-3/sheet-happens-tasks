@@ -1,0 +1,32 @@
+Hi,
+
+I've checked HL-24117 against the haulage agreement, the POD export, the despatch log and Harborne's zone-change letter. Harborne has invoiced GBP 10,922.89, and we should pay GBP 8,752.93. The main problems are wrong rates, a cancelled consignment billed in full, and rebates that were not taken.
+
+What is wrong:
+- Zone rates: Exe Valley Tiles (HL-6107) and Dartmoor Kilns (HL-6104, HL-6112) are EX/TQ postcodes, which Harborne moved from zone C to zone B from 2 November 2026 (its letter of 19 October). They should be GBP 78, not GBP 95.
+- Brindle & Co (HL-6105) is zone B in our consignee master, not C, so it should be GBP 78.
+- Account rates in Schedule 2 apply and were not used: Marrick Stores (HL-6102) is GBP 70 and Hartwell Homeware (HL-6103, HL-6106, HL-6111) is GBP 66.
+- Garrick Trade (HL-6108) was cancelled on the despatch log and is not on the POD export, so nothing is payable.
+- Fenwick Supply (HL-6109) was invoiced for 15 pallets but only 13 were signed for, so it is paid on 13.
+- The 5% volume rebate on consignments of 10 or more signed pallets (clause 4.3) was not deducted. It applies to HL-6101, HL-6103, HL-6104, HL-6107, HL-6109 and HL-6111.
+- The 9% fuel surcharge is charged on freight after the rebate (clause 4.3), and I have calculated it that way.
+
+Assumptions: I have used the Schedule 2 account rates as they stand in the contract tab. Amendment No. 1 (22 September 2026) is only summarised there, so if it changed the Marrick or Hartwell rates, please let me know and I'll redo those two lines.
+
+Consignment | Rate (GBP per pallet) | Payable (GBP)
+HL-6101 | 62.00 | 642.01
+HL-6102 | 70.00 | 610.40
+HL-6103 | 66.00 | 820.12
+HL-6104 | 78.00 | 1130.77
+HL-6105 | 78.00 | 765.18
+HL-6106 | 66.00 | 503.58
+HL-6107 | 78.00 | 888.46
+HL-6108 | 62.00 | 0.00
+HL-6109 | 78.00 | 1050.00
+HL-6110 | 95.00 | 828.40
+HL-6111 | 66.00 | 683.43
+HL-6112 | 78.00 | 425.10
+HL-6113 | 62.00 | 405.48
+
+Total payable: GBP 8752.93
+Short-pay: GBP 2169.96

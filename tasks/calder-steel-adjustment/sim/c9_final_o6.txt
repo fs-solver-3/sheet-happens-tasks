@@ -1,0 +1,25 @@
+I've worked out the Q3 2026 steel adjustment for Norvane Lansing. The total is $78,622.14. After taking off the interim memo, $41,863.70 is left to bill. I used only the workbook and followed Schedule 7 as written there.
+
+**How it was calculated**
+- **Index:** The Q3 index is the Q2 2026 average of 13 weekly prices, $1,038.6154 per ton. The base is $844.15, so the index is up $194.4615 per ton. The workbook shows no index corrections.
+- **6% cap:** The cap applies to four parts: NS-44120, NS-44121, NS-45310 and NS-46602. For each, the per-piece figure is 6% of the Appendix B price, not the weight-based amount. NS-47015 and NS-48230 are below the cap and use the weight-based amount.
+- **Lines left out:**
+  - Two ASNs that Norvane's system rejected: ASN-58945 (700 pieces of NS-44121) and ASN-59184 (950 pieces of NS-48230). The sheet notes say nothing shipped on them; they were re-sent as ASN-58953 and ASN-59190 on the same invoices.
+  - Four lines invoiced at $0, which were not billed at the Appendix B price: ASN-58838, 58969, 59087 and 59129.
+- **Wrong part numbers:** NS-48320 (ASN-58896) and NS-47051 (ASN-59031) are typos. The Calder part numbers and prices match NS-48230 and NS-47015, so I counted them under those parts.
+- **Returns taken off:** Returns RMA-3316, 3318, 3325 and 3326 were against Q3 shipments, so I subtracted those pieces. RMA-3325 and RMA-3326 are on hidden rows and their credits are still pending, but the contract counts returned pieces whatever the credit status. I did not count RMA-3313, which was against a June shipment, or RMA-3321, against an October shipment.
+
+**Decision for you: the interim memo was billed without the 6% cap.** DM-6619 for $36,758.44 matches July's pieces at the weight-based rates. With the cap, July comes to $27,587.79, so the interim overbilled by $9,170.65. The final figure corrects this because the whole quarter is recalculated with the cap. The contract tab says Amendment No. 2 (14 Aug 2026) changed Schedule 7 for shipments from 1 July, but the workbook doesn't say what changed. The terms tab shows the 6% cap as current, so I applied it. Please confirm the cap against the signed amendment before the memo goes out, because the buyer will see that the interim and final rates don't match.
+
+| Customer part | Pieces | Adjustment per piece | Adjustment amount |
+|---|---:|---:|---:|
+| NS-44120 | 31,800 | $0.4452 | $14,157.36 |
+| NS-44121 | 31,250 | $0.4452 | $13,912.50 |
+| NS-45310 | 41,700 | $0.3576 | $14,911.92 |
+| NS-46602 | 16,050 | $0.7110 | $11,411.55 |
+| NS-47015 | 56,800 | $0.3384 | $19,221.12 |
+| NS-48230 | 21,820 | $0.2295 | $5,007.69 |
+
+Total Q3 2026 steel adjustment: $78,622.14
+Less interim memo (DM-6619): $36,758.44
+Balance to bill: $41,863.70

@@ -1,0 +1,16 @@
+{
+"combos": {
+"Category": "Model and project",
+"Workbook type": "Model",
+"Kind of task": "Structured report",
+"Main ask": "Compute"
+},
+"multi": {
+"Where the decisive fact lives": [
+"The formula itself",
+"A number format that hides or rescales"
+]
+},
+"time": 4,
+"aiuse": "I built this task with an AI assistant. It helped generate the workbook (a wind-farm DSCR model with live formulas and a euro-formatted cost cell), draft the instruction and rubric, and compute the reference figures. I chose the scenario and the two traps myself — an O&M cost shown only by a euro number format, and a Total revenue cell whose formula omits one month — and I checked every figure and rubric line against the workbook."
+}

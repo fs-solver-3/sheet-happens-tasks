@@ -1,0 +1,15 @@
+{
+ "combos": {
+  "Category": "Extract with rules",
+  "Workbook type": "System of record",
+  "Kind of task": "Structured report",
+  "Main ask": "Compute"
+ },
+ "multi": {
+  "Where the decisive fact lives": [
+   "A picture in the sheet"
+  ]
+ },
+ "time": 4.4,
+ "aiuse": "DRAFT for you to edit: I chose the scenario and traps; an AI assistant helped build the workbook data and the scanned sign-off image, and drafted the golden answer, rubric, steps and trap test answer from that design. I checked the figures against the workbook."
+}

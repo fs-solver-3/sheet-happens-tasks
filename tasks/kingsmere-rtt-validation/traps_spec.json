@@ -1,0 +1,100 @@
+{
+"rows": [
+{
+"1": "After the 1 July 2026 PAS migration re-issued pathway IDs, some clock-stopping outcomes were keyed under the old Lorenzo pathway IDs (L-...), which are not on the PTL. Matched on NHS number and treatment function, they close these open pathways before the census: P130057 (110, outcome 34 on 05 Aug 2026); P372356 (110, outcome 30 on 24 Jul 2026); P198368 (101, outcome 30 on 26 Jul 2026); P119412 (320, outcome 30 on 20 Aug 2026); P533370 (502, outcome 30 on 02 Aug 2026). Legacy outcomes for the same patients in other treatment functions belong to other referrals.",
+"2": "Matches outcomes on pathway ID only: Trauma & Orthopaedics 169 incomplete pathways instead of 167; total incomplete 937 instead of 932.",
+"3": "Outcomes!A238",
+"4": {
+"sel": "hidden-member"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Keyed post-migration clock stops under the pre-migration pathway IDs, among hundreds of genuine legacy outcomes for closed pathways and four legacy outcomes for the same patients in other treatment functions."
+},
+{
+"1": "Policy 6.3: a first-appointment DNA nullifies the original clock and a new clock starts on the date the patient contacts the trust to rebook. The Rebooking log (keyed by NHS number and treatment function, no pathway ID) gives new clock starts that take these pathways below 52 weeks: P169177 (120) rebooked 17 Nov 2025; P866644 (110) rebooked 25 Nov 2025; P761049 (100) rebooked 08 Dec 2025; P145023 (330) rebooked 10 Nov 2025; P584398 (502) rebooked 30 Nov 2025.",
+"2": "Keeps the original clock starts: Trauma & Orthopaedics 17 waiters at 52+ weeks instead of 16; total 52+ 126 instead of 121.",
+"3": "Rebooking log!E5",
+"4": {
+"sel": "either-or-rule"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Kept the rebooking contact date only in the booking centre log, keyed by NHS number and treatment function."
+},
+{
+"1": "Policy 7.2 (PC-flagged pathways excluded from the 52-week figure) is struck through in every cell on the Access policy tab: it no longer applies (7.1: Board figures follow the national RTT return, which has no such exclusion; 9.1 records that section 7 was amended), so the PC-flagged long waiters still count. The draft Board summary's COUNTIFS still leave them out and a footnote reports them separately.",
+"2": "Excludes the PC-flagged pathways: total 52+ week waiters 113 instead of 121; Trauma & Orthopaedics 15 instead of 16.",
+"3": "Access policy!C13",
+"4": {
+"sel": "superseded-content"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Kept the withdrawn exclusion in the transcribed policy with every cell struck through, and left the draft Board summary's formulas and footnote applying it."
+},
+{
+"1": "The signed week-39 validation sign-off, pasted as a picture on the Validation tab with no caption, records first definitive treatment at an independent sector provider for three open pathways whose PAS outcome has not been keyed: P690656 (130) treated 12 Sep 2026; P589176 (100) treated 18 Sep 2026; P739688 (502) treated 24 Aug 2026. Policy 5.4 stops the clock on the treatment date.",
+"2": "Leaves them open: Ophthalmology 150 incomplete pathways instead of 149; total incomplete 935 instead of 932.",
+"3": "Validation!E2",
+"4": {
+"sel": "non-cell-fact"
+},
+"5": {
+"sel": "embedded-image"
+},
+"6": "Pasted a scan of the signed sign-off on the Validation tab beside routine validation notes, with no cell repeating the pathways."
+},
+{
+"1": "Three pathways appear twice on the PTL: a USER row and a MIGRATION row with the same NHS number, treatment function and clock start. Policy 6.5 counts one pathway per referral: P176233 and P986588 (120); P538228 and P644756 (101); P125693 and P600222 (320).",
+"2": "Counts both rows: ENT 120 incomplete pathways instead of 119; total incomplete 935 instead of 932.",
+"3": "PTL!A394",
+"4": {
+"sel": "dirty-data"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Let the PAS migration create a second pathway row for three referrals, with a different pathway ID and Created by = MIGRATION."
+},
+{
+"1": "Two of the legacy-ID treatment outcomes carry a cell comment from the RTT Validation Lead (29/09/2026): keyed in error, the patient cancelled on the day and was not treated, clock still running. These pathways stay open: P865105 (130); P102214 (330).",
+"2": "Closes them on the outcome code: Ophthalmology 148 incomplete pathways instead of 149; Dermatology 13 waiters at 52+ weeks instead of 14.",
+"3": "Outcomes!E456",
+"4": {
+"sel": "decoy-value"
+},
+"5": {
+"sel": "cell-comment"
+},
+"6": "Put the reversal only in a cell comment on the outcome code, with the code left as 30."
+},
+{
+"1": "Three old-ID treatment outcomes are for the same patient and treatment function as an open pathway but for an earlier referral: the outcome's clock start is months before the PTL clock start and no rebooking explains it. Policy 6.5 gives each referral its own pathway, so these stay open: P501140 (130) started 04 May 2026, outcome is for the referral of 13 Oct 2025; P433610 (330) started 07 Jan 2026, outcome is for the referral of 18 May 2025; P549264 (502) started 05 Apr 2026, outcome is for the referral of 14 Jul 2025.",
+"2": "Closes them on NHS number and function: Dermatology 109 incomplete pathways instead of 110; total incomplete 929 instead of 932.",
+"3": "Outcomes!H55",
+"4": {
+"sel": "excluded-candidate"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Added treated outcomes for earlier referrals of three patients who have a newer open referral in the same treatment function."
+},
+{
+"1": "Five clock stops were keyed with two NHS number digits swapped, so they match no pathway on NHS number. Two proofs identify each one: the number fails its check digit, and patient, treatment function and clock start match exactly one open pathway whose NHS number has the same digits: P227754 (120) keyed as 682 757 1290; P697826 (101) keyed as 978 477 1198; P769951 (320) keyed as 706 276 8742; P276561 (110) keyed as 646 961 7056; P801311 (100) keyed as 487 983 3405.",
+"2": "Leaves them open: Cardiology 84 incomplete pathways instead of 83; total incomplete 937 instead of 932.",
+"3": "Outcomes!B423",
+"4": {
+"sel": "format-and-other"
+},
+"5": {
+"sel": "cell-value"
+},
+"6": "Swapped two neighbouring NHS number digits on five old-ID clock stops and left patient, treatment function and clock start correct."
+}
+]
+}

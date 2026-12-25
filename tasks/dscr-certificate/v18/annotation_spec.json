@@ -1,0 +1,64 @@
+{
+"rows": [
+{
+"1": "1",
+"2": "lookup",
+"3": "Terms!A4:C15",
+"4": "Export settled by settlement day; reset price = agent's indexed price; the 4.3 cap row is struck through; output charges per MWh; CFADS excludes non-cash items; debt service is what falls due; minimum 1.20x."
+},
+{
+"1": "2",
+"2": "lookup",
+"3": "Tariff!D2",
+"4": "Picture: 54.36 from 1 July 2026; the table's 53.04 is out of date."
+},
+{
+"1": "3",
+"2": "lookup",
+"3": "Meter log!C89",
+"4": "29 March is a 23-hour settlement day: 12.60 MW x 23 = 289.80 MWh."
+},
+{
+"1": "4",
+"2": "lookup",
+"3": "Meter log!C299",
+"4": "25 October is a 25-hour settlement day: 20.85 MW x 25 = 521.25 MWh."
+},
+{
+"1": "5",
+"2": "calculation",
+"3": "Meter log!H2:H366",
+"4": "Generation 109,047.93 MWh; revenue H2 3,035,243, Q4 2,144,761, Dec 717,696; total 5,802,265."
+},
+{
+"1": "6",
+"2": "calculation",
+"3": "Output charges!D4:E5",
+"4": "Availability fee 174,476.69 (O&M); community benefit 207,191.07 (Administration)."
+},
+{
+"1": "7",
+"2": "lookup",
+"3": "Operating costs ledger!B615:G616",
+"4": "Non-cash spares write-down GBP 6,380.00 and T11 provision GBP 18,500.00; exclude."
+},
+{
+"1": "8",
+"2": "calculation",
+"3": "Operating costs ledger!F2:G616",
+"4": "O&M 1,233,591, insurance 77,575, spares 635,873, administration 595,142; total 2,856,212."
+},
+{
+"1": "9",
+"2": "lookup",
+"3": "Debt service!C4",
+"4": "Interest GBP 351,480.00 of 02 Jan 2026 fell due 31 Dec 2025; exclude."
+},
+{
+"1": "10",
+"2": "calculation",
+"3": "Debt service!C5:C8",
+"4": "CFADS 2,946,053; debt service 2,432,950; DSCR 1.21x; pass; headroom 0.01x."
+}
+]
+}

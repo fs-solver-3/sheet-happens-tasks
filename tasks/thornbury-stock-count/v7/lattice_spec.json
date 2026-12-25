@@ -1,0 +1,53 @@
+{
+ "_comment": "Thornbury v7: struck 12 GBP lines (+HV-3120, HC-5530); pictures 5 lines (RC-07 x3, Calvert x2); premature transfer P2-450 2 lines + sign-off; price-unit 1; scrap 1; kitted 1.",
+ "traps": [
+  "dock-receipt",
+  "vmi-consigned",
+  "dup-tag",
+  "transposed-part",
+  "uom-case",
+  "out-transfer",
+  "picture-recount",
+  "struck-std",
+  "customer-repair",
+  "backdated-grn",
+  "kitted-wo",
+  "price-unit",
+  "post-freeze-scrap",
+  "premature-transfer"
+ ],
+ "lines": {
+  "free": 0,
+  "dock-receipt": 1,
+  "vmi-consigned": 1,
+  "dup-tag": 1,
+  "transposed-part": 1,
+  "uom-case": 1,
+  "out-transfer": 2,
+  "picture-recount": 3,
+  "struck-std": 12,
+  "customer-repair": 2,
+  "backdated-grn": 1,
+  "kitted-wo": 1,
+  "price-unit": 1,
+  "post-freeze-scrap": 1,
+  "premature-transfer": 2,
+  "all": 1
+ },
+ "catch_prob": {
+  "dock-receipt": 0.95,
+  "vmi-consigned": 0.95,
+  "dup-tag": 0.95,
+  "transposed-part": 0.95,
+  "uom-case": 0.95,
+  "out-transfer": 0.9,
+  "picture-recount": 0.8,
+  "struck-std": 0.05,
+  "customer-repair": 0.8,
+  "backdated-grn": 0.9,
+  "kitted-wo": 0.9,
+  "price-unit": 0.95,
+  "post-freeze-scrap": 0.95,
+  "premature-transfer": 0.5
+ }
+}

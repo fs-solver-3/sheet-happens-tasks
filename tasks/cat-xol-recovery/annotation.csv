@@ -1,0 +1,7 @@
+step,kind,location,detail
+1,lookup,Claims!A2:F8,"Six Storm Fenn claims; five on 3-5 March, one (CL-3306) on 8 March."
+2,lookup,Event clause!B4,Same named storm within 72 consecutive hours is one event; the reinsured picks the window start.
+3,calculation,Claims!D2:D6,The five claims on 3-5 March fall in one 72-hour window = one event; CL-3306 (8 March) is a separate event and is excluded.
+4,lookup,Correspondence!B3,"CL-3304 revised to 365,000 by the adjuster (2 April), governing over the register's 300,000."
+5,calculation,Claims gross + Treaty!retention,"Gross loss 1,715,000; retention 600,000 once; recovery 1,715,000 - 600,000 = 1,115,000 (within the 2,500,000 limit)."
+6,calculation,Treaty lines + hidden Recoveries,"Shares 45/35/20% = 501,750 / 390,250 / 223,000; limit remaining 2,500,000 - 300,000 prior - 1,115,000 = 1,085,000."

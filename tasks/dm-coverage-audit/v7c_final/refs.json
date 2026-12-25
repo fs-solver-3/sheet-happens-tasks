@@ -1,0 +1,63 @@
+{
+ "register_dmr130": "Register!H32",
+ "register_dmr158": "Register!A60:I60",
+ "lab_corrections": "Lab corrections!A4:D4",
+ "picture": "HbA1c results!I2",
+ "withdrawn_rows": {
+  "DMR-114": [
+   122
+  ],
+  "DMR-138": [
+   126
+  ],
+  "DMR-147": [
+   50
+  ]
+ },
+ "decoy_rows": {
+  "DMR-117": [
+   21
+  ],
+  "DMR-153": [
+   129
+  ]
+ },
+ "dmr126_misfiled": [
+  124
+ ],
+ "dmr105_review": [
+  40
+ ],
+ "dmr104_future": [
+  85
+ ],
+ "dmr112": [
+  77
+ ],
+ "dmr125": [
+  18
+ ],
+ "pct_rows": {
+  "DMR-111": [
+   87
+  ],
+  "DMR-143": [
+   115
+  ]
+ },
+ "poc_late": {
+  "DMR-122": [
+   132
+  ],
+  "DMR-156": [
+   37
+  ]
+ },
+ "equipment_poc": "Equipment!A11:G11",
+ "dmr137": [
+  46
+ ],
+ "dmr109": [
+  3
+ ]
+}

@@ -1,0 +1,418 @@
+"""Kestrel Fenestration Inc. — October 2026 works-order cost close (Manufacturing).
+
+Single source of truth: generates every workbook record AND computes the golden + the naive (draft) answer.
+
+The ask: actual material cost per good frame for the 8 works orders closed in October 2026, vs standard.
+Actual cost of an order = issued material (lot-traced) at the lot's invoiced USD cost, plus material burden,
+plus outside finishing (powder coat) charged to the order.  Divide by frames booked into finished goods.
+
+SIX traps (each hits a different set of orders):
+ T1 EUR-by-format   3 Rheintal Profiltechnik lots priced in EUR; the euro shows ONLY in the cell number
+                    format, deep in a ~640-row GRN log.  Convert at the FX tab rate for the receipt month.
+ T2 Surcharge image Ohio Valley Extrusions' scanned letter (an uncaptioned picture on the Supplier master
+                    tab): 8% surcharge on all extruded-profile shipments DESPATCHED on/after 15 Sep 2026,
+                    incl. orders placed earlier.  GRN carries the PO price.  Two near-miss lots despatched
+                    12/13 Sep (received 16 Sep) are NOT surcharged.
+ T3 Yield rule      cost per GOOD frame = total / frames booked into FG (FG receipts), not order qty.
+                    Nothing names yield/scrap; the draft divides by order qty.
+ T4 Withdrawn burden 'Profile - imported' 6.5% row has Valid to 31-Aug-2026; method note: where no class
+                    rate applies, base burden 3.0%.  Draft VLOOKUP still reads 6.5%.
+ T5 Transposed WO   120 m of profile (OVE lot, surcharged) issued 08-Oct to WO-26471, an order released
+                    20-Oct; WO-26417's pick list holds the same lot/qty as 'Open - short'.  Belongs to 26417.
+ T6 Re-posted total Buckeye Powder Coat invoice BPC-24117 itemised to WO-26423 and WO-26436, AND re-posted
+                    as one total line on WO-26423.  Remittance shows one payment of the total.
+"""
+import random, math, datetime as dt
+from collections import defaultdict, OrderedDict
+
+R = random.Random(26417)
+D = lambda m, d: dt.date(2026, m, d)
+
+SURCHARGE = 0.08
+SURCH_FROM = D(9, 15)
+FX = OrderedDict([("2026-07", 1.1655), ("2026-08", 1.1690), ("2026-09", 1.1745), ("2026-10", 1.1612)])  # USD per EUR
+BASE_BURDEN = 0.030
+BURDEN = [  # class, rate, valid_from, valid_to
+    ("Profile - domestic", 0.040, D(1, 1), None),
+    ("Profile - imported", 0.065, D(1, 1), D(8, 31)),
+    ("Thermal break & seals", 0.025, D(1, 1), None),
+    ("Hardware", 0.050, D(1, 1), None),
+]
+
+def burden_rate(cls, on):
+    for c, r, f, t in BURDEN:
+        if c == cls and f <= on and (t is None or on <= t):
+            return r
+    return BASE_BURDEN
+
+def draft_burden(cls):          # the draft's VLOOKUP ignores the validity dates
+    for c, r, f, t in BURDEN:
+        if c == cls: return r
+    return BASE_BURDEN
+
+# ---------------- suppliers & items ----------------
+SUP = OrderedDict([
+    ("OVE", dict(name="Ohio Valley Extrusions LLC", city="Zanesville, OH", country="USA", terms="Net 45", transit=(2, 4), lead=(18, 34))),
+    ("LSA", dict(name="Lakeshore Aluminum Co.", city="Sandusky, OH", country="USA", terms="Net 30", transit=(1, 3), lead=(12, 25))),
+    ("PDN", dict(name="Perfiles del Norte S.A. de C.V.", city="Monterrey, NL", country="Mexico", terms="Net 60", transit=(6, 9), lead=(30, 45))),
+    ("RPT", dict(name="Rheintal Profiltechnik GmbH", city="Lahr", country="Germany", terms="Net 60", transit=(21, 26), lead=(45, 60))),
+    ("PTC", dict(name="Polytherm Components Inc.", city="Erie, PA", country="USA", terms="Net 30", transit=(2, 4), lead=(10, 20))),
+    ("MSG", dict(name="Midwest Seal & Gasket", city="Fort Wayne, IN", country="USA", terms="Net 30", transit=(1, 3), lead=(7, 15))),
+    ("TCF", dict(name="Tri-County Fastener Supply", city="Dayton, OH", country="USA", terms="Net 30", transit=(1, 2), lead=(3, 10))),
+    ("GPS", dict(name="Great Plains Packaging", city="Columbus, OH", country="USA", terms="Net 30", transit=(1, 3), lead=(5, 12))),
+    ("MRO", dict(name="Miami Valley Industrial Supply", city="Dayton, OH", country="USA", terms="Net 30", transit=(1, 2), lead=(2, 8))),
+])
+SUP_CLASS = {"OVE": "Profile - domestic", "LSA": "Profile - domestic", "PDN": "Profile - imported",
+             "RPT": "Profile - imported", "PTC": "Thermal break & seals", "MSG": "Thermal break & seals",
+             "TCF": "Hardware", "GPS": "Packaging & consumables", "MRO": "Packaging & consumables"}
+
+ITEMS = OrderedDict([
+    ("P-3010", dict(desc="Frame outer profile 6063-T5, 6.5 m bar", uom="m", bar=6.5)),
+    ("P-3020", dict(desc="Sash profile 6063-T5, 6.5 m bar", uom="m", bar=6.5)),
+    ("P-3040", dict(desc="Mullion / interlock profile 6063-T5, 6.5 m bar", uom="m", bar=6.5)),
+    ("P-3060", dict(desc="Glazing adaptor profile 6063-T5, 6.5 m bar", uom="m", bar=6.5)),
+    ("TB-24", dict(desc="Polyamide thermal break strip 24 mm", uom="m", bar=None)),
+    ("GB-12", dict(desc="Glazing bead PVC 12 mm", uom="m", bar=None)),
+    ("GK-08", dict(desc="EPDM wedge gasket 8 mm", uom="m", bar=None)),
+    ("FS-410", dict(desc="Corner cleat, die-cast", uom="ea", bar=None)),
+    ("FS-220", dict(desc="Screw ST4.2x19 A2", uom="ea", bar=None)),
+])
+MISC = [("PK-100", "Frame carton 1200x900", "ea", "GPS", 1.84), ("PK-140", "Edge protector 50 mm", "ea", "GPS", 0.21),
+        ("LB-01", "Thermal label roll 100x150", "roll", "GPS", 14.60), ("SB-450", "Saw blade 450 mm TCT", "ea", "MRO", 186.00),
+        ("CL-20", "Cutting fluid 20 L", "pail", "MRO", 92.50), ("ST-12", "PET strapping 12 mm coil", "coil", "MRO", 41.80),
+        ("GL-08", "Nitrile gloves box", "box", "MRO", 9.75)]
+# base PO prices (USD unless RPT = EUR)
+PRICE = {
+    ("OVE", "P-3010"): 6.85, ("OVE", "P-3020"): 7.40, ("OVE", "P-3040"): 8.10, ("OVE", "P-3060"): 5.20,
+    ("LSA", "P-3010"): 6.98, ("LSA", "P-3020"): 7.52, ("LSA", "P-3040"): 8.26, ("LSA", "P-3060"): 5.31,
+    ("PDN", "P-3010"): 6.55, ("PDN", "P-3020"): 7.08, ("PDN", "P-3040"): 7.79, ("PDN", "P-3060"): 4.96,
+    ("RPT", "P-3010"): 6.05, ("RPT", "P-3020"): 6.45, ("RPT", "P-3060"): 4.60,
+    ("PTC", "TB-24"): 1.12, ("PTC", "GB-12"): 0.86, ("MSG", "GK-08"): 0.42,
+    ("TCF", "FS-410"): 0.38, ("TCF", "FS-220"): 0.035,
+}
+NONPROFILE_SUP = {"TB-24": "PTC", "GB-12": "PTC", "GK-08": "MSG", "FS-410": "TCF", "FS-220": "TCF"}
+
+PRODUCTS = OrderedDict([
+    ("KF-300", dict(desc="Casement 900x1200, thermally broken", std=129.60,
+                    bom={"P-3010": 4.4, "P-3020": 4.1, "P-3060": 3.9, "TB-24": 16.8, "GB-12": 3.9, "GK-08": 8.2, "FS-410": 8, "FS-220": 32})),
+    ("KF-450", dict(desc="Awning 1200x600, thermally broken", std=113.20,
+                    bom={"P-3010": 3.8, "P-3020": 3.5, "P-3060": 3.3, "TB-24": 14.6, "GB-12": 3.3, "GK-08": 7.0, "FS-410": 8, "FS-220": 28})),
+    ("KF-600", dict(desc="Slider 1800x1200, thermally broken", std=203.90,
+                    bom={"P-3010": 6.4, "P-3020": 6.2, "P-3040": 1.3, "P-3060": 5.6, "TB-24": 27.0, "GB-12": 5.6, "GK-08": 12.4, "FS-410": 12, "FS-220": 48})),
+    ("KF-720", dict(desc="Picture 1500x1500, thermally broken", std=112.40,
+                    bom={"P-3010": 6.2, "P-3060": 5.9, "TB-24": 12.4, "GB-12": 5.9, "GK-08": 6.4, "FS-410": 4, "FS-220": 16})),
+])
+
+# ---------------- works orders ----------------
+# (wo, product, order_qty, released, completed/closed or None, status, good, profile plan)
+# profile plan: list of supplier codes in preference order for profile items; special forced lots handled below
+CLOSED = ["WO-26402", "WO-26408", "WO-26411", "WO-26417", "WO-26423", "WO-26429", "WO-26436", "WO-26444"]
+WOS = []
+def wo(n, prod, qty, rel, close, status, good, plan):
+    WOS.append(dict(wo=n, prod=prod, qty=qty, rel=rel, close=close, status=status, good=good, plan=plan))
+
+# September-closed and earlier (decoys, out of scope)
+wo("WO-26381", "KF-300", 220, D(8, 17), D(9, 4), "Closed", 211, ["OVE", "LSA"])
+wo("WO-26385", "KF-450", 260, D(8, 20), D(9, 9), "Closed", 251, ["OVE"])
+wo("WO-26388", "KF-720", 140, D(8, 24), D(9, 11), "Closed", 136, ["LSA", "OVE"])
+wo("WO-26391", "KF-600", 120, D(8, 27), D(9, 18), "Closed", 113, ["OVE", "PDN"])
+wo("WO-26394", "KF-300", 300, D(9, 1), D(9, 22), "Closed", 287, ["OVE"])
+wo("WO-26397", "KF-450", 180, D(9, 3), D(9, 25), "Closed", 174, ["PDN", "OVE"])
+wo("WO-26399", "KF-720", 160, D(9, 8), D(9, 29), "Closed", 153, ["OVE", "LSA"])
+# October-closed (in scope)
+wo("WO-26402", "KF-300", 240, D(9, 14), D(10, 6), "Closed", 231, ["NEARMISS", "LSA"])
+wo("WO-26408", "KF-450", 320, D(9, 21), D(10, 9), "Closed", 305, ["OVE"])
+wo("WO-26411", "KF-600", 150, D(9, 28), D(10, 20), "Closed", 141, ["OVE"])
+wo("WO-26417", "KF-300", 280, D(9, 30), D(10, 16), "Closed", 268, ["OVE"])
+wo("WO-26423", "KF-720", 180, D(10, 1), D(10, 21), "Closed", 173, ["PDN", "OVE"])
+wo("WO-26429", "KF-600", 160, D(10, 7), D(10, 28), "Closed", 152, ["OVE"])
+wo("WO-26436", "KF-450", 300, D(10, 9), D(10, 29), "Closed", 288, ["OVE", "PDN"])
+wo("WO-26444", "KF-720", 200, D(10, 12), D(10, 30), "Closed", 189, ["LSA"])
+# completed on the floor but not closed / still running / released (decoys)
+wo("WO-26405", "KF-720", 120, D(9, 18), None, "In progress", None, ["OVE"])
+wo("WO-26414", "KF-450", 260, D(9, 29), None, "Completed - not closed", None, ["OVE", "LSA"])
+wo("WO-26420", "KF-600", 90, D(10, 2), None, "In progress", None, ["PDN", "OVE"])
+wo("WO-26426", "KF-300", 200, D(10, 5), None, "In progress", None, ["OVE"])
+wo("WO-26432", "KF-720", 150, D(10, 8), None, "In progress", None, ["LSA", "OVE"])
+wo("WO-26439", "KF-300", 260, D(10, 13), None, "In progress", None, ["OVE"])
+wo("WO-26441", "KF-600", 110, D(10, 14), None, "In progress", None, ["OVE", "PDN"])
+wo("WO-26447", "KF-450", 240, D(10, 15), None, "In progress", None, ["OVE"])
+wo("WO-26450", "KF-720", 130, D(10, 16), None, "In progress", None, ["PDN", "LSA"])
+wo("WO-26453", "KF-300", 220, D(10, 19), None, "In progress", None, ["OVE", "LSA"])
+wo("WO-26456", "KF-600", 100, D(10, 19), None, "In progress", None, ["OVE"])
+wo("WO-26459", "KF-450", 280, D(10, 20), None, "In progress", None, ["LSA", "OVE"])
+wo("WO-26462", "KF-720", 170, D(10, 21), None, "In progress", None, ["OVE"])
+wo("WO-26465", "KF-300", 240, D(10, 22), None, "In progress", None, ["OVE", "PDN"])
+wo("WO-26468", "KF-600", 120, D(10, 22), None, "Released", None, ["OVE"])
+wo("WO-26471", "KF-450", 260, D(10, 20), None, "Released", None, ["OVE"])
+wo("WO-26474", "KF-720", 150, D(10, 26), None, "Released", None, ["LSA"])
+wo("WO-26477", "KF-300", 200, D(10, 27), None, "Released", None, ["OVE"])
+wo("WO-26480", "KF-450", 220, D(10, 28), None, "Released", None, ["OVE", "PDN"])
+WO = {w["wo"]: w for w in WOS}
+
+# ---------------- lots (GRN) ----------------
+LOTS = []   # dict(sup,item,qty,price,recv,desp,podate,forced,bal,id)
+def new_lot(sup, item, qty, recv, desp=None, podate=None, price=None, forced=None):
+    s = SUP[sup]
+    if desp is None: desp = recv - dt.timedelta(days=R.randint(*s["transit"]))
+    if podate is None: podate = desp - dt.timedelta(days=R.randint(*s["lead"]))
+    if price is None: price = PRICE[(sup, item)]
+    L = dict(sup=sup, item=item, qty=qty, price=price, recv=recv, desp=desp, podate=podate, forced=forced, bal=qty)
+    LOTS.append(L); return L
+
+def bars(q, bar):
+    return round(math.ceil(q / bar) * bar, 1) if bar else q
+
+# ---- the planted lots ----
+NM1 = new_lot("OVE", "P-3010", 1300.0, D(9, 16), desp=D(9, 12), podate=D(8, 19), forced="NEARMISS")
+NM2 = new_lot("OVE", "P-3020", 1196.0, D(9, 16), desp=D(9, 13), podate=D(8, 19), forced="NEARMISS")
+NM3 = new_lot("OVE", "P-3060", 1105.0, D(9, 16), desp=D(9, 13), podate=D(8, 19), forced="NEARMISS")
+EU1 = new_lot("RPT", "P-3010", 1040.0, D(9, 24), desp=D(8, 31), podate=D(7, 14), forced="EUR")
+EU2 = new_lot("RPT", "P-3020", 2015.0, D(10, 6), desp=D(9, 11), podate=D(7, 28), forced="EUR")
+EU3 = new_lot("RPT", "P-3060", 1001.0, D(10, 13), desp=D(9, 18), podate=D(8, 4), forced="EUR")
+TX = new_lot("OVE", "P-3010", 1404.0, D(10, 2), desp=D(9, 29), podate=D(8, 27), forced="TX")   # 26417's lot
+
+# ---------------- issues ----------------
+ISSUES = []   # dict(date, wo, item, lot, qty)
+def take(lot, wo_id, date, q):
+    q = round(q, 1)
+    lot["bal"] = round(lot["bal"] - q, 1)
+    assert lot["bal"] >= -0.01, (lot, q)
+    ISSUES.append(dict(date=date, wo=wo_id, item=lot["item"], lot=lot, qty=q))
+
+def alloc(wo_id, item, q, date, sups, forced=None):
+    """issue q of item from FIFO lots of the given suppliers received before date; create lots as needed."""
+    rem = round(q, 1)
+    pool = [L for L in LOTS if L["item"] == item and L["recv"] < date and L["bal"] > 0.05 and
+            ((forced and L["forced"] == forced) or (not forced and L["forced"] is None and L["sup"] in sups))]
+    pool.sort(key=lambda L: L["recv"])
+    for L in pool:
+        if rem <= 0.05: break
+        t = min(rem, L["bal"]); take(L, wo_id, date, t); rem = round(rem - t, 1)
+    if rem > 0.05:
+        assert not forced, (wo_id, item, forced, rem)
+        sup = sups[0]
+        bar = ITEMS[item]["bar"]
+        if bar: lq = bars(max(rem * R.uniform(1.6, 3.2), 650), bar)
+        elif item in ("FS-410",): lq = int(math.ceil(rem * R.uniform(1.5, 3) / 500) * 500)
+        elif item in ("FS-220",): lq = int(math.ceil(rem * R.uniform(1.5, 3) / 2000) * 2000)
+        else: lq = round(math.ceil(rem * R.uniform(1.5, 3) / 50) * 50, 1)
+        recv = date - dt.timedelta(days=R.randint(2, 8))
+        L = new_lot(sup, item, float(lq) if bar or item not in ("FS-410", "FS-220") else lq, recv)
+        take(L, wo_id, date, rem)
+
+def wo_days(w):
+    end = w["close"] - dt.timedelta(days=4) if w["close"] else min(w["rel"] + dt.timedelta(days=18), D(10, 30))
+    start = w["rel"] + dt.timedelta(days=1)
+    if end <= start: end = start + dt.timedelta(days=2)
+    return start, end
+
+def rand_day(a, b):
+    return a + dt.timedelta(days=R.randint(0, (b - a).days))
+
+for w in sorted(WOS, key=lambda w: w["rel"]):
+    p = PRODUCTS[w["prod"]]
+    a, b = wo_days(w)
+    frac = 1.0
+    if w["status"] == "Released": frac = R.uniform(0.25, 0.45)
+    elif w["status"] == "In progress": frac = R.uniform(0.6, 0.9)
+    for item, per in p["bom"].items():
+        allow = 1.0 + (R.uniform(0.015, 0.03) if ITEMS[item]["uom"] == "m" else R.uniform(0.0, 0.01))
+        need = w["qty"] * per * allow * frac
+        if ITEMS[item]["uom"] == "ea": need = math.ceil(need)
+        nlines = R.choice([1, 2, 2, 3, 3, 4]) if need > 200 else 1
+        parts = [need / nlines] * nlines
+        days = sorted(rand_day(a, b) for _ in range(nlines))
+        for part, day in zip(parts, days):
+            q = round(part, 1) if ITEMS[item]["uom"] == "m" else int(math.ceil(part))
+            if item.startswith("P-"):
+                plan = w["plan"]
+                if plan[0] == "NEARMISS":
+                    lot = {"P-3010": NM1, "P-3020": NM2, "P-3060": NM3}[item]
+                    if day <= lot["recv"]: day = lot["recv"] + dt.timedelta(days=1)
+                    take(lot, w["wo"], day, q); continue
+                if w["wo"] == "WO-26411" and item in ("P-3010", "P-3020"):
+                    lot = EU1 if item == "P-3010" else EU2
+                    if day <= lot["recv"]: day = lot["recv"] + dt.timedelta(days=R.randint(1, 3))
+                    take(lot, w["wo"], day, q); continue
+                if w["wo"] == "WO-26429" and item in ("P-3020", "P-3060"):
+                    lot = EU2 if item == "P-3020" else EU3
+                    if day <= lot["recv"]: day = lot["recv"] + dt.timedelta(days=R.randint(1, 3))
+                    take(lot, w["wo"], day, q); continue
+                if w["wo"] == "WO-26417" and item == "P-3010":
+                    if day <= TX["recv"]: day = TX["recv"] + dt.timedelta(days=R.randint(1, 4))
+                    take(TX, w["wo"], day, q); continue
+                sups = plan[:]
+                if len(plan) > 1 and R.random() < 0.5: sups = [plan[1], plan[0]]
+                if item == "P-3040" and "RPT" in sups: sups = [s for s in sups if s != "RPT"]
+                alloc(w["wo"], item, q, day, sups)
+            else:
+                alloc(w["wo"], item, q, day, [NONPROFILE_SUP[item]])
+
+# --- T5: the transposed issue: 120 m from TX booked to WO-26471 on 08-Oct (WO-26471 released 20-Oct) ---
+TX_QTY = 120.0
+take(TX, "WO-26471", D(10, 8), TX_QTY)
+TX_ISSUE = ISSUES[-1]
+
+# ---------------- extra GRN volume: stock lots not yet issued + consumables ----------------
+d = D(8, 3)
+while d <= D(10, 30):
+    if d.weekday() < 5:
+        for _ in range(R.choice([3, 3, 4, 4, 5])):
+            code, desc, uom, sup, pr = R.choice(MISC)
+            q = {"ea": R.choice([200, 400, 500, 800, 1000]), "roll": R.choice([12, 24]), "pail": R.choice([2, 4]),
+                 "coil": R.choice([4, 6, 8]), "box": R.choice([10, 20])}[uom]
+            if code == "SB-450": q = R.choice([2, 3, 4])
+            if code == "PK-140": q = R.choice([1000, 2000])
+            L = new_lot(sup, code, q, d, price=pr); L["misc"] = (desc, uom)
+        if R.random() < 0.6:   # profile / seals stock receipts that sit in stores
+            sup = R.choice(["OVE", "OVE", "LSA", "PDN", "PTC", "MSG", "TCF"])
+            items = [i for (s, i) in PRICE if s == sup]
+            it = R.choice(items)
+            bar = ITEMS[it]["bar"]
+            q = bars(R.uniform(650, 1800), bar) if bar else (R.choice([1000, 2000, 3000]) if ITEMS[it]["uom"] == "m" else R.choice([2000, 5000, 10000]))
+            new_lot(sup, it, float(q) if ITEMS[it]["uom"] == "m" else q, d)
+    d += dt.timedelta(days=1)
+
+# ---------------- number lots / GRNs in receipt order ----------------
+LOTS.sort(key=lambda L: (L["recv"], L["sup"], L["item"]))
+for i, L in enumerate(LOTS):
+    L["id"] = f"L-{5100 + i}"
+    L["grn"] = f"GRN-{40210 + i}"
+POS = {}
+pn = 71800
+for L in sorted(LOTS, key=lambda L: L["podate"]):
+    key = (L["sup"], L["podate"])
+    if key not in POS: POS[key] = f"PO-{pn}"; pn += 1
+    L["po"] = POS[key]
+for L in LOTS:
+    L["eur"] = L["sup"] == "RPT"
+    L["surch"] = L["sup"] == "OVE" and L["desp"] >= SURCH_FROM
+    L["cls"] = SUP_CLASS[L["sup"]]
+    L["fx"] = FX[L["recv"].strftime("%Y-%m")] if L["eur"] else 1.0
+    L["usd_unit"] = L["price"] * L["fx"] * (1 + SURCHARGE if L["surch"] else 1.0)
+
+ISSUES.sort(key=lambda x: (x["date"], x["wo"], x["item"]))
+for i, x in enumerate(ISSUES):
+    x["no"] = f"MI-{88100 + i}"
+
+# ---------------- FG receipts ----------------
+FG = []
+for w in WOS:
+    a, b = wo_days(w)
+    if w["status"] == "Closed": total = w["good"]
+    elif w["status"] == "Completed - not closed": total = w["qty"] - R.randint(6, 14)
+    elif w["status"] == "In progress": total = int(w["qty"] * R.uniform(0.2, 0.6))
+    else: total = 0
+    if total <= 0: continue
+    n = R.choice([3, 4, 4, 5, 6])
+    cuts = sorted(R.sample(range(1, total), n - 1))
+    parts = [y - x for x, y in zip([0] + cuts, cuts + [total])]
+    fa = a + dt.timedelta(days=3)
+    fb = (w["close"] - dt.timedelta(days=1)) if w["close"] else D(10, 30)
+    if fb < fa: fb = fa
+    days = sorted(rand_day(fa, fb) for _ in parts)
+    for q, dd in zip(parts, days):
+        FG.append(dict(date=dd, wo=w["wo"], prod=w["prod"], qty=q))
+FG.sort(key=lambda f: (f["date"], f["wo"]))
+for i, f in enumerate(FG):
+    f["no"] = f"FGR-{31400 + i}"
+    f["loc"] = R.choice(["FG-A1", "FG-A2", "FG-B1", "FG-B3", "FG-C2"])
+
+# ---------------- outside finishing (Buckeye Powder Coat) ----------------
+FIN = []   # dict(inv, date, wo, desc, amount, total_line)
+inv_no = 24106
+active = [w for w in WOS if w["status"] != "Released" or w["wo"] in ("WO-26468",)]
+pending = sorted(active, key=lambda w: w["rel"])
+coat_rate = {"KF-300": 5.40, "KF-450": 4.85, "KF-600": 7.90, "KF-720": 6.10}
+ral = ["RAL 9016 white", "RAL 7016 anthracite", "RAL 9005 black", "RAL 9006 silver"]
+DUP_INV = "BPC-24117"
+def add_invoice(inv, group, dup=False):
+    idate = max(g["rel"] for g in group) + dt.timedelta(days=R.randint(6, 12))
+    if idate > D(10, 30): idate = D(10, 30)
+    colour = R.choice(ral)
+    for g in group:
+        frames = g["qty"] if g["status"] != "In progress" else int(g["qty"] * R.uniform(0.5, 0.8))
+        amt = round(frames * coat_rate[g["prod"]], 2)
+        FIN.append(dict(inv=inv, date=idate, wo=g["wo"], desc=f"Powder coat {colour} - {frames} frames", amount=amt, total_line=False))
+    if not dup and R.random() < 0.3:
+        FIN.append(dict(inv=inv, date=idate, wo=group[0]["wo"], desc="Delivery / collection", amount=85.00, total_line=False))
+    if dup:
+        tot = round(sum(f["amount"] for f in FIN if f["inv"] == inv), 2)
+        FIN.append(dict(inv=inv, date=idate + dt.timedelta(days=2), wo="WO-26423", desc="Buckeye Powder Coat - Oct coating", amount=tot, total_line=True))
+rest = [w for w in pending if w["wo"] not in ("WO-26423", "WO-26436")]
+i = 0
+while i < len(rest):
+    inv = f"BPC-{inv_no}"; inv_no += 1
+    if inv == DUP_INV:
+        add_invoice(inv, [WO["WO-26423"], WO["WO-26436"]], dup=True); continue
+    group = rest[i:i + R.choice([1, 2, 2, 3])]; i += len(group)
+    add_invoice(inv, group)
+assert any(f["inv"] == DUP_INV for f in FIN), "dup invoice not generated"
+FIN.sort(key=lambda f: (f["date"], f["inv"]))
+INV_TOTAL = OrderedDict()
+for f in FIN:
+    if not f["total_line"]:
+        INV_TOTAL[f["inv"]] = round(INV_TOTAL.get(f["inv"], 0) + f["amount"], 2)
+DUP_TOTAL = INV_TOTAL[DUP_INV]
+
+# ---------------- pick lists (one line per issue + the open short line for WO-26417) ----------------
+PICKS = []
+for x in ISSUES:
+    if x is TX_ISSUE: continue   # 26471 never had this lot on its pick list
+    PICKS.append(dict(wo=x["wo"], item=x["item"], lot=x["lot"]["id"], req=x["qty"], iss=x["qty"], status="Complete"))
+PICKS.append(dict(wo="WO-26417", item="P-3010", lot=TX["id"], req=TX_QTY, iss=0.0, status="Open - short"))
+PICKS.sort(key=lambda p: (p["wo"], p["item"], p["lot"]))
+
+# ======================= GOLDEN =======================
+def wo_cost(wo_id, golden=True):
+    mat = 0.0; burden = 0.0; surch = 0.0
+    for x in ISSUES:
+        owner = x["wo"]
+        if golden and x is TX_ISSUE: owner = "WO-26417"
+        if owner != wo_id: continue
+        L = x["lot"]
+        if golden:
+            base = x["qty"] * L["usd_unit"]
+            r = burden_rate(L["cls"], x["date"])
+            surch += x["qty"] * L["price"] * L["fx"] * SURCHARGE if L["surch"] else 0
+        else:
+            base = x["qty"] * L["price"]           # draft: PO price as dollars, no surcharge
+            r = draft_burden(L["cls"])
+        mat += base; burden += base * r
+    fin = sum(f["amount"] for f in FIN if f["wo"] == wo_id and (not golden or not f["total_line"]))
+    return mat, burden, fin, surch
+
+golden = OrderedDict(); naive = OrderedDict()
+for w in CLOSED:
+    m, b, f, s = wo_cost(w, True)
+    good = sum(r["qty"] for r in FG if r["wo"] == w)
+    assert good == WO[w]["good"]
+    total = m + b + f
+    std = PRODUCTS[WO[w]["prod"]]["std"]
+    golden[w] = dict(material=round(m + b, 2), mat_base=round(m, 2), burden=round(b, 2), finishing=round(f, 2), surcharge=round(s, 2),
+                     total=round(total, 2), good=good, cpu=round(total / good, 2), std=std, variance=round(total - std * good, 2))
+    m2, b2, f2, _ = wo_cost(w, False)
+    t2 = m2 + b2 + f2; q = WO[w]["qty"]
+    naive[w] = dict(material=round(m2 + b2, 2), finishing=round(f2, 2), total=round(t2, 2), good=q, cpu=round(t2 / q, 2), std=std,
+                    variance=round(t2 - std * q, 2))
+G_TOTAL = round(sum(g["total"] for g in golden.values()), 2)
+G_VAR = round(sum(g["variance"] for g in golden.values()), 2)
+G_SURCH = round(sum(g["surcharge"] for g in golden.values()), 2)
+G_BURDEN = round(sum(g["burden"] for g in golden.values()), 2)
+N_TOTAL = round(sum(g["total"] for g in naive.values()), 2)
+N_VAR = round(sum(g["variance"] for g in naive.values()), 2)
+
+if __name__ == "__main__":
+    print(len(LOTS), "GRN lines;", len(ISSUES), "issues;", len(FG), "FG receipts;", len(FIN), "finishing lines;", len(PICKS), "pick lines")
+    for i, L in enumerate(LOTS):
+        if L["forced"] in ("EUR",): print("EUR lot", L["id"], "GRN row", i + 2)
+    print("TX lot", TX["id"], "dup inv total", DUP_TOTAL)
+    print(f"{'WO':9} {'mat':>10} {'fin':>9} {'total':>10} {'good':>5} {'cpu':>8} {'std':>7} {'var':>10} | naive cpu   naive var")
+    for w in CLOSED:
+        g = golden[w]; n = naive[w]
+        print(f"{w:9} {g['material']:10.2f} {g['finishing']:9.2f} {g['total']:10.2f} {g['good']:5} {g['cpu']:8.2f} {g['std']:7.2f} {g['variance']:10.2f} | {n['cpu']:8.2f} {n['variance']:10.2f}")
+    print("TOTAL", G_TOTAL, "VAR", G_VAR, "SURCH", G_SURCH, "BURDEN", G_BURDEN, "| naive", N_TOTAL, N_VAR)
+    # per-trap sensitivity on cpu
+    for x in ISSUES:
+        if x["qty"] < 0: print("neg issue", x)
